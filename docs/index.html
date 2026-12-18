@@ -45,6 +45,7 @@ header.top p{margin:2px 0 0;opacity:.85;font-size:14px}
 .maplibregl-ctrl-attrib a{color:var(--soft)}
 .pin{background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:6px;padding:1px 7px;font:800 13px Overpass,Arial,sans-serif;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.5)}
 .pin.goal{border-color:var(--accent);color:#ff6b63}
+.vehicle{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:18px;border:3px solid #0e1822;box-shadow:0 2px 10px rgba(0,0,0,.6);background:var(--c)}
 .here{width:18px;height:18px;border-radius:50%;border:3px solid var(--ink);background:var(--accent);box-shadow:0 0 0 4px rgba(228,50,43,.35)}
 @media(max-width:860px){
  .game{grid-template-columns:minmax(0,1fr);height:auto}
@@ -428,16 +429,61 @@ function tripCoords() {
 }
 function fitTrip(animate) {
   if (!mapReady) return;
+  cancelAnim();
   clearTimeout(followTimer);
   map.fitBounds(boundsOf(tripCoords()), {padding: pad(), maxZoom: 7, duration: animate && !reduceMotion ? 1200 : 0});
 }
-// Zoom in on the leg just added, then pull back out to the whole trip.
+
+// ---------- the moving vehicle ----------
+// anim = {coords, mode, partial, frame, marker}; while it runs, the newest leg is drawn up to the vehicle.
+let anim = null;
+const ICONS = {fly: "✈️", train: "🚆", drive: "🚗"};
+function cancelAnim() {
+  if (!anim) return;
+  cancelAnimationFrame(anim.frame);
+  clearTimeout(anim.start);
+  anim.marker?.remove();
+  anim = null;
+  drawMap();
+}
+// Point a fraction p (0..1) of the way along a line, measured by distance.
+function along(coords, p) {
+  const seg = [], d = (a, b) => Math.hypot((b[0] - a[0]) * Math.cos(a[1] * Math.PI / 180), b[1] - a[1]);
+  let total = 0;
+  for (let i = 1; i < coords.length; i++) { const L = d(coords[i - 1], coords[i]); seg.push(L); total += L; }
+  let target = p * total, i = 0;
+  while (i < seg.length - 1 && target > seg[i]) { target -= seg[i]; i++; }
+  const f = seg[i] ? target / seg[i] : 0, a = coords[i], b = coords[i + 1] || a;
+  const pt = [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f];
+  return {pt, path: [...coords.slice(0, i + 1), pt]};
+}
+// Zoom to the new leg, move the vehicle along it, then pull back to the whole trip.
 function followLeg(leg) {
   if (!mapReady || !leg) return;
   if (reduceMotion) return fitTrip(false);
+  cancelAnim();
   clearTimeout(followTimer);
-  map.fitBounds(boundsOf(legCoords(leg)), {padding: pad(), maxZoom: 8.5, duration: 1400});
-  followTimer = setTimeout(() => fitTrip(true), 2800);
+  const coords = legCoords(leg), mode = leg[2];
+  map.fitBounds(boundsOf(coords), {padding: pad(), maxZoom: 8.5, duration: 1100});
+  const el = document.createElement("div");
+  el.className = "vehicle"; el.style.setProperty("--c", `var(--${mode})`); el.textContent = ICONS[mode];
+  anim = {coords, mode, partial: [coords[0]], marker: new maplibregl.Marker({element: el}).setLngLat(coords[0]).addTo(map)};
+  drawMap();
+  const run = anim;
+  anim.start = setTimeout(() => {
+    const t0 = performance.now(), dur = mode === "fly" ? 2600 : 2200;
+    const step = now => {
+      if (anim !== run) return;
+      const x = Math.min(1, (now - t0) / dur), e = x < .5 ? 2 * x * x : 1 - (-2 * x + 2) ** 2 / 2;
+      const {pt, path} = along(coords, e);
+      run.marker.setLngLat(pt);
+      run.partial = path;
+      drawMap();
+      if (x < 1) run.frame = requestAnimationFrame(step);
+      else followTimer = setTimeout(() => { if (anim === run) { run.marker.remove(); anim = null; drawMap(); } fitTrip(true); }, 700);
+    };
+    run.frame = requestAnimationFrame(step);
+  }, 1150);
 }
 
 function initMap() {
@@ -497,11 +543,14 @@ function drawMap() {
   if (!mapReady) return;
   const cur = here(), reach = new Set(state.done ? [] : ADJ[cur].filter(e => e.mode === state.mode).map(e => e.to));
   map.getSource("cities").setData(fc(C.map((c, i) => ({type: "Feature", properties: {i, reach: reach.has(i)}, geometry: {type: "Point", coordinates: LL(i)}}))));
-  map.getSource("legs").setData(fc(state.legs.map(lineFeature)));
+  const done = anim ? state.legs.slice(0, -1) : state.legs;
+  const legFeatures = done.map(lineFeature);
+  if (anim && anim.partial.length > 1) legFeatures.push({type: "Feature", properties: {mode: anim.mode}, geometry: {type: "LineString", coordinates: anim.partial}});
+  map.getSource("legs").setData(fc(legFeatures));
   map.getSource("best").setData(fc((state.bestLegs || []).map(lineFeature)));
   setMarker("from", LL(puzzle.from), pinMaker(C[puzzle.from][0], "start"));
   setMarker("to", LL(puzzle.to), pinMaker(C[puzzle.to][0] + " ★", "goal"));
-  setMarker("here", cur !== puzzle.from && cur !== puzzle.to ? LL(cur) : null, hereMaker);
+  setMarker("here", !anim && cur !== puzzle.from && cur !== puzzle.to ? LL(cur) : null, hereMaker);
 }
 
 // ---------- events ----------
@@ -536,7 +585,7 @@ async function start() {
   ].map(t => `<li>${esc(t)}</li>`).join("");
   initMap();
   render();
-  window.D2D = {fastest, timeline, cname, puzzle, C: () => C, map: () => map};
+  window.D2D = {fastest, timeline, cname, puzzle, C: () => C, map: () => map, anim: () => anim};
 }
 start();
 }
