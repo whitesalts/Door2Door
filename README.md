@@ -13,7 +13,7 @@ A daily travel puzzle and data analysis project. Get between two US cities as fa
 | `model_assumptions.json` | Every modeling assumption in one place: airport buffers, connection times, driver rest, rush hour |
 | `scripts/` | The data pipeline, in Python with SQL run by DuckDB |
 | `data/clean/` | Cleaned outputs: flight routes, train routes, driving times, fastest routes |
-| `docs/` | The website: the game and the Insights page (plain HTML with D3.js) |
+| `docs/` | The website: the game (MapLibre map) and the Insights page (D3.js charts) |
 
 ## The pipeline
 
@@ -40,7 +40,7 @@ python3 -m venv .venv
 - **Flights:** U.S. Bureau of Transportation Statistics, T-100 Domestic Segment (Data Bank 28DS, World Area Code), Oct 2025 to Sep 2026. Download it from bts.gov and place it in `data/raw/bts/`.
 - **Trains:** Amtrak GTFS feed. Unzip it into `data/raw/amtrak_gtfs/`.
 - **Driving:** OSRM on OpenStreetMap data (© OpenStreetMap contributors). Cached responses are in `data/raw/osrm/`.
-- **Map:** US state shapes from us-atlas (U.S. Census Bureau).
+- **Map:** OpenFreeMap "Dark" style with OpenStreetMap data, drawn with MapLibre GL JS.
 
 The raw BTS and Amtrak files are left out of this repository because of their size.
 

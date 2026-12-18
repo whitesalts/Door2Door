@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
+:root{color-scheme:dark;
  --bg:light-dark(#ffffff,#0e1822);--ink:light-dark(#13202c,#e6edf3);--soft:light-dark(#5b6b79,#9fb0bf);
  --band:light-dark(#1b4f9c,#133b75);--band-ink:#ffffff;--accent:#e4322b;
  --land:light-dark(#e8eef4,#1b2a37);--line:light-dark(#d5dee7,#2a3b4b);--card:light-dark(#f4f7fa,#15222e);
@@ -21,29 +21,38 @@ html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 .band{padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-header{background:var(--band);color:var(--band-ink)}
-header .wrap{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 24px}
-h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0;font-weight:800}
-header p{margin:0;opacity:.9}
-.ticket{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;margin-top:18px;background:var(--bg);color:var(--ink);border-radius:10px;padding:14px 18px}
-.ticket small{display:block;color:var(--soft);font-size:13px}
-.ticket b{font-size:clamp(20px,3vw,28px);line-height:1.1;font-weight:800}
-.ticket .to{text-align:right}
-.ticket .arrow{font-size:28px;color:var(--accent);font-weight:800}
-.ticket .when{grid-column:1/-1;border-top:2px dashed var(--line);padding-top:8px;font-size:15px}
-main .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:start}
-@media(max-width:860px){main .wrap{grid-template-columns:minmax(0,1fr)}}
-#map{width:100%;aspect-ratio:1.6;display:block}
-#map .state{fill:var(--land);stroke:var(--bg);stroke-width:1}
-#map .city{fill:var(--soft);opacity:.55;cursor:pointer}
-#map .city.reach{fill:var(--ink);opacity:.9}
-#map .city:hover{opacity:1}
-#map .end{stroke:var(--bg);stroke-width:2}
-#map text{font:600 13px Overpass,Arial,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
-#map .leg{fill:none;stroke-width:3.5;stroke-linecap:round}
-#map .best{fill:none;stroke-width:2.5;stroke-dasharray:6 6;opacity:.9}
-.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--soft);margin:6px 0 0}
+header.top{background:var(--band);color:var(--band-ink);display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;padding:12px max(2vw,14px)}
+h1{font-size:clamp(24px,3vw,32px);line-height:1.05;margin:0;font-weight:800}
+header.top p{margin:2px 0 0;opacity:.85;font-size:14px}
+.ticket{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;background:var(--bg);color:var(--ink);border-radius:10px;padding:8px 16px;margin-left:auto}
+.ticket small{display:block;color:var(--soft);font-size:12px;line-height:1.2}
+.ticket b{font-size:clamp(17px,2vw,22px);line-height:1.15;font-weight:800}
+.ticket .arrow{font-size:24px;color:var(--accent);font-weight:800}
+.ticket .when{border-left:2px dashed var(--line);padding-left:14px;font-size:14px}
+.game{display:grid;grid-template-columns:minmax(0,1fr) 400px;height:calc(100vh - 76px);min-height:560px}
+.mapwrap{position:relative;min-height:0}
+#map{position:absolute;inset:0}
+.mapui{position:absolute;left:12px;bottom:28px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;z-index:2;pointer-events:none}
+.mapui > *{pointer-events:auto}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--ink);margin:0;background:rgba(14,24,34,.9);border:1px solid var(--line);border-radius:8px;padding:6px 12px}
 .legend span::before{content:"";display:inline-block;width:18px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle;background:var(--c)}
+#fitall{min-height:36px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:rgba(14,24,34,.9);font-weight:600;font-size:13px}
+.game > .panel{border-radius:0;border-left:1px solid var(--line);overflow-y:auto}
+.maplibregl-popup-content{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font:14px/1.35 Overpass,Arial,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.5)}
+.maplibregl-popup-content small{display:block;color:var(--soft)}
+.maplibregl-popup-tip{display:none}
+.maplibregl-ctrl-attrib{background:rgba(14,24,34,.8)!important;color:var(--soft)}
+.maplibregl-ctrl-attrib a{color:var(--soft)}
+.pin{background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:6px;padding:1px 7px;font:800 13px Overpass,Arial,sans-serif;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.5)}
+.pin.goal{border-color:var(--accent);color:#ff6b63}
+.here{width:18px;height:18px;border-radius:50%;border:3px solid var(--ink);background:var(--accent);box-shadow:0 0 0 4px rgba(228,50,43,.35)}
+@media(max-width:860px){
+ .game{grid-template-columns:minmax(0,1fr);height:auto}
+ .mapwrap{height:58vh;min-height:340px}
+ .game > .panel{border-left:0;border-top:1px solid var(--line);overflow:visible}
+ .ticket{margin-left:0;width:100%}
+ .ticket .when{border-left:0;padding-left:0;width:100%}
+}
 .panel{background:var(--card);border-radius:12px;padding:16px}
 .status{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;margin-bottom:12px}
 .status b{font-size:20px;line-height:1.2}
@@ -87,31 +96,28 @@ footer ul{margin:0;padding-left:18px}
 footer li{margin:3px 0}
 footer p{margin:0 0 8px}
 #loading{color:var(--soft)}
+.game > .panel{padding:16px 18px}
 @media(prefers-reduced-motion:no-preference){#opts button,.tabs button{transition:background .15s}}
 </style>
 </head>
 <body>
-<header class="band">
- <div class="wrap">
-  <div><h1>Door to Door</h1><p id="sub">Daily travel puzzle</p></div>
-  <p>Fly, take the train or drive. Find the fastest way there.</p>
- </div>
- <div class="wrap">
-  <div class="ticket" aria-live="polite">
-   <div><small>From</small><b id="from">Loading…</b></div>
-   <div class="arrow" aria-hidden="true">→</div>
-   <div class="to"><small>To</small><b id="to"></b></div>
-   <div class="when" id="when"></div>
-  </div>
+<header class="top">
+ <div><h1>Door to Door</h1><p id="sub">Daily travel puzzle</p></div>
+ <div class="ticket" aria-live="polite">
+  <div><small>From</small><b id="from">Loading…</b></div>
+  <div class="arrow" aria-hidden="true">→</div>
+  <div><small>To</small><b id="to"></b></div>
+  <div class="when" id="when"></div>
  </div>
 </header>
 
-<main class="band">
- <div class="wrap">
-  <section>
-   <svg id="map" role="img" aria-label="Map of the United States showing your route"></svg>
-   <p class="legend"><span style="--c:var(--fly)">Flight</span><span style="--c:var(--train)">Train</span><span style="--c:var(--drive)">Drive</span><span id="bestkey" hidden style="--c:var(--soft)">Fastest route (dashed)</span></p>
-   <p class="note">Tip: click a city on the map to travel there by the mode you have selected.</p>
+<main class="game">
+  <section class="mapwrap">
+   <div id="map" role="region" aria-label="Map of the United States showing your route. Highlighted cities can be reached by the selected mode."></div>
+   <div class="mapui">
+    <p class="legend"><span style="--c:var(--fly)">Flight</span><span style="--c:var(--train)">Train</span><span style="--c:var(--drive)">Drive</span><span id="bestkey" hidden style="--c:var(--soft)">Fastest route (dotted)</span></p>
+    <button id="fitall">Show whole trip</button>
+   </div>
   </section>
 
   <section class="panel">
@@ -119,6 +125,7 @@ footer p{margin:0 0 8px}
     <div><small class="note">You are in</small><br><b id="here"></b></div>
     <div style="text-align:right"><small class="note">Clock</small><br><span class="clock" id="clock"></span></div>
    </div>
+   <p class="note" style="margin:0 0 10px">Pick a mode, then a highlighted city on the map or in the list.</p>
    <div id="play">
     <div class="tabs" role="group" aria-label="Travel mode">
      <button id="t-fly" style="--c:var(--fly)" data-m="fly">Fly</button>
@@ -152,7 +159,6 @@ footer p{margin:0 0 8px}
     <button id="giveup">Show the answer</button>
    </div>
   </section>
- </div>
 </main>
 
 <footer class="band">
@@ -172,8 +178,8 @@ footer p{margin:0 0 8px}
  </div>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<link href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css" rel="stylesheet">
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
 <script>
 {
 const $ = id => document.getElementById(id);
@@ -181,7 +187,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">"
 const MODES = ["fly", "train", "drive"];
 const NAMES = {fly: "Fly", train: "Train", drive: "Drive"};
 
-let D, C, ADJ, A, US;           // data, cities, adjacency, assumptions, map shapes
+let D, C, ADJ, A;               // data, cities, adjacency, assumptions
 let puzzle, state = {legs: [], done: false, mode: "fly"};
 
 // ---------- time helpers ----------
@@ -305,6 +311,7 @@ function addLeg(to, mode) {
   state.q = "";
   if (here() === puzzle.to) state.done = true;
   save(); render();
+  followLeg(state.legs[state.legs.length - 1]);
 }
 
 // ---------- rendering ----------
@@ -378,43 +385,138 @@ function render() {
 }
 
 // ---------- map ----------
-let proj;
+const MAP_STYLE = "https://tiles.openfreemap.org/styles/dark";
+const COLORS = {fly: "#2f80ed", train: "#c2185b", drive: "#e39a00"};
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+let map, mapReady = false, followTimer, hoverPopup;
+const markers = {};
+const LL = i => [C[i][3], C[i][2]];
+
+// Great-circle arc between two [lon, lat] points, so flights curve like real flight paths.
+function arc(a, b, n = 48) {
+  const r = Math.PI / 180, [l1, p1, l2, p2] = [a[0] * r, a[1] * r, b[0] * r, b[1] * r];
+  const d = 2 * Math.asin(Math.sqrt(Math.sin((p2 - p1) / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin((l2 - l1) / 2) ** 2));
+  if (d < 1e-6) return [a, b];
+  const out = [];
+  for (let k = 0; k <= n; k++) {
+    const f = k / n, A1 = Math.sin((1 - f) * d) / Math.sin(d), B1 = Math.sin(f * d) / Math.sin(d);
+    const x = A1 * Math.cos(p1) * Math.cos(l1) + B1 * Math.cos(p2) * Math.cos(l2);
+    const y = A1 * Math.cos(p1) * Math.sin(l1) + B1 * Math.cos(p2) * Math.sin(l2);
+    const z = A1 * Math.sin(p1) + B1 * Math.sin(p2);
+    out.push([Math.atan2(y, x) / r, Math.atan2(z, Math.hypot(x, y)) / r]);
+  }
+  return out;
+}
+const legCoords = ([a, b, m]) => m === "fly" ? arc(LL(a), LL(b)) : [LL(a), LL(b)];
+const fc = features => ({type: "FeatureCollection", features});
+const lineFeature = (leg) => ({type: "Feature", properties: {mode: leg[2]}, geometry: {type: "LineString", coordinates: legCoords(leg)}});
+
+function boundsOf(coords) {
+  const b = new maplibregl.LngLatBounds(coords[0], coords[0]);
+  coords.forEach(c => b.extend(c));
+  return b;
+}
+function pad() {
+  const w = $("map").clientWidth;
+  return w < 600 ? {top: 50, bottom: 95, left: 30, right: 50} : {top: 70, bottom: 90, left: 80, right: 80};
+}
+function tripCoords() {
+  const coords = [LL(puzzle.from), LL(puzzle.to)];
+  for (const leg of state.legs) coords.push(...legCoords(leg));
+  for (const leg of state.bestLegs || []) coords.push(...legCoords(leg));
+  return coords;
+}
+function fitTrip(animate) {
+  if (!mapReady) return;
+  clearTimeout(followTimer);
+  map.fitBounds(boundsOf(tripCoords()), {padding: pad(), maxZoom: 7, duration: animate && !reduceMotion ? 1200 : 0});
+}
+// Zoom in on the leg just added, then pull back out to the whole trip.
+function followLeg(leg) {
+  if (!mapReady || !leg) return;
+  if (reduceMotion) return fitTrip(false);
+  clearTimeout(followTimer);
+  map.fitBounds(boundsOf(legCoords(leg)), {padding: pad(), maxZoom: 8.5, duration: 1400});
+  followTimer = setTimeout(() => fitTrip(true), 2800);
+}
+
+function initMap() {
+  map = new maplibregl.Map({
+    container: "map", style: MAP_STYLE,
+    bounds: boundsOf([LL(puzzle.from), LL(puzzle.to)]), fitBoundsOptions: {padding: pad(), maxZoom: 7},
+    attributionControl: {compact: true}, dragRotate: false, pitchWithRotate: false
+  });
+  map.touchZoomRotate.disableRotation();
+  map.addControl(new maplibregl.NavigationControl({showCompass: false}), "top-right");
+  hoverPopup = new maplibregl.Popup({closeButton: false, closeOnClick: false, offset: 12});
+  map.on("load", () => {
+    const empty = fc([]);
+    for (const id of ["best", "legs", "cities"]) map.addSource(id, {type: "geojson", data: empty});
+    const byMode = ["match", ["get", "mode"], "fly", COLORS.fly, "train", COLORS.train, COLORS.drive];
+    map.addLayer({id: "best", type: "line", source: "best", layout: {"line-cap": "round"},
+      paint: {"line-color": byMode, "line-width": 3, "line-opacity": .85, "line-dasharray": [0.5, 2]}});
+    map.addLayer({id: "legs-case", type: "line", source: "legs", layout: {"line-cap": "round", "line-join": "round"},
+      paint: {"line-color": "#0e1822", "line-width": 9}});
+    map.addLayer({id: "legs-ground", type: "line", source: "legs", filter: ["!=", ["get", "mode"], "fly"], layout: {"line-cap": "round", "line-join": "round"},
+      paint: {"line-color": byMode, "line-width": 5}});
+    map.addLayer({id: "legs-fly", type: "line", source: "legs", filter: ["==", ["get", "mode"], "fly"], layout: {"line-cap": "round"},
+      paint: {"line-color": COLORS.fly, "line-width": 4.5, "line-dasharray": [1.4, 1]}});
+    map.addLayer({id: "cities", type: "circle", source: "cities",
+      paint: {"circle-radius": ["case", ["get", "reach"], 6, 3.5], "circle-color": ["case", ["get", "reach"], "#e6edf3", "#5b6b79"],
+              "circle-stroke-color": "#0e1822", "circle-stroke-width": ["case", ["get", "reach"], 2, 1]}});
+    map.addLayer({id: "city-hit", type: "circle", source: "cities", paint: {"circle-radius": 13, "circle-opacity": 0}});
+    map.on("mousemove", "city-hit", e => {
+      map.getCanvas().style.cursor = "pointer";
+      const i = e.features[0].properties.i, edge = !state.done && edgeOf(here(), i, state.mode);
+      const sub = state.done ? "" : edge ? `${NAMES[state.mode]} · ${hm(edge.min)}${edge.pw ? " · " + freq(edge.pw) : ""}` : `No ${NAMES[state.mode].toLowerCase()} from here`;
+      hoverPopup.setLngLat(LL(i)).setHTML(`<b>${esc(cname(i))}</b>${sub ? `<small>${esc(sub)}</small>` : ""}`).addTo(map);
+    });
+    map.on("mouseleave", "city-hit", () => { map.getCanvas().style.cursor = ""; hoverPopup.remove(); });
+    map.on("click", "city-hit", e => {
+      const i = e.features[0].properties.i;
+      if (state.done || i === here()) return;
+      hoverPopup.remove();
+      if (edgeOf(here(), i, state.mode)) { addLeg(i, state.mode); $("q").value = ""; render(); }
+      else $("hint").textContent = `No ${NAMES[state.mode].toLowerCase()} from ${cname(here())} to ${cname(i)}. Try another mode.`;
+    });
+    mapReady = true;
+    drawMap();
+    fitTrip(false);
+  });
+}
+
+function setMarker(key, lngLat, make) {
+  if (!lngLat) { markers[key]?.remove(); delete markers[key]; return; }
+  if (!markers[key]) markers[key] = new maplibregl.Marker({element: make(), anchor: make.anchor || "center", offset: make.offset || [0, 0]}).setLngLat(lngLat).addTo(map);
+  else markers[key].setLngLat(lngLat);
+}
+const pinMaker = (text, cls) => Object.assign(() => { const e = document.createElement("div"); e.className = "pin " + cls; e.textContent = text; return e; }, {anchor: "bottom", offset: [0, -8]});
+const hereMaker = () => { const e = document.createElement("div"); e.className = "here"; e.title = "You are here"; return e; };
+
 function drawMap() {
-  const svg = d3.select("#map"), w = $("map").clientWidth || 600, h = Math.round(w / 1.6);
-  svg.attr("viewBox", `0 0 ${w} ${h}`);
-  const states = topojson.feature(US, US.objects.states);
-  proj = d3.geoAlbersUsa().fitSize([w - 16, h - 16], states);
-  const path = d3.geoPath(proj), P = i => proj([C[i][3], C[i][2]]);
-  const cur = here(), reach = new Set(ADJ[cur].filter(e => e.mode === state.mode).map(e => e.to));
-  const line = (legs, cls) => legs.map(([a, b, m]) => { const p = P(a), q = P(b); return p && q ? `<line class="${cls}" x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="var(--${m})"/>` : ""; }).join("");
-  const dots = C.map((c, i) => { const p = P(i); return p ? `<circle class="city${!state.done && reach.has(i) ? " reach" : ""}" data-i="${i}" cx="${p[0]}" cy="${p[1]}" r="${reach.has(i) ? 4 : 3}"><title>${esc(cname(i))}</title></circle>` : ""; }).join("");
-  const end = (i, col, label, above) => { const p = P(i); return p ? `<circle class="end" cx="${p[0]}" cy="${p[1]}" r="8" fill="${col}"/><text x="${p[0]}" y="${p[1] + (above ? -14 : 24)}" text-anchor="middle">${esc(label)}</text>` : ""; };
-  const pf = P(puzzle.from), pt = P(puzzle.to), fromAbove = pf && pt ? pf[1] <= pt[1] : true;
-  const curMark = (() => { const p = P(cur); return cur !== puzzle.from && cur !== puzzle.to && p ? `<circle cx="${p[0]}" cy="${p[1]}" r="9" fill="none" stroke="var(--ink)" stroke-width="2.5"/>` : ""; })();
-  svg.html(
-    states.features.map(f => path(f)).filter(Boolean).map(d => `<path class="state" d="${d}"/>`).join("") +
-    (state.bestLegs ? line(state.bestLegs, "best") : "") + line(state.legs, "leg") + dots + curMark +
-    end(puzzle.from, "var(--ink)", C[puzzle.from][0], fromAbove) + end(puzzle.to, "var(--accent)", C[puzzle.to][0], !fromAbove));
+  if (!mapReady) return;
+  const cur = here(), reach = new Set(state.done ? [] : ADJ[cur].filter(e => e.mode === state.mode).map(e => e.to));
+  map.getSource("cities").setData(fc(C.map((c, i) => ({type: "Feature", properties: {i, reach: reach.has(i)}, geometry: {type: "Point", coordinates: LL(i)}}))));
+  map.getSource("legs").setData(fc(state.legs.map(lineFeature)));
+  map.getSource("best").setData(fc((state.bestLegs || []).map(lineFeature)));
+  setMarker("from", LL(puzzle.from), pinMaker(C[puzzle.from][0], "start"));
+  setMarker("to", LL(puzzle.to), pinMaker(C[puzzle.to][0] + " ★", "goal"));
+  setMarker("here", cur !== puzzle.from && cur !== puzzle.to ? LL(cur) : null, hereMaker);
 }
 
 // ---------- events ----------
 document.querySelector(".tabs").addEventListener("click", e => { const m = e.target.closest("button")?.dataset.m; if (m) { state.mode = m; render(); } });
 $("opts").addEventListener("click", e => { const b = e.target.closest("button[data-to]"); if (b) { addLeg(+b.dataset.to, state.mode); $("q").value = ""; render(); } });
 $("q").addEventListener("input", render);
-$("map").addEventListener("click", e => {
-  const i = e.target.dataset?.i; if (i == null || state.done) return;
-  if (edgeOf(here(), +i, state.mode)) { addLeg(+i, state.mode); $("q").value = ""; render(); }
-  else $("hint").textContent = `No ${NAMES[state.mode].toLowerCase()} from ${cname(here())} to ${cname(+i)}. Try another mode.`;
-});
-$("undo").addEventListener("click", () => { if (state.gaveUp) return; state.legs.pop(); state.done = false; save(); render(); });
-$("reset").addEventListener("click", () => { state.legs = []; state.done = false; state.gaveUp = false; save(); render(); });
-$("giveup").addEventListener("click", () => { state.done = true; state.gaveUp = true; save(); render(); });
-const ro = new ResizeObserver(() => US && drawMap()); ro.observe($("map"));
+$("undo").addEventListener("click", () => { if (state.gaveUp) return; state.legs.pop(); state.done = false; save(); render(); fitTrip(true); });
+$("reset").addEventListener("click", () => { state.legs = []; state.done = false; state.gaveUp = false; save(); render(); fitTrip(true); });
+$("giveup").addEventListener("click", () => { state.done = true; state.gaveUp = true; save(); render(); fitTrip(true); });
+$("fitall").addEventListener("click", () => fitTrip(true));
 
 // ---------- start ----------
 async function start() {
-  const [data, us] = await Promise.all([fetch("game-data.json").then(r => r.json()), fetch("us-states.json").then(r => r.json())]);
-  D = data; C = D.cities; A = D.assumptions; US = us;
+  D = await fetch("game-data.json").then(r => r.json());
+  C = D.cities; A = D.assumptions;
   setupModel(); buildAdjacency();
   puzzle = pickPuzzle();
   let stored = null; try { stored = JSON.parse(localStorage.getItem("d2d-" + puzzle.n)); } catch (e) {}
@@ -432,8 +534,9 @@ async function start() {
     `Driving: real road times, one driver, ${Dr.break_minutes}-min break every ${Dr.break_every_hours} hours and an ${Dr.overnight_stop_hours}-hour overnight stop after ${Dr.max_driving_hours_per_day} hours behind the wheel.`,
     `Rush hour: +${T.prime_rush_penalty_min} min (7–9 AM, 4–6 PM) or +${T.shoulder_rush_penalty_min} min (the hour either side) at each end of a drive in the ${T.big_metros.length} biggest metros.`
   ].map(t => `<li>${esc(t)}</li>`).join("");
+  initMap();
   render();
-  window.D2D = {fastest, timeline, cname, puzzle, C: () => C};
+  window.D2D = {fastest, timeline, cname, puzzle, C: () => C, map: () => map};
 }
 start();
 }

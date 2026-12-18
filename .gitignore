@@ -12,3 +12,6 @@ data/clean/best_routes.json
 # Local tools and system files
 .claude/
 .DS_Store
+
+# Design mockups (kept locally)
+mockups/
