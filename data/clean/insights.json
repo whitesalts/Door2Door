@@ -1,0 +1,1182 @@
+{
+ "depart": "08:00",
+ "n_cities_lower48": 123,
+ "n_pairs": 15006,
+ "connectivity": [
+  {
+   "city": "Denver, CO",
+   "avg_hours": 5.54
+  },
+  {
+   "city": "Dallas, TX",
+   "avg_hours": 5.56
+  },
+  {
+   "city": "Chicago, IL",
+   "avg_hours": 5.6
+  },
+  {
+   "city": "Atlanta, GA",
+   "avg_hours": 5.9
+  },
+  {
+   "city": "Minneapolis, MN",
+   "avg_hours": 6.06
+  },
+  {
+   "city": "Nashville, TN",
+   "avg_hours": 6.09
+  },
+  {
+   "city": "Charlotte, NC",
+   "avg_hours": 6.33
+  },
+  {
+   "city": "Las Vegas, NV",
+   "avg_hours": 6.38
+  },
+  {
+   "city": "Houston, TX",
+   "avg_hours": 6.4
+  },
+  {
+   "city": "St. Louis, MO",
+   "avg_hours": 6.47
+  },
+  {
+   "city": "Phoenix, AZ",
+   "avg_hours": 6.51
+  },
+  {
+   "city": "Detroit, MI",
+   "avg_hours": 6.57
+  },
+  {
+   "city": "Washington, DC",
+   "avg_hours": 6.57
+  },
+  {
+   "city": "Austin, TX",
+   "avg_hours": 6.65
+  },
+  {
+   "city": "Kansas City, MO",
+   "avg_hours": 6.67
+  },
+  {
+   "city": "Baltimore, MD",
+   "avg_hours": 6.73
+  },
+  {
+   "city": "Colorado Springs, CO",
+   "avg_hours": 6.73
+  },
+  {
+   "city": "Milwaukee, WI",
+   "avg_hours": 6.76
+  },
+  {
+   "city": "Indianapolis, IN",
+   "avg_hours": 6.82
+  },
+  {
+   "city": "Salt Lake City, UT",
+   "avg_hours": 6.85
+  },
+  {
+   "city": "Philadelphia, PA",
+   "avg_hours": 6.93
+  },
+  {
+   "city": "Cincinnati, OH",
+   "avg_hours": 6.94
+  },
+  {
+   "city": "Columbus, OH",
+   "avg_hours": 6.97
+  },
+  {
+   "city": "New York, NY",
+   "avg_hours": 6.98
+  },
+  {
+   "city": "Raleigh, NC",
+   "avg_hours": 7.03
+  },
+  {
+   "city": "Orlando, FL",
+   "avg_hours": 7.04
+  },
+  {
+   "city": "Louisville, KY",
+   "avg_hours": 7.04
+  },
+  {
+   "city": "Pittsburgh, PA",
+   "avg_hours": 7.08
+  },
+  {
+   "city": "New Orleans, LA",
+   "avg_hours": 7.1
+  },
+  {
+   "city": "San Antonio, TX",
+   "avg_hours": 7.15
+  },
+  {
+   "city": "Greenville, SC",
+   "avg_hours": 7.15
+  },
+  {
+   "city": "Tampa, FL",
+   "avg_hours": 7.17
+  },
+  {
+   "city": "Memphis, TN",
+   "avg_hours": 7.18
+  },
+  {
+   "city": "Los Angeles, CA",
+   "avg_hours": 7.21
+  },
+  {
+   "city": "Omaha, NE",
+   "avg_hours": 7.22
+  },
+  {
+   "city": "Cleveland, OH",
+   "avg_hours": 7.23
+  },
+  {
+   "city": "Des Moines, IA",
+   "avg_hours": 7.28
+  },
+  {
+   "city": "Oklahoma City, OK",
+   "avg_hours": 7.28
+  },
+  {
+   "city": "Madison, WI",
+   "avg_hours": 7.28
+  },
+  {
+   "city": "Cheyenne, WY",
+   "avg_hours": 7.32
+  },
+  {
+   "city": "Tulsa, OK",
+   "avg_hours": 7.34
+  },
+  {
+   "city": "Huntsville, AL",
+   "avg_hours": 7.35
+  },
+  {
+   "city": "Birmingham, AL",
+   "avg_hours": 7.35
+  },
+  {
+   "city": "Knoxville, TN",
+   "avg_hours": 7.35
+  },
+  {
+   "city": "Grand Rapids, MI",
+   "avg_hours": 7.36
+  },
+  {
+   "city": "Champaign, IL",
+   "avg_hours": 7.41
+  },
+  {
+   "city": "Chattanooga, TN",
+   "avg_hours": 7.43
+  },
+  {
+   "city": "Charleston, SC",
+   "avg_hours": 7.44
+  },
+  {
+   "city": "Asheville, NC",
+   "avg_hours": 7.45
+  },
+  {
+   "city": "Lexington, KY",
+   "avg_hours": 7.45
+  },
+  {
+   "city": "Miami, FL",
+   "avg_hours": 7.45
+  },
+  {
+   "city": "Columbia, SC",
+   "avg_hours": 7.51
+  },
+  {
+   "city": "Jacksonville, FL",
+   "avg_hours": 7.52
+  },
+  {
+   "city": "San Diego, CA",
+   "avg_hours": 7.54
+  },
+  {
+   "city": "Richmond, VA",
+   "avg_hours": 7.56
+  },
+  {
+   "city": "Little Rock, AR",
+   "avg_hours": 7.57
+  },
+  {
+   "city": "Albuquerque, NM",
+   "avg_hours": 7.58
+  },
+  {
+   "city": "Wichita, KS",
+   "avg_hours": 7.6
+  },
+  {
+   "city": "Boston, MA",
+   "avg_hours": 7.61
+  },
+  {
+   "city": "Fort Myers, FL",
+   "avg_hours": 7.7
+  },
+  {
+   "city": "Buffalo, NY",
+   "avg_hours": 7.72
+  },
+  {
+   "city": "Seattle, WA",
+   "avg_hours": 7.72
+  },
+  {
+   "city": "Springfield, IL",
+   "avg_hours": 7.74
+  },
+  {
+   "city": "San Francisco, CA",
+   "avg_hours": 7.75
+  },
+  {
+   "city": "Wilmington, DE",
+   "avg_hours": 7.75
+  },
+  {
+   "city": "Savannah, GA",
+   "avg_hours": 7.79
+  },
+  {
+   "city": "Harrisburg, PA",
+   "avg_hours": 7.83
+  },
+  {
+   "city": "Pensacola, FL",
+   "avg_hours": 7.87
+  },
+  {
+   "city": "Norfolk, VA",
+   "avg_hours": 7.89
+  },
+  {
+   "city": "Springfield, MO",
+   "avg_hours": 7.89
+  },
+  {
+   "city": "Tucson, AZ",
+   "avg_hours": 7.95
+  },
+  {
+   "city": "Hartford, CT",
+   "avg_hours": 7.97
+  },
+  {
+   "city": "Shreveport, LA",
+   "avg_hours": 7.99
+  },
+  {
+   "city": "Sioux Falls, SD",
+   "avg_hours": 8.02
+  },
+  {
+   "city": "Sacramento, CA",
+   "avg_hours": 8.03
+  },
+  {
+   "city": "Portland, OR",
+   "avg_hours": 8.03
+  },
+  {
+   "city": "St. George, UT",
+   "avg_hours": 8.07
+  },
+  {
+   "city": "Santa Fe, NM",
+   "avg_hours": 8.1
+  },
+  {
+   "city": "Providence, RI",
+   "avg_hours": 8.12
+  },
+  {
+   "city": "Syracuse, NY",
+   "avg_hours": 8.13
+  },
+  {
+   "city": "Palm Springs, CA",
+   "avg_hours": 8.13
+  },
+  {
+   "city": "Atlantic City, NJ",
+   "avg_hours": 8.14
+  },
+  {
+   "city": "Traverse City, MI",
+   "avg_hours": 8.16
+  },
+  {
+   "city": "Albany, NY",
+   "avg_hours": 8.17
+  },
+  {
+   "city": "Mobile, AL",
+   "avg_hours": 8.19
+  },
+  {
+   "city": "Rochester, NY",
+   "avg_hours": 8.19
+  },
+  {
+   "city": "San Jose, CA",
+   "avg_hours": 8.2
+  },
+  {
+   "city": "Jackson, WY",
+   "avg_hours": 8.2
+  },
+  {
+   "city": "El Paso, TX",
+   "avg_hours": 8.21
+  },
+  {
+   "city": "Aspen, CO",
+   "avg_hours": 8.24
+  },
+  {
+   "city": "Green Bay, WI",
+   "avg_hours": 8.25
+  },
+  {
+   "city": "Fargo, ND",
+   "avg_hours": 8.3
+  },
+  {
+   "city": "Rapid City, SD",
+   "avg_hours": 8.34
+  },
+  {
+   "city": "Jackson, MS",
+   "avg_hours": 8.38
+  },
+  {
+   "city": "Duluth, MN",
+   "avg_hours": 8.43
+  },
+  {
+   "city": "Santa Barbara, CA",
+   "avg_hours": 8.43
+  },
+  {
+   "city": "Boise, ID",
+   "avg_hours": 8.46
+  },
+  {
+   "city": "Portland, ME",
+   "avg_hours": 8.48
+  },
+  {
+   "city": "Flagstaff, AZ",
+   "avg_hours": 8.5
+  },
+  {
+   "city": "Billings, MT",
+   "avg_hours": 8.51
+  },
+  {
+   "city": "Idaho Falls, ID",
+   "avg_hours": 8.51
+  },
+  {
+   "city": "Reno, NV",
+   "avg_hours": 8.51
+  },
+  {
+   "city": "Charleston, WV",
+   "avg_hours": 8.52
+  },
+  {
+   "city": "Lubbock, TX",
+   "avg_hours": 8.59
+  },
+  {
+   "city": "Amarillo, TX",
+   "avg_hours": 8.6
+  },
+  {
+   "city": "Bismarck, ND",
+   "avg_hours": 8.61
+  },
+  {
+   "city": "Manchester, NH",
+   "avg_hours": 8.66
+  },
+  {
+   "city": "State College, PA",
+   "avg_hours": 8.66
+  },
+  {
+   "city": "Spokane, WA",
+   "avg_hours": 8.69
+  },
+  {
+   "city": "Missoula, MT",
+   "avg_hours": 8.75
+  },
+  {
+   "city": "Burlington, VT",
+   "avg_hours": 8.79
+  },
+  {
+   "city": "Fresno, CA",
+   "avg_hours": 8.79
+  },
+  {
+   "city": "Corpus Christi, TX",
+   "avg_hours": 8.79
+  },
+  {
+   "city": "Bakersfield, CA",
+   "avg_hours": 8.79
+  },
+  {
+   "city": "Whitefish, MT",
+   "avg_hours": 8.93
+  },
+  {
+   "city": "Ithaca, NY",
+   "avg_hours": 8.98
+  },
+  {
+   "city": "Eugene, OR",
+   "avg_hours": 9.06
+  },
+  {
+   "city": "Key West, FL",
+   "avg_hours": 9.09
+  },
+  {
+   "city": "Casper, WY",
+   "avg_hours": 9.22
+  },
+  {
+   "city": "San Luis Obispo, CA",
+   "avg_hours": 9.27
+  },
+  {
+   "city": "Bend, OR",
+   "avg_hours": 9.68
+  },
+  {
+   "city": "Bangor, ME",
+   "avg_hours": 9.72
+  },
+  {
+   "city": "Arcata, CA",
+   "avg_hours": 10.13
+  }
+ ],
+ "hubs": [
+  {
+   "hub": "Denver, CO",
+   "avg_added_min": 12.9,
+   "pairs_slower_1h": 1072,
+   "pairs_total": 14762,
+   "most_hurt_city": "Cheyenne, WY",
+   "most_hurt_added_min": 184.3
+  },
+  {
+   "hub": "Chicago, IL",
+   "avg_added_min": 6.1,
+   "pairs_slower_1h": 631,
+   "pairs_total": 14762,
+   "most_hurt_city": "Champaign, IL",
+   "most_hurt_added_min": 51.9
+  },
+  {
+   "hub": "Dallas, TX",
+   "avg_added_min": 4.1,
+   "pairs_slower_1h": 383,
+   "pairs_total": 14762,
+   "most_hurt_city": "Shreveport, LA",
+   "most_hurt_added_min": 30.4
+  },
+  {
+   "hub": "Minneapolis, MN",
+   "avg_added_min": 2.1,
+   "pairs_slower_1h": 204,
+   "pairs_total": 14762,
+   "most_hurt_city": "Duluth, MN",
+   "most_hurt_added_min": 77.9
+  },
+  {
+   "hub": "Atlanta, GA",
+   "avg_added_min": 1.9,
+   "pairs_slower_1h": 156,
+   "pairs_total": 14762,
+   "most_hurt_city": "Chattanooga, TN",
+   "most_hurt_added_min": 14.3
+  },
+  {
+   "hub": "Charlotte, NC",
+   "avg_added_min": 1.0,
+   "pairs_slower_1h": 81,
+   "pairs_total": 14762,
+   "most_hurt_city": "Columbia, SC",
+   "most_hurt_added_min": 31.7
+  },
+  {
+   "hub": "Washington, DC",
+   "avg_added_min": 0.6,
+   "pairs_slower_1h": 39,
+   "pairs_total": 14762,
+   "most_hurt_city": "Richmond, VA",
+   "most_hurt_added_min": 9.4
+  },
+  {
+   "hub": "Houston, TX",
+   "avg_added_min": 0.2,
+   "pairs_slower_1h": 7,
+   "pairs_total": 14762,
+   "most_hurt_city": "Corpus Christi, TX",
+   "most_hurt_added_min": 7.3
+  },
+  {
+   "hub": "Detroit, MI",
+   "avg_added_min": 0.1,
+   "pairs_slower_1h": 0,
+   "pairs_total": 14762,
+   "most_hurt_city": "Grand Rapids, MI",
+   "most_hurt_added_min": 4.2
+  },
+  {
+   "hub": "Salt Lake City, UT",
+   "avg_added_min": 0.1,
+   "pairs_slower_1h": 2,
+   "pairs_total": 14762,
+   "most_hurt_city": "Idaho Falls, ID",
+   "most_hurt_added_min": 1.4
+  }
+ ],
+ "crossover_miles": 250,
+ "mode_by_distance": [
+  {
+   "from_mi": 0,
+   "to_mi": 50,
+   "drive": 0.5,
+   "train": 0.5,
+   "fly": 0.0,
+   "pairs": 12
+  },
+  {
+   "from_mi": 50,
+   "to_mi": 100,
+   "drive": 0.925,
+   "train": 0.075,
+   "fly": 0.0,
+   "pairs": 120
+  },
+  {
+   "from_mi": 100,
+   "to_mi": 150,
+   "drive": 0.926,
+   "train": 0.04,
+   "fly": 0.034,
+   "pairs": 176
+  },
+  {
+   "from_mi": 150,
+   "to_mi": 200,
+   "drive": 0.821,
+   "train": 0.022,
+   "fly": 0.156,
+   "pairs": 224
+  },
+  {
+   "from_mi": 200,
+   "to_mi": 250,
+   "drive": 0.596,
+   "train": 0.036,
+   "fly": 0.368,
+   "pairs": 302
+  },
+  {
+   "from_mi": 250,
+   "to_mi": 300,
+   "drive": 0.411,
+   "train": 0.0,
+   "fly": 0.589,
+   "pairs": 336
+  },
+  {
+   "from_mi": 300,
+   "to_mi": 350,
+   "drive": 0.205,
+   "train": 0.0,
+   "fly": 0.795,
+   "pairs": 352
+  },
+  {
+   "from_mi": 350,
+   "to_mi": 400,
+   "drive": 0.065,
+   "train": 0.0,
+   "fly": 0.935,
+   "pairs": 384
+  },
+  {
+   "from_mi": 400,
+   "to_mi": 450,
+   "drive": 0.014,
+   "train": 0.0,
+   "fly": 0.986,
+   "pairs": 416
+  },
+  {
+   "from_mi": 450,
+   "to_mi": 500,
+   "drive": 0.0,
+   "train": 0.0,
+   "fly": 1.0,
+   "pairs": 414
+  },
+  {
+   "from_mi": 500,
+   "to_mi": 550,
+   "drive": 0.0,
+   "train": 0.0,
+   "fly": 1.0,
+   "pairs": 452
+  },
+  {
+   "from_mi": 550,
+   "to_mi": 600,
+   "drive": 0.0,
+   "train": 0.0,
+   "fly": 1.0,
+   "pairs": 464
+  },
+  {
+   "from_mi": 600,
+   "to_mi": 650,
+   "drive": 0.0,
+   "train": 0.0,
+   "fly": 1.0,
+   "pairs": 482
+  },
+  {
+   "from_mi": 650,
+   "to_mi": 700,
+   "drive": 0.0,
+   "train": 0.0,
+   "fly": 1.0,
+   "pairs": 474
+  },
+  {
+   "from_mi": 700,
+   "to_mi": 750,
+   "drive": 0.0,
+   "train": 0.0,
+   "fly": 1.0,
+   "pairs": 492
+  },
+  {
+   "from_mi": 750,
+   "to_mi": 800,
+   "drive": 0.0,
+   "train": 0.0,
+   "fly": 1.0,
+   "pairs": 454
+  },
+  {
+   "from_mi": 800,
+   "to_mi": 850,
+   "drive": 0.0,
+   "train": 0.0,
+   "fly": 1.0,
+   "pairs": 450
+  },
+  {
+   "from_mi": 850,
+   "to_mi": 900,
+   "drive": 0.0,
+   "train": 0.0,
+   "fly": 1.0,
+   "pairs": 480
+  },
+  {
+   "from_mi": 900,
+   "to_mi": 950,
+   "drive": 0.0,
+   "train": 0.0,
+   "fly": 1.0,
+   "pairs": 476
+  },
+  {
+   "from_mi": 950,
+   "to_mi": 1000,
+   "drive": 0.0,
+   "train": 0.004,
+   "fly": 0.996,
+   "pairs": 448
+  },
+  {
+   "from_mi": 1000,
+   "to_mi": 3000,
+   "drive": 0.0,
+   "train": 0.006,
+   "fly": 0.994,
+   "pairs": 7598
+  }
+ ],
+ "train_wins": [
+  [
+   "New York, NY",
+   "Washington, DC"
+  ],
+  [
+   "New York, NY",
+   "Philadelphia, PA"
+  ],
+  [
+   "New York, NY",
+   "Baltimore, MD"
+  ],
+  [
+   "New York, NY",
+   "Providence, RI"
+  ],
+  [
+   "New York, NY",
+   "Wilmington, DE"
+  ],
+  [
+   "Chicago, IL",
+   "Milwaukee, WI"
+  ],
+  [
+   "Chicago, IL",
+   "Springfield, IL"
+  ],
+  [
+   "Chicago, IL",
+   "Green Bay, WI"
+  ],
+  [
+   "Washington, DC",
+   "New York, NY"
+  ],
+  [
+   "Washington, DC",
+   "Philadelphia, PA"
+  ],
+  [
+   "Washington, DC",
+   "Baltimore, MD"
+  ],
+  [
+   "Washington, DC",
+   "Wilmington, DE"
+  ],
+  [
+   "Washington, DC",
+   "Atlantic City, NJ"
+  ],
+  [
+   "Philadelphia, PA",
+   "New York, NY"
+  ],
+  [
+   "Philadelphia, PA",
+   "Washington, DC"
+  ],
+  [
+   "Philadelphia, PA",
+   "Baltimore, MD"
+  ],
+  [
+   "Philadelphia, PA",
+   "Sacramento, CA"
+  ],
+  [
+   "Philadelphia, PA",
+   "Oklahoma City, OK"
+  ],
+  [
+   "Philadelphia, PA",
+   "Albuquerque, NM"
+  ],
+  [
+   "Philadelphia, PA",
+   "Wilmington, DE"
+  ],
+  [
+   "Philadelphia, PA",
+   "Jackson, MS"
+  ],
+  [
+   "Philadelphia, PA",
+   "Santa Fe, NM"
+  ],
+  [
+   "Boston, MA",
+   "Providence, RI"
+  ],
+  [
+   "San Francisco, CA",
+   "Wilmington, DE"
+  ],
+  [
+   "Baltimore, MD",
+   "New York, NY"
+  ],
+  [
+   "Baltimore, MD",
+   "Washington, DC"
+  ],
+  [
+   "Baltimore, MD",
+   "Philadelphia, PA"
+  ],
+  [
+   "Baltimore, MD",
+   "Wilmington, DE"
+  ],
+  [
+   "Baltimore, MD",
+   "Atlantic City, NJ"
+  ],
+  [
+   "Sacramento, CA",
+   "Philadelphia, PA"
+  ],
+  [
+   "Sacramento, CA",
+   "Wilmington, DE"
+  ],
+  [
+   "Indianapolis, IN",
+   "Milwaukee, WI"
+  ],
+  [
+   "Cleveland, OH",
+   "Rochester, NY"
+  ],
+  [
+   "San Jose, CA",
+   "Wilmington, DE"
+  ],
+  [
+   "Providence, RI",
+   "Boston, MA"
+  ],
+  [
+   "Milwaukee, WI",
+   "Indianapolis, IN"
+  ],
+  [
+   "Milwaukee, WI",
+   "Grand Rapids, MI"
+  ],
+  [
+   "Oklahoma City, OK",
+   "Philadelphia, PA"
+  ],
+  [
+   "Hartford, CT",
+   "Wilmington, DE"
+  ],
+  [
+   "Grand Rapids, MI",
+   "Milwaukee, WI"
+  ],
+  [
+   "Tucson, AZ",
+   "Wilmington, DE"
+  ],
+  [
+   "Tulsa, OK",
+   "Philadelphia, PA"
+  ],
+  [
+   "Albuquerque, NM",
+   "Philadelphia, PA"
+  ],
+  [
+   "El Paso, TX",
+   "Wilmington, DE"
+  ],
+  [
+   "Boise, ID",
+   "Wilmington, DE"
+  ],
+  [
+   "Spokane, WA",
+   "Wilmington, DE"
+  ],
+  [
+   "Reno, NV",
+   "Philadelphia, PA"
+  ],
+  [
+   "Reno, NV",
+   "Wilmington, DE"
+  ],
+  [
+   "Wichita, KS",
+   "Philadelphia, PA"
+  ],
+  [
+   "Bakersfield, CA",
+   "Wilmington, DE"
+  ],
+  [
+   "Bangor, ME",
+   "Providence, RI"
+  ],
+  [
+   "Burlington, VT",
+   "Providence, RI"
+  ],
+  [
+   "Wilmington, DE",
+   "Washington, DC"
+  ],
+  [
+   "Wilmington, DE",
+   "Philadelphia, PA"
+  ],
+  [
+   "Wilmington, DE",
+   "Baltimore, MD"
+  ],
+  [
+   "Wilmington, DE",
+   "Hartford, CT"
+  ],
+  [
+   "Wilmington, DE",
+   "Albany, NY"
+  ],
+  [
+   "Atlantic City, NJ",
+   "Richmond, VA"
+  ],
+  [
+   "Fargo, ND",
+   "Wilmington, DE"
+  ],
+  [
+   "Bismarck, ND",
+   "Wilmington, DE"
+  ],
+  [
+   "Sioux Falls, SD",
+   "Wilmington, DE"
+  ],
+  [
+   "Rapid City, SD",
+   "Wilmington, DE"
+  ],
+  [
+   "Billings, MT",
+   "Wilmington, DE"
+  ],
+  [
+   "Missoula, MT",
+   "Wilmington, DE"
+  ],
+  [
+   "Whitefish, MT",
+   "Wilmington, DE"
+  ],
+  [
+   "Jackson, WY",
+   "Philadelphia, PA"
+  ],
+  [
+   "Cheyenne, WY",
+   "Wilmington, DE"
+  ],
+  [
+   "Casper, WY",
+   "Wilmington, DE"
+  ],
+  [
+   "Flagstaff, AZ",
+   "Wilmington, DE"
+  ],
+  [
+   "Santa Fe, NM",
+   "Wilmington, DE"
+  ],
+  [
+   "Aspen, CO",
+   "Wilmington, DE"
+  ],
+  [
+   "Shreveport, LA",
+   "Wilmington, DE"
+  ],
+  [
+   "Corpus Christi, TX",
+   "Wilmington, DE"
+  ],
+  [
+   "Lubbock, TX",
+   "Wilmington, DE"
+  ],
+  [
+   "Amarillo, TX",
+   "Wilmington, DE"
+  ],
+  [
+   "Springfield, MO",
+   "Wilmington, DE"
+  ],
+  [
+   "Eugene, OR",
+   "Wilmington, DE"
+  ],
+  [
+   "Santa Barbara, CA",
+   "Wilmington, DE"
+  ],
+  [
+   "Palm Springs, CA",
+   "Baltimore, MD"
+  ],
+  [
+   "Palm Springs, CA",
+   "Wilmington, DE"
+  ],
+  [
+   "St. George, UT",
+   "Wilmington, DE"
+  ],
+  [
+   "Idaho Falls, ID",
+   "Wilmington, DE"
+  ]
+ ],
+ "rush": {
+  "changed_pairs": 545,
+  "pairs": 15006,
+  "avg_extra_min_at_8am": 0.5
+ },
+ "regression": {
+  "intercept": 42.5,
+  "per_mile": 0.1184,
+  "r2": 0.969,
+  "n": 7751
+ },
+ "recommendations": [
+  {
+   "city": "Casper, WY",
+   "now_hours": 9.22,
+   "new_route_to": "Chicago, IL",
+   "after_hours": 8.73,
+   "saved_hours": 0.49,
+   "est_flight_min": 155
+  },
+  {
+   "city": "Bangor, ME",
+   "now_hours": 9.72,
+   "new_route_to": "Denver, CO",
+   "after_hours": 9.25,
+   "saved_hours": 0.47,
+   "est_flight_min": 264
+  },
+  {
+   "city": "Bend, OR",
+   "now_hours": 9.68,
+   "new_route_to": "Chicago, IL",
+   "after_hours": 9.25,
+   "saved_hours": 0.43,
+   "est_flight_min": 243
+  },
+  {
+   "city": "Arcata, CA",
+   "now_hours": 10.13,
+   "new_route_to": "Chicago, IL",
+   "after_hours": 9.71,
+   "saved_hours": 0.42,
+   "est_flight_min": 265
+  },
+  {
+   "city": "Ithaca, NY",
+   "now_hours": 8.98,
+   "new_route_to": "Chicago, IL",
+   "after_hours": 8.57,
+   "saved_hours": 0.41,
+   "est_flight_min": 110
+  },
+  {
+   "city": "Key West, FL",
+   "now_hours": 9.09,
+   "new_route_to": "Denver, CO",
+   "after_hours": 8.75,
+   "saved_hours": 0.34,
+   "est_flight_min": 244
+  },
+  {
+   "city": "San Luis Obispo, CA",
+   "now_hours": 9.27,
+   "new_route_to": "Chicago, IL",
+   "after_hours": 9.03,
+   "saved_hours": 0.24,
+   "est_flight_min": 259
+  },
+  {
+   "city": "Bakersfield, CA",
+   "now_hours": 8.79,
+   "new_route_to": "Chicago, IL",
+   "after_hours": 8.64,
+   "saved_hours": 0.15,
+   "est_flight_min": 249
+  },
+  {
+   "city": "Whitefish, MT",
+   "now_hours": 8.93,
+   "new_route_to": "Atlanta, GA",
+   "after_hours": 8.82,
+   "saved_hours": 0.11,
+   "est_flight_min": 260
+  },
+  {
+   "city": "Eugene, OR",
+   "now_hours": 9.06,
+   "new_route_to": "Dallas, TX",
+   "after_hours": 8.95,
+   "saved_hours": 0.11,
+   "est_flight_min": 233
+  }
+ ],
+ "busiest_pair": {
+  "pair": [
+   "New York, NY",
+   "Miami, FL"
+  ],
+  "passengers": 4005481
+ }
+}

@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Door to Door</title>
+<meta name="description" content="A daily travel puzzle: get between two US cities as fast as possible by chaining flights, Amtrak trains and drives. Times come from real airline, Amtrak and road data.">
+<meta property="og:title" content="Door to Door: a daily US travel puzzle">
+<meta property="og:description" content="Chain flights, trains and drives to beat the fastest door-to-door route.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#0e1822);--ink:light-dark(#13202c,#e6edf3);--soft:light-dark(#5b6b79,#9fb0bf);
+ --band:light-dark(#1b4f9c,#133b75);--band-ink:#ffffff;--accent:#e4322b;
+ --land:light-dark(#e8eef4,#1b2a37);--line:light-dark(#d5dee7,#2a3b4b);--card:light-dark(#f4f7fa,#15222e);
+ --fly:#2f80ed;--train:#c2185b;--drive:#e39a00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--band);color:var(--band-ink)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 24px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0;font-weight:800}
+header p{margin:0;opacity:.9}
+.ticket{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;margin-top:18px;background:var(--bg);color:var(--ink);border-radius:10px;padding:14px 18px}
+.ticket small{display:block;color:var(--soft);font-size:13px}
+.ticket b{font-size:clamp(20px,3vw,28px);line-height:1.1;font-weight:800}
+.ticket .to{text-align:right}
+.ticket .arrow{font-size:28px;color:var(--accent);font-weight:800}
+.ticket .when{grid-column:1/-1;border-top:2px dashed var(--line);padding-top:8px;font-size:15px}
+main .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:860px){main .wrap{grid-template-columns:minmax(0,1fr)}}
+#map{width:100%;aspect-ratio:1.6;display:block}
+#map .state{fill:var(--land);stroke:var(--bg);stroke-width:1}
+#map .city{fill:var(--soft);opacity:.55;cursor:pointer}
+#map .city.reach{fill:var(--ink);opacity:.9}
+#map .city:hover{opacity:1}
+#map .end{stroke:var(--bg);stroke-width:2}
+#map text{font:600 13px Overpass,Arial,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+#map .leg{fill:none;stroke-width:3.5;stroke-linecap:round}
+#map .best{fill:none;stroke-width:2.5;stroke-dasharray:6 6;opacity:.9}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--soft);margin:6px 0 0}
+.legend span::before{content:"";display:inline-block;width:18px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle;background:var(--c)}
+.panel{background:var(--card);border-radius:12px;padding:16px}
+.status{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;margin-bottom:12px}
+.status b{font-size:20px;line-height:1.2}
+.status .clock{font-size:20px;font-weight:800}
+.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+button{font:inherit;color:inherit;cursor:pointer}
+.tabs button{min-height:44px;border:2px solid var(--line);background:var(--bg);border-radius:8px;font-weight:600}
+.tabs button[aria-pressed=true]{border-color:var(--c);background:var(--c);color:#fff}
+.tabs button:disabled{opacity:.4;cursor:not-allowed}
+input{font:inherit;font-size:16px;width:100%;min-height:44px;margin:10px 0 6px;padding:8px 12px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#opts{list-style:none;margin:0;padding:0;max-height:330px;overflow-y:auto;border-top:1px solid var(--line)}
+#opts button{width:100%;min-height:44px;display:flex;justify-content:space-between;gap:10px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:8px 4px}
+#opts button:hover{background:var(--bg)}
+#opts .t{color:var(--soft);white-space:nowrap;font-size:14px}
+#opts .dest{color:var(--accent);font-weight:800}
+.note{color:var(--soft);font-size:14px;margin:6px 0 0}
+h2{font-size:20px;margin:18px 0 6px}
+ol.trip{list-style:none;margin:0;padding:0}
+ol.trip li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--line)}
+ol.trip .m{font-weight:800;color:var(--c);width:3.6em}
+ol.trip .w{grid-column:2/-1;color:var(--soft);font-size:14px;margin-top:-4px}
+ol.trip .r{white-space:nowrap;font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.row button{min-height:44px;padding:0 16px;border-radius:8px;border:2px solid var(--line);background:var(--bg);font-weight:600}
+.row button.go{background:var(--accent);border-color:var(--accent);color:#fff}
+#result{display:none}
+#result.on{display:block}
+.score{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0 4px}
+.score div{background:var(--bg);border-radius:8px;padding:10px}
+.score small{display:block;color:var(--soft);font-size:13px}
+.score b{font-size:clamp(20px,3vw,26px);line-height:1.1}
+.score .hit{background:var(--accent);color:#fff}
+.score .hit small{color:#fff;opacity:.85}
+.bar{height:12px;background:var(--line);border-radius:6px;overflow:hidden;margin:8px 0 2px}
+.bar i{display:block;height:100%;background:var(--accent)}
+footer{background:var(--band);color:var(--band-ink)}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px 32px}
+footer h2{margin-top:0}
+footer ul{margin:0;padding-left:18px}
+footer li{margin:3px 0}
+footer p{margin:0 0 8px}
+#loading{color:var(--soft)}
+@media(prefers-reduced-motion:no-preference){#opts button,.tabs button{transition:background .15s}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div><h1>Door to Door</h1><p id="sub">Daily travel puzzle</p></div>
+  <p>Fly, take the train or drive. Find the fastest way there.</p>
+ </div>
+ <div class="wrap">
+  <div class="ticket" aria-live="polite">
+   <div><small>From</small><b id="from">Loading…</b></div>
+   <div class="arrow" aria-hidden="true">→</div>
+   <div class="to"><small>To</small><b id="to"></b></div>
+   <div class="when" id="when"></div>
+  </div>
+ </div>
+</header>
+
+<main class="band">
+ <div class="wrap">
+  <section>
+   <svg id="map" role="img" aria-label="Map of the United States showing your route"></svg>
+   <p class="legend"><span style="--c:var(--fly)">Flight</span><span style="--c:var(--train)">Train</span><span style="--c:var(--drive)">Drive</span><span id="bestkey" hidden style="--c:var(--soft)">Fastest route (dashed)</span></p>
+   <p class="note">Tip: click a city on the map to travel there by the mode you have selected.</p>
+  </section>
+
+  <section class="panel">
+   <div class="status">
+    <div><small class="note">You are in</small><br><b id="here"></b></div>
+    <div style="text-align:right"><small class="note">Clock</small><br><span class="clock" id="clock"></span></div>
+   </div>
+   <div id="play">
+    <div class="tabs" role="group" aria-label="Travel mode">
+     <button id="t-fly" style="--c:var(--fly)" data-m="fly">Fly</button>
+     <button id="t-train" style="--c:var(--train)" data-m="train">Train</button>
+     <button id="t-drive" style="--c:var(--drive)" data-m="drive">Drive</button>
+    </div>
+    <label for="q" class="note" style="display:block;margin-top:8px">Where to next?</label>
+    <input id="q" type="search" placeholder="Filter cities" autocomplete="off">
+    <ul id="opts"><li id="loading">Loading travel data…</li></ul>
+    <p class="note" id="hint"></p>
+   </div>
+
+   <div id="result">
+    <h2 id="verdict"></h2>
+    <div class="score">
+     <div><small>Your trip</small><b id="yours"></b></div>
+     <div><small>Fastest possible</small><b id="best"></b></div>
+     <div class="hit"><small>Efficiency</small><b id="eff"></b></div>
+    </div>
+    <div class="bar"><i id="effbar"></i></div>
+    <h2>The fastest route</h2>
+    <ol class="trip" id="besttrip"></ol>
+   </div>
+
+   <h2>Your trip</h2>
+   <ol class="trip" id="trip"></ol>
+   <p class="note" id="empty">No legs yet. Pick a mode and a city to start.</p>
+   <div class="row">
+    <button id="undo">Undo last leg</button>
+    <button id="reset">Start over</button>
+    <button id="giveup">Show the answer</button>
+   </div>
+  </section>
+ </div>
+</main>
+
+<footer class="band">
+ <div class="wrap">
+  <div>
+   <h2>How times are calculated</h2>
+   <ul id="rules"></ul>
+  </div>
+  <div>
+   <h2>The data</h2>
+   <p>Flights: BTS T-100 Domestic Segment data, every scheduled nonstop route flown in the US from Oct 2025 to Sep 2026, with average gate-to-gate times and frequency.</p>
+   <p>Trains: Amtrak's published schedule (GTFS), typical week of Jan 13, 2027.</p>
+   <p>Driving: road distances and times from OSRM on OpenStreetMap, calibrated to typical real-world times.</p>
+   <p class="note" style="color:inherit;opacity:.85">Times are typical averages, not live schedules. Known simplifications: time zones are ignored on the clock, and multi-airport cities are treated as one airport.</p>
+   <p><a href="insights/" style="color:inherit;font-weight:700">See what the data says: Door to Door insights →</a></p>
+  </div>
+ </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const MODES = ["fly", "train", "drive"];
+const NAMES = {fly: "Fly", train: "Train", drive: "Drive"};
+
+let D, C, ADJ, A, US;           // data, cities, adjacency, assumptions, map shapes
+let puzzle, state = {legs: [], done: false, mode: "fly"};
+
+// ---------- time helpers ----------
+const hm = m => { m = Math.round(m); const h = Math.floor(m / 60), r = m % 60; return h ? `${h}h ${String(r).padStart(2, "0")}m` : `${r}m`; };
+const clock = m => {
+  m = Math.round(m); const day = Math.floor(m / 1440), c = ((m % 1440) + 1440) % 1440;
+  let h = Math.floor(c / 60); const mm = String(c % 60).padStart(2, "0"), ap = h < 12 ? "AM" : "PM";
+  h = h % 12 || 12;
+  return `${h}:${mm} ${ap}` + (day ? ` (+${day} day${day > 1 ? "s" : ""})` : "");
+};
+const toMin = s => { const [h, m] = s.split(":").map(Number); return h * 60 + m; };
+const freq = pw => pw >= 7 ? `${Math.round(pw / 7)}/day` : `${Math.max(1, Math.round(pw))}/week`;
+const cname = i => `${C[i][0]}, ${C[i][1]}`;
+
+// ---------- the travel model (a direct port of scripts/route_finder.py) ----------
+let DEPART, ARRIVE, MIN_CONN, PRIME, SHOULDER, BIG;
+function setupModel() {
+  const F = A.flying, R = A.rail, T = A.traffic;
+  DEPART = {fly: F.city_to_airport_min + F.pre_departure_buffer_min, train: R.pre_departure_buffer_min, drive: 0};
+  ARRIVE = {fly: F.arrival_to_city_min, train: R.arrival_exit_min, drive: 0};
+  MIN_CONN = {fly: F.min_connection_min, train: R.min_connection_min};
+  PRIME = T.prime_rush_windows.map(w => w.map(toMin));
+  SHOULDER = T.shoulder_rush_windows.map(w => w.map(toMin));
+  BIG = new Set(T.big_metros);
+}
+function connectionWait(mode, pw) {
+  const K = A.connections, perDay = pw / 7;
+  const gapH = perDay >= 1 ? K.service_hours_per_day / perDay : 24 * 7 / pw;
+  return MIN_CONN[mode] + Math.min(gapH / 2, K.max_extra_wait_hours) * 60;
+}
+function transition(prev, mode, pw) {
+  if (prev == null) return DEPART[mode];
+  if (prev === mode) return connectionWait(mode, pw);
+  const wait = (mode === "drive" || prev === "drive") ? 0 : connectionWait(mode, pw) - MIN_CONN[mode];
+  return ARRIVE[prev] + DEPART[mode] + wait;
+}
+function rush(c) {
+  c = ((c % 1440) + 1440) % 1440;
+  if (PRIME.some(([a, b]) => a <= c && c < b)) return A.traffic.prime_rush_penalty_min;
+  if (SHOULDER.some(([a, b]) => a <= c && c < b)) return A.traffic.shoulder_rush_penalty_min;
+  return 0;
+}
+function driveMinutes(o, d, base, c) {
+  let pen = BIG.has(cname(o)) ? rush(c) : 0;
+  if (BIG.has(cname(d))) pen += rush(c + pen + base);
+  return [base + pen, pen];
+}
+function buildAdjacency() {
+  ADJ = C.map(() => []);
+  for (const [a, b, min, pw, where, who] of D.fly) ADJ[a].push({to: b, mode: "fly", min, pw, where, who});
+  for (const [a, b, min, pw, where, who] of D.train) ADJ[a].push({to: b, mode: "train", min, pw, where, who});
+  D.drive.forEach((row, a) => row.forEach((min, b) => { if (min >= 0 && a !== b) ADJ[a].push({to: b, mode: "drive", min, pw: null}); }));
+}
+
+// Dijkstra over (city, how you arrived). Small binary heap.
+function fastest(src, dst, depart) {
+  const key = (c, m) => c * 4 + (m == null ? 3 : MODES.indexOf(m));
+  const best = new Map([[key(src, null), 0]]), back = new Map();
+  const heap = [[0, src, null]];
+  const push = x => { heap.push(x); let i = heap.length - 1; while (i) { const p = (i - 1) >> 1; if (heap[p][0] <= heap[i][0]) break; [heap[p], heap[i]] = [heap[i], heap[p]]; i = p; } };
+  const pop = () => { const top = heap[0], last = heap.pop(); if (heap.length) { heap[0] = last; let i = 0; for (;;) { const l = 2 * i + 1, r = l + 1; let s = i; if (l < heap.length && heap[l][0] < heap[s][0]) s = l; if (r < heap.length && heap[r][0] < heap[s][0]) s = r; if (s === i) break; [heap[s], heap[i]] = [heap[i], heap[s]]; i = s; } } return top; };
+  while (heap.length) {
+    const [t, city, how] = pop();
+    if (t > (best.get(key(city, how)) ?? Infinity)) continue;
+    for (const e of ADJ[city]) {
+      if (how === "drive" && e.mode === "drive") continue;
+      const wait = transition(how, e.mode, e.pw);
+      let min = e.min;
+      if (e.mode === "drive") min = driveMinutes(city, e.to, e.min, depart + t + wait)[0];
+      const nt = t + wait + min, k = key(e.to, e.mode);
+      if (nt < (best.get(k) ?? Infinity)) { best.set(k, nt); back.set(k, [key(city, how), city, how, e]); push([nt, e.to, e.mode]); }
+    }
+  }
+  let total = Infinity, endMode = null;
+  for (const m of MODES) { const v = best.get(key(dst, m)); if (v != null && v + ARRIVE[m] < total) { total = v + ARRIVE[m]; endMode = m; } }
+  if (endMode == null) return null;
+  const legs = []; let k = key(dst, endMode);
+  while (back.has(k)) { const [pk, city, , e] = back.get(k); legs.unshift({from: city, to: e.to, mode: e.mode, edge: e}); k = pk; }
+  return {total, legs};
+}
+
+// Time a list of legs exactly as the model does.
+function timeline(legs, depart) {
+  let t = 0, prev = null; const out = [];
+  for (const L of legs) {
+    const wait = transition(prev, L.mode, L.edge.pw);
+    let min = L.edge.min, pen = 0;
+    if (L.mode === "drive") [min, pen] = driveMinutes(L.from, L.to, L.edge.min, depart + t + wait);
+    out.push({...L, wait, min, pen, leave: depart + t + wait, arrive: depart + t + wait + min});
+    t += wait + min; prev = L.mode;
+  }
+  const end = prev ? ARRIVE[prev] : 0;
+  return {rows: out, total: t + end, end};
+}
+
+// ---------- puzzle of the day ----------
+function pickPuzzle() {
+  const now = new Date(), [y, m, d] = D.launch.split("-").map(Number);
+  const n = Math.max(0, Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(y, m - 1, d)) / 864e5));
+  const [a, b, dep] = D.puzzles[n % D.puzzles.length];
+  const label = now.toLocaleDateString(undefined, {weekday: "long", month: "long", day: "numeric", year: "numeric"});
+  return {n: n + 1, from: a, to: b, depart: toMin(dep), label};
+}
+
+// ---------- state ----------
+const here = () => state.legs.length ? state.legs[state.legs.length - 1][1] : puzzle.from;
+const lastMode = () => state.legs.length ? state.legs[state.legs.length - 1][2] : null;
+const edgeOf = (a, b, m) => ADJ[a].find(e => e.to === b && e.mode === m);
+const legObjs = () => state.legs.map(([a, b, m]) => ({from: a, to: b, mode: m, edge: edgeOf(a, b, m)}));
+function save() {
+  try { localStorage.setItem("d2d-" + puzzle.n, JSON.stringify(state)); } catch (e) {}
+}
+function addLeg(to, mode) {
+  if (state.done) return;
+  const from = here();
+  if (mode === "drive" && lastMode() === "drive") {
+    // Two drives in a row become one continuous drive from the earlier start.
+    const [start] = state.legs.pop();
+    if (start !== to) state.legs.push([start, to, "drive"]);
+  } else state.legs.push([from, to, mode]);
+  state.q = "";
+  if (here() === puzzle.to) state.done = true;
+  save(); render();
+}
+
+// ---------- rendering ----------
+function tripRows(tl, mark) {
+  return tl.rows.map((r, i) => {
+    const e = r.edge, prev = i ? tl.rows[i - 1].mode : null;
+    const detail = r.mode === "fly" ? `${e.where} · ${e.who.slice(0, 3).join(", ")}` :
+                   r.mode === "train" ? `${e.where} · ${e.who.slice(0, 2).join(", ")}` :
+                   (r.pen ? `includes ${r.pen} min of rush hour` : "");
+    const why = prev === r.mode ? (r.mode === "fly" ? "connecting between flights" : "connecting between trains")
+      : prev ? `switching from ${{fly: "flying", train: "the train", drive: "driving"}[prev]}${r.mode === "fly" ? " and through security" : ""}`
+      : r.mode === "fly" ? "getting to the airport and through security" : "getting to the station";
+    const waitTxt = r.wait ? `${hm(r.wait)} ${why}` : "";
+    return `<li style="--c:var(--${r.mode})"><span class="m">${NAMES[r.mode]}</span><span>${esc(cname(r.from))} → <b>${esc(cname(r.to))}</b></span><span class="r">${hm(r.min)}</span>
+      <span class="w">Leave ${clock(r.leave)}${waitTxt ? " after " + waitTxt : ""}${detail ? " · " + esc(detail) : ""}</span></li>`;
+  }).join("") + (tl.rows.length && tl.end ? `<li><span class="m"></span><span class="note">Into ${esc(cname(tl.rows[tl.rows.length - 1].to))}</span><span class="r">${hm(tl.end)}</span></li>` : "");
+}
+
+function render() {
+  const cur = here(), legs = legObjs(), tl = timeline(legs, puzzle.depart);
+  $("here").textContent = cname(cur);
+  $("clock").textContent = clock(puzzle.depart + (state.done ? tl.total : tl.rows.reduce((s, r) => s + r.wait + r.min, 0)));
+  $("trip").innerHTML = tripRows(tl);
+  $("empty").hidden = legs.length > 0;
+  $("undo").disabled = !legs.length || state.gaveUp;
+  $("play").hidden = state.done;
+
+  // Mode tabs and options from the current city.
+  const opts = {fly: [], train: [], drive: []};
+  for (const e of ADJ[cur]) opts[e.mode].push(e);
+  for (const m of MODES) {
+    const b = $("t-" + m);
+    b.setAttribute("aria-pressed", String(state.mode === m));
+    b.textContent = `${NAMES[m]} (${opts[m].length})`;
+  }
+  const q = ($("q").value || "").toLowerCase();
+  const list = opts[state.mode]
+    .filter(e => cname(e.to).toLowerCase().includes(q))
+    .sort((a, b) => (b.to === puzzle.to) - (a.to === puzzle.to) || cname(a.to).localeCompare(cname(b.to)));
+  $("opts").innerHTML = list.length ? list.map(e => {
+    const extra = e.mode === "drive" ? (e.min > 240 ? "incl. rest stops" : "") : freq(e.pw);
+    return `<li><button data-to="${e.to}" class="${e.to === puzzle.to ? "dest" : ""}"><span>${esc(cname(e.to))}</span><span class="t">${hm(e.min)}${extra ? " · " + extra : ""}</span></button></li>`;
+  }).join("") : `<li class="note" style="padding:10px 4px">No ${NAMES[state.mode].toLowerCase()} options from here${q ? " match that filter" : ""}.</li>`;
+  $("hint").textContent = state.mode === "drive" && lastMode() === "drive"
+    ? "You just drove here, so another drive replaces it with one continuous drive from where you started."
+    : state.mode === "fly" ? "Leg times are gate to gate. Airport time and connections are added automatically." : "";
+
+  // Result.
+  $("result").classList.toggle("on", state.done);
+  $("bestkey").hidden = !state.done;
+  if (state.done) {
+    const best = fastest(puzzle.from, puzzle.to, puzzle.depart), btl = timeline(best.legs, puzzle.depart);
+    $("besttrip").innerHTML = tripRows(btl);
+    if (state.gaveUp) {
+      $("verdict").textContent = "Here's how to get there fastest.";
+      $("yours").textContent = "—"; $("eff").textContent = "—"; $("effbar").style.width = "0";
+    } else {
+      const eff = Math.min(100, Math.round(btl.total / tl.total * 100));
+      $("yours").textContent = hm(tl.total);
+      $("eff").textContent = eff + "%";
+      $("effbar").style.width = eff + "%";
+      $("verdict").textContent = tl.total < btl.total - 0.5 ? `You beat the route-finder by ${hm(btl.total - tl.total)}!` :
+        eff >= 100 ? "Perfect. You found the fastest route." :
+        eff >= 90 ? `So close: ${hm(tl.total - btl.total)} off the best.` :
+        eff >= 70 ? `You made it, ${hm(tl.total - btl.total)} behind the best route.` : `You made it, but there was a much faster way.`;
+    }
+    $("best").textContent = hm(btl.total);
+    state.bestLegs = best.legs.map(l => [l.from, l.to, l.mode]);
+  } else state.bestLegs = null;
+  drawMap();
+}
+
+// ---------- map ----------
+let proj;
+function drawMap() {
+  const svg = d3.select("#map"), w = $("map").clientWidth || 600, h = Math.round(w / 1.6);
+  svg.attr("viewBox", `0 0 ${w} ${h}`);
+  const states = topojson.feature(US, US.objects.states);
+  proj = d3.geoAlbersUsa().fitSize([w - 16, h - 16], states);
+  const path = d3.geoPath(proj), P = i => proj([C[i][3], C[i][2]]);
+  const cur = here(), reach = new Set(ADJ[cur].filter(e => e.mode === state.mode).map(e => e.to));
+  const line = (legs, cls) => legs.map(([a, b, m]) => { const p = P(a), q = P(b); return p && q ? `<line class="${cls}" x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="var(--${m})"/>` : ""; }).join("");
+  const dots = C.map((c, i) => { const p = P(i); return p ? `<circle class="city${!state.done && reach.has(i) ? " reach" : ""}" data-i="${i}" cx="${p[0]}" cy="${p[1]}" r="${reach.has(i) ? 4 : 3}"><title>${esc(cname(i))}</title></circle>` : ""; }).join("");
+  const end = (i, col, label, above) => { const p = P(i); return p ? `<circle class="end" cx="${p[0]}" cy="${p[1]}" r="8" fill="${col}"/><text x="${p[0]}" y="${p[1] + (above ? -14 : 24)}" text-anchor="middle">${esc(label)}</text>` : ""; };
+  const pf = P(puzzle.from), pt = P(puzzle.to), fromAbove = pf && pt ? pf[1] <= pt[1] : true;
+  const curMark = (() => { const p = P(cur); return cur !== puzzle.from && cur !== puzzle.to && p ? `<circle cx="${p[0]}" cy="${p[1]}" r="9" fill="none" stroke="var(--ink)" stroke-width="2.5"/>` : ""; })();
+  svg.html(
+    states.features.map(f => path(f)).filter(Boolean).map(d => `<path class="state" d="${d}"/>`).join("") +
+    (state.bestLegs ? line(state.bestLegs, "best") : "") + line(state.legs, "leg") + dots + curMark +
+    end(puzzle.from, "var(--ink)", C[puzzle.from][0], fromAbove) + end(puzzle.to, "var(--accent)", C[puzzle.to][0], !fromAbove));
+}
+
+// ---------- events ----------
+document.querySelector(".tabs").addEventListener("click", e => { const m = e.target.closest("button")?.dataset.m; if (m) { state.mode = m; render(); } });
+$("opts").addEventListener("click", e => { const b = e.target.closest("button[data-to]"); if (b) { addLeg(+b.dataset.to, state.mode); $("q").value = ""; render(); } });
+$("q").addEventListener("input", render);
+$("map").addEventListener("click", e => {
+  const i = e.target.dataset?.i; if (i == null || state.done) return;
+  if (edgeOf(here(), +i, state.mode)) { addLeg(+i, state.mode); $("q").value = ""; render(); }
+  else $("hint").textContent = `No ${NAMES[state.mode].toLowerCase()} from ${cname(here())} to ${cname(+i)}. Try another mode.`;
+});
+$("undo").addEventListener("click", () => { if (state.gaveUp) return; state.legs.pop(); state.done = false; save(); render(); });
+$("reset").addEventListener("click", () => { state.legs = []; state.done = false; state.gaveUp = false; save(); render(); });
+$("giveup").addEventListener("click", () => { state.done = true; state.gaveUp = true; save(); render(); });
+const ro = new ResizeObserver(() => US && drawMap()); ro.observe($("map"));
+
+// ---------- start ----------
+async function start() {
+  const [data, us] = await Promise.all([fetch("game-data.json").then(r => r.json()), fetch("us-states.json").then(r => r.json())]);
+  D = data; C = D.cities; A = D.assumptions; US = us;
+  setupModel(); buildAdjacency();
+  puzzle = pickPuzzle();
+  let stored = null; try { stored = JSON.parse(localStorage.getItem("d2d-" + puzzle.n)); } catch (e) {}
+  const s = stored;
+  if (s && Array.isArray(s.legs) && s.legs.every(([a, b, m]) => edgeOf(a, b, m))) Object.assign(state, s);
+  $("sub").textContent = `Puzzle #${puzzle.n} · ${puzzle.label}`;
+  $("from").textContent = cname(puzzle.from);
+  $("to").textContent = cname(puzzle.to);
+  $("when").innerHTML = `Leave at <b>${clock(puzzle.depart)}</b> on a weekday. Rush hour applies.`;
+  const F = A.flying, R = A.rail, K = A.connections, T = A.traffic, Dr = A.driving;
+  $("rules").innerHTML = [
+    `Flying: ${F.city_to_airport_min} min to the airport, arrive ${F.pre_departure_buffer_min} min before departure, ${F.arrival_to_city_min} min from landing to downtown.`,
+    `Connections: at least ${F.min_connection_min} min between flights (${R.min_connection_min} min between trains), plus a wait based on how often the next leg runs.`,
+    `Trains: arrive ${R.pre_departure_buffer_min} min early, ${R.arrival_exit_min} min to leave the station, plus the trip between downtown and the station.`,
+    `Driving: real road times, one driver, ${Dr.break_minutes}-min break every ${Dr.break_every_hours} hours and an ${Dr.overnight_stop_hours}-hour overnight stop after ${Dr.max_driving_hours_per_day} hours behind the wheel.`,
+    `Rush hour: +${T.prime_rush_penalty_min} min (7–9 AM, 4–6 PM) or +${T.shoulder_rush_penalty_min} min (the hour either side) at each end of a drive in the ${T.big_metros.length} biggest metros.`
+  ].map(t => `<li>${esc(t)}</li>`).join("");
+  render();
+  window.D2D = {fastest, timeline, cname, puzzle, C: () => C};
+}
+start();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,838 @@
+origin_city_id,dest_city_id,typical_ride_min,fastest_ride_min,station_access_min,trains_per_week,trains,main_from_station,main_to_station
+"Albany, NY","Boston, MA",297,297,4,7,Lake Shore Limited,ALB,BBY
+"Albany, NY","Buffalo, NY",322,311,18,35,Maple Leaf; Lake Shore Limited; Empire Service,ALB,BUF
+"Albany, NY","Burlington, VT",258,254,22,14,Ethan Allen Express; Adirondack,ALB,BTN
+"Albany, NY","Chicago, IL",953,939,17,14,Lake Shore Limited,ALB,CHI
+"Albany, NY","Cleveland, OH",528,528,3,14,Lake Shore Limited,ALB,CLE
+"Albany, NY","New York, NY",126,118,35,91,Empire Service; Ethan Allen Express; Maple Leaf; Lake Shore Limited; Adirondack,ALB,YNY
+"Albany, NY","Rochester, NY",253,243,3,35,Maple Leaf; Empire Service; Lake Shore Limited,ALB,ROC
+"Albany, NY","Syracuse, NY",167,138,6,35,Empire Service; Maple Leaf; Lake Shore Limited,ALB,SYR
+"Albuquerque, NM","Chicago, IL",1573,1573,1,7,Southwest Chief,ABQ,CHI
+"Albuquerque, NM","Flagstaff, AZ",335,335,0,7,Southwest Chief,ABQ,FLG
+"Albuquerque, NM","Kansas City, MO",1067,1067,2,7,Southwest Chief,ABQ,KCY
+"Albuquerque, NM","Los Angeles, CA",1033,1033,1,7,Southwest Chief,ABQ,LAX
+"Albuquerque, NM","Santa Fe, NM",63,63,30,7,Southwest Chief,ABQ,LMY
+"Atlanta, GA","Baltimore, MD",931,908,23,6,Crescent,ATL,BWI
+"Atlanta, GA","Birmingham, AL",277,277,8,3,Crescent,ATL,BHM
+"Atlanta, GA","Charlotte, NC",275,275,44,6,Crescent,ATL,GAS
+"Atlanta, GA","Greenville, SC",169,169,9,6,Crescent,ATL,GRV
+"Atlanta, GA","New Orleans, LA",784,784,8,3,Crescent,ATL,NOL
+"Atlanta, GA","New York, NY",1128,1074,24,6,Crescent,ATL,NWK
+"Atlanta, GA","Philadelphia, PA",1033,999,8,6,Crescent,ATL,PHL
+"Atlanta, GA","Washington, DC",830,830,22,6,Crescent,ATL,ALX
+"Atlanta, GA","Wilmington, DE",1003,973,7,6,Crescent,ATL,WIL
+"Austin, TX","Chicago, IL",1703,1703,3,10,Texas Eagle,AUS,CHI
+"Austin, TX","Dallas, TX",357,357,3,10,Texas Eagle,AUS,DAL
+"Austin, TX","El Paso, TX",1143,1143,3,3,Texas Eagle,AUS,ELP
+"Austin, TX","Little Rock, AR",846,846,2,10,Texas Eagle,AUS,LRK
+"Austin, TX","Los Angeles, CA",2173,2173,3,3,Texas Eagle,AUS,LAX
+"Austin, TX","Palm Springs, CA",1960,1960,11,3,Texas Eagle,AUS,PSN
+"Austin, TX","San Antonio, TX",204,204,3,10,Texas Eagle,AUS,SAS
+"Austin, TX","Springfield, IL",1477,1477,2,10,Texas Eagle,AUS,SPI
+"Austin, TX","St. Louis, MO",1324,1324,3,10,Texas Eagle,AUS,STL
+"Austin, TX","Tucson, AZ",1538,1538,3,3,Texas Eagle,AUS,TUS
+"Baltimore, MD","Atlanta, GA",929,929,23,7,Crescent,BWI,ATL
+"Baltimore, MD","Birmingham, AL",1231,1231,17,3,Crescent,BWI,BHM
+"Baltimore, MD","Boston, MA",424,370,4,105,Northeast Regional; Acela,BAL,BBY
+"Baltimore, MD","Burlington, VT",706,686,12,7,Vermonter,BAL,ESX
+"Baltimore, MD","Charleston, SC",702,676,17,14,Silver Meteor; Palmetto,BAL,CHS
+"Baltimore, MD","Charleston, WV",662,662,3,3,Cardinal,BAL,CHW
+"Baltimore, MD","Charlotte, NC",600,556,18,14,Crescent; Carolinian,BWI,CLT
+"Baltimore, MD","Chicago, IL",1518,1518,3,3,Cardinal,BAL,CHI
+"Baltimore, MD","Cincinnati, OH",964,964,5,3,Cardinal,BAL,CIN
+"Baltimore, MD","Greenville, SC",730,730,18,7,Crescent,BWI,GRV
+"Baltimore, MD","Hartford, CT",356,322,3,21,Vermonter; Northeast Regional,BAL,HFD
+"Baltimore, MD","Indianapolis, IN",1188,1188,3,3,Cardinal,BAL,IND
+"Baltimore, MD","Jacksonville, FL",952,952,11,7,Silver Meteor,BAL,JAX
+"Baltimore, MD","Miami, FL",1489,1489,37,7,Silver Meteor,BAL,HOL
+"Baltimore, MD","New Orleans, LA",1738,1738,17,3,Crescent,BWI,NOL
+"Baltimore, MD","New York, NY",135,109,19,282,Vermonter; Crescent; Northeast Regional; Silver Meteor; Palmetto; Carolinian; Acela; Cardinal,BAL,NWK
+"Baltimore, MD","Norfolk, VA",354,352,4,14,Northeast Regional,BAL,NFK
+"Baltimore, MD","Orlando, FL",1147,1147,11,7,Silver Meteor,BAL,WPK
+"Baltimore, MD","Philadelphia, PA",69,62,3,289,Cardinal; Vermonter; Acela; Carolinian; Northeast Regional; Silver Meteor; Crescent; Palmetto,BAL,PHL
+"Baltimore, MD","Providence, RI",380,337,3,105,Acela; Northeast Regional,BAL,PVD
+"Baltimore, MD","Raleigh, NC",436,426,17,7,Carolinian,BWI,RGH
+"Baltimore, MD","Richmond, VA",196,167,30,49,Palmetto; Carolinian; Northeast Regional; Silver Meteor,BAL,ASD
+"Baltimore, MD","Savannah, GA",822,791,9,14,Palmetto; Silver Meteor,BAL,SAV
+"Baltimore, MD","Washington, DC",34,13,20,448,Commuter Rail; Acela; Palmetto; Cardinal; Northeast Regional; Silver Meteor; Crescent; Vermonter; Carolinian,BAL,WAS
+"Baltimore, MD","Wilmington, DE",46,42,2,267,Carolinian; Cardinal; Crescent; Acela; Northeast Regional; Silver Meteor; Palmetto; Vermonter,BAL,WIL
+"Birmingham, AL","Atlanta, GA",276,276,8,2,Crescent,BHM,ATL
+"Birmingham, AL","Baltimore, MD",1213,1213,17,2,Crescent,BHM,BWI
+"Birmingham, AL","Charlotte, NC",580,580,38,2,Crescent,BHM,GAS
+"Birmingham, AL","Greenville, SC",474,474,3,2,Crescent,BHM,GRV
+"Birmingham, AL","New Orleans, LA",489,489,2,3,Crescent,BHM,NOL
+"Birmingham, AL","New York, NY",1379,1379,18,2,Crescent,BHM,NWK
+"Birmingham, AL","Philadelphia, PA",1304,1304,2,2,Crescent,BHM,PHL
+"Birmingham, AL","Washington, DC",1135,1135,16,2,Crescent,BHM,ALX
+"Birmingham, AL","Wilmington, DE",1278,1278,1,2,Crescent,BHM,WIL
+"Boston, MA","Albany, NY",313,313,4,7,Lake Shore Limited,BBY,ALB
+"Boston, MA","Baltimore, MD",419,376,4,99,Northeast Regional; Acela,BBY,BAL
+"Boston, MA","Buffalo, NY",692,692,18,7,Lake Shore Limited,BBY,BUF
+"Boston, MA","Chicago, IL",1335,1335,3,7,Lake Shore Limited,BBY,CHI
+"Boston, MA","Cleveland, OH",896,896,3,7,Lake Shore Limited,BBY,CLE
+"Boston, MA","New York, NY",226,205,8,119,Northeast Regional; Acela,BBY,NYP
+"Boston, MA","Norfolk, VA",797,774,4,12,Northeast Regional,BBY,NFK
+"Boston, MA","Philadelphia, PA",348,302,3,112,Northeast Regional; Acela,BBY,PHL
+"Boston, MA","Portland, ME",150,121,4,34,Downeaster,BON,POR
+"Boston, MA","Providence, RI",32,28,3,119,Acela; Northeast Regional,BBY,PVD
+"Boston, MA","Richmond, VA",632,614,33,21,Northeast Regional,BBY,ASD
+"Boston, MA","Rochester, NY",626,626,3,7,Lake Shore Limited,BBY,ROC
+"Boston, MA","Syracuse, NY",534,534,6,7,Lake Shore Limited,BBY,SYR
+"Boston, MA","Washington, DC",448,411,6,99,Northeast Regional; Acela,BBY,WAS
+"Boston, MA","Wilmington, DE",368,327,2,94,Northeast Regional; Acela,BBY,WIL
+"Buffalo, NY","Albany, NY",310,297,18,35,Maple Leaf; Empire Service; Lake Shore Limited,BUF,ALB
+"Buffalo, NY","Boston, MA",679,679,18,7,Lake Shore Limited,BUF,BBY
+"Buffalo, NY","Chicago, IL",633,633,17,14,Lake Shore Limited,BUF,CHI
+"Buffalo, NY","Cleveland, OH",194,194,17,14,Lake Shore Limited,BUF,CLE
+"Buffalo, NY","New York, NY",478,452,36,28,Maple Leaf; Empire Service; Lake Shore Limited,BUF,NYP
+"Buffalo, NY","Rochester, NY",55,50,17,35,Empire Service; Maple Leaf; Lake Shore Limited,BUF,ROC
+"Buffalo, NY","Syracuse, NY",132,124,20,35,Lake Shore Limited; Maple Leaf; Empire Service,BUF,SYR
+"Burlington, VT","Albany, NY",252,249,22,14,Ethan Allen Express; Adirondack,BTN,ALB
+"Burlington, VT","Baltimore, MD",704,692,12,7,Vermonter,ESX,BAL
+"Burlington, VT","Hartford, CT",338,335,11,7,Vermonter,ESX,HFD
+"Burlington, VT","New York, NY",462,382,25,21,Adirondack; Vermonter; Ethan Allen Express,ESX,NYP
+"Burlington, VT","Philadelphia, PA",631,623,11,7,Vermonter,ESX,PHL
+"Burlington, VT","Washington, DC",740,738,22,7,Vermonter,ESX,WAS
+"Burlington, VT","Wilmington, DE",654,646,10,7,Vermonter,ESX,WIL
+"Champaign, IL","Chicago, IL",157,156,2,21,City of New Orleans; Saluki; Illini,CHM,CHI
+"Champaign, IL","Jackson, MS",765,765,2,7,City of New Orleans,CHM,JAN
+"Champaign, IL","Memphis, TN",467,467,4,7,City of New Orleans,CHM,MEM
+"Champaign, IL","New Orleans, LA",1012,1012,2,7,City of New Orleans,CHM,NOL
+"Charleston, SC","Baltimore, MD",676,667,17,14,Silver Meteor; Palmetto,CHS,BAL
+"Charleston, SC","Jacksonville, FL",268,268,24,7,Silver Meteor,CHS,JAX
+"Charleston, SC","Miami, FL",805,805,50,7,Silver Meteor,CHS,HOL
+"Charleston, SC","New York, NY",826,824,32,14,Palmetto; Silver Meteor,CHS,NWK
+"Charleston, SC","Orlando, FL",463,463,24,7,Silver Meteor,CHS,WPK
+"Charleston, SC","Philadelphia, PA",755,754,16,14,Palmetto; Silver Meteor,CHS,PHL
+"Charleston, SC","Richmond, VA",428,428,27,14,Palmetto; Silver Meteor,CHS,RVR
+"Charleston, SC","Savannah, GA",113,107,22,14,Palmetto; Silver Meteor,CHS,SAV
+"Charleston, SC","Washington, DC",560,556,30,14,Palmetto; Silver Meteor,CHS,ALX
+"Charleston, SC","Wilmington, DE",730,729,15,14,Palmetto; Silver Meteor,CHS,WIL
+"Charleston, WV","Baltimore, MD",670,670,3,3,Cardinal,CHW,BAL
+"Charleston, WV","Chicago, IL",856,856,2,3,Cardinal,CHW,CHI
+"Charleston, WV","Cincinnati, OH",302,302,4,3,Cardinal,CHW,CIN
+"Charleston, WV","Indianapolis, IN",526,526,2,3,Cardinal,CHW,IND
+"Charleston, WV","New York, NY",817,817,18,3,Cardinal,CHW,NWK
+"Charleston, WV","Philadelphia, PA",745,745,2,3,Cardinal,CHW,PHL
+"Charleston, WV","Washington, DC",596,596,16,3,Cardinal,CHW,ALX
+"Charleston, WV","Wilmington, DE",719,719,1,3,Cardinal,CHW,WIL
+"Charlotte, NC","Atlanta, GA",348,348,9,7,Crescent,CLT,ATL
+"Charlotte, NC","Baltimore, MD",569,546,18,13,Crescent; Carolinian,CLT,BWI
+"Charlotte, NC","Birmingham, AL",650,650,3,3,Crescent,CLT,BHM
+"Charlotte, NC","Greenville, SC",149,149,4,7,Crescent,CLT,GRV
+"Charlotte, NC","New Orleans, LA",1157,1157,3,3,Crescent,CLT,NOL
+"Charlotte, NC","New York, NY",766,712,19,13,Crescent; Carolinian,CLT,NWK
+"Charlotte, NC","Philadelphia, PA",671,637,3,13,Crescent; Carolinian,CLT,PHL
+"Charlotte, NC","Raleigh, NC",180,163,18,35,Piedmont; Carolinian,CLT,CYN
+"Charlotte, NC","Richmond, VA",432,432,14,7,Carolinian,CLT,RVR
+"Charlotte, NC","Washington, DC",468,468,17,13,Crescent; Carolinian,CLT,ALX
+"Charlotte, NC","Wilmington, DE",641,611,2,13,Crescent; Carolinian,CLT,WIL
+"Chicago, IL","Albany, NY",945,945,31,14,Lake Shore Limited,CHI,SDY
+"Chicago, IL","Albuquerque, NM",1554,1554,1,7,Southwest Chief,CHI,ABQ
+"Chicago, IL","Austin, TX",1737,1737,3,10,Texas Eagle,CHI,AUS
+"Chicago, IL","Baltimore, MD",1486,1486,3,3,Cardinal,CHI,BAL
+"Chicago, IL","Boston, MA",1314,1314,3,7,Lake Shore Limited,CHI,BBY
+"Chicago, IL","Buffalo, NY",623,623,17,14,Lake Shore Limited,CHI,BUF
+"Chicago, IL","Champaign, IL",124,123,29,21,Illini; City of New Orleans; Saluki,CHI,RTL
+"Chicago, IL","Charleston, WV",816,816,2,3,Cardinal,CHI,CHW
+"Chicago, IL","Cincinnati, OH",512,512,4,3,Cardinal,CHI,CIN
+"Chicago, IL","Cleveland, OH",428,365,2,21,Lake Shore Limited; Floridian,CHI,CLE
+"Chicago, IL","Columbia, SC",1725,1725,2,7,Floridian,CHI,CLB
+"Chicago, IL","Dallas, TX",1318,1318,2,10,Texas Eagle,CHI,DAL
+"Chicago, IL","Denver, CO",1136,1136,3,7,California Zephyr,CHI,DEN
+"Chicago, IL","Detroit, MI",299,292,20,21,Wolverine,CHI,DER
+"Chicago, IL","El Paso, TX",2895,2895,2,3,Texas Eagle,CHI,ELP
+"Chicago, IL","Fargo, ND",788,788,1,14,Empire Builder,CHI,FAR
+"Chicago, IL","Flagstaff, AZ",1939,1939,1,7,Southwest Chief,CHI,FLG
+"Chicago, IL","Grand Rapids, MI",244,244,2,7,Pere Marquette,CHI,GRR
+"Chicago, IL","Indianapolis, IN",294,294,2,3,Cardinal,CHI,IND
+"Chicago, IL","Jackson, MS",935,935,2,7,City of New Orleans,CHI,JAN
+"Chicago, IL","Jacksonville, FL",2092,2092,10,7,Floridian,CHI,JAX
+"Chicago, IL","Kansas City, MO",520,443,20,14,Southwest Chief; Lincoln Service Missouri River Runner,CHI,KCY
+"Chicago, IL","Little Rock, AR",787,787,1,10,Texas Eagle,CHI,LRK
+"Chicago, IL","Los Angeles, CA",3281,2637,2,10,Southwest Chief; Texas Eagle,CHI,LAX
+"Chicago, IL","Memphis, TN",637,637,4,7,City of New Orleans,CHI,MEM
+"Chicago, IL","Miami, FL",2766,2766,36,7,Floridian,CHI,HOL
+"Chicago, IL","Milwaukee, WI",73,73,15,62,Borealis; Empire Builder; Hiawatha Service,CHI,MKA
+"Chicago, IL","Minneapolis, MN",471,451,20,21,Empire Builder; Borealis,CHI,MSP
+"Chicago, IL","New Orleans, LA",1182,1182,2,7,City of New Orleans,CHI,NOL
+"Chicago, IL","New York, NY",1422,1212,12,10,Lake Shore Limited; Cardinal,CHI,NWK
+"Chicago, IL","Omaha, NE",549,549,2,7,California Zephyr,CHI,OMA
+"Chicago, IL","Orlando, FL",2279,2279,10,7,Floridian,CHI,WPK
+"Chicago, IL","Palm Springs, CA",3712,3712,10,3,Texas Eagle,CHI,PSN
+"Chicago, IL","Philadelphia, PA",1561,1561,2,3,Cardinal,CHI,PHL
+"Chicago, IL","Pittsburgh, PA",565,565,2,7,Floridian,CHI,PGH
+"Chicago, IL","Portland, OR",2772,2772,2,7,Empire Builder,CHI,PDX
+"Chicago, IL","Raleigh, NC",1441,1441,2,7,Floridian,CHI,RGH
+"Chicago, IL","Reno, NV",2721,2721,1,7,California Zephyr,CHI,RNO
+"Chicago, IL","Richmond, VA",1217,1217,13,7,Floridian,CHI,RVR
+"Chicago, IL","Rochester, NY",690,690,2,14,Lake Shore Limited,CHI,ROC
+"Chicago, IL","Sacramento, CA",3037,3037,33,7,California Zephyr,CHI,RSV
+"Chicago, IL","Salt Lake City, UT",2068,2068,3,7,California Zephyr,CHI,SLC
+"Chicago, IL","San Antonio, TX",1956,1956,2,10,Texas Eagle,CHI,SAS
+"Chicago, IL","San Francisco, CA",3182,3182,25,7,California Zephyr,CHI,RIC
+"Chicago, IL","Santa Fe, NM",1459,1459,31,7,Southwest Chief,CHI,LMY
+"Chicago, IL","Savannah, GA",1898,1898,8,7,Floridian,CHI,SAV
+"Chicago, IL","Seattle, WA",2730,2730,29,7,Empire Builder,CHI,EDM
+"Chicago, IL","Spokane, WA",2259,2259,2,14,Empire Builder,CHI,SPK
+"Chicago, IL","Springfield, IL",170,160,12,38,Lincoln Service; Lincoln Service Missouri River Runner; Texas Eagle,SMT,SPI
+"Chicago, IL","St. Louis, MO",284,277,12,38,Texas Eagle; Lincoln Service Missouri River Runner; Lincoln Service,SMT,STL
+"Chicago, IL","Syracuse, NY",778,778,5,14,Lake Shore Limited,CHI,SYR
+"Chicago, IL","Tampa, FL",2447,2447,2,7,Floridian,CHI,TPA
+"Chicago, IL","Tucson, AZ",3290,3290,2,3,Texas Eagle,CHI,TUS
+"Chicago, IL","Washington, DC",1206,1001,22,10,Cardinal; Floridian,CHI,ALX
+"Chicago, IL","Whitefish, MT",1882,1882,36,14,Empire Builder,CHI,WGL
+"Chicago, IL","Wilmington, DE",1535,1535,1,3,Cardinal,CHI,WIL
+"Cincinnati, OH","Baltimore, MD",964,964,5,3,Cardinal,CIN,BAL
+"Cincinnati, OH","Charleston, WV",294,294,4,3,Cardinal,CIN,CHW
+"Cincinnati, OH","Chicago, IL",544,544,4,3,Cardinal,CIN,CHI
+"Cincinnati, OH","Indianapolis, IN",214,214,4,3,Cardinal,CIN,IND
+"Cincinnati, OH","New York, NY",1111,1111,20,3,Cardinal,CIN,NWK
+"Cincinnati, OH","Philadelphia, PA",1039,1039,4,3,Cardinal,CIN,PHL
+"Cincinnati, OH","Washington, DC",890,890,18,3,Cardinal,CIN,ALX
+"Cincinnati, OH","Wilmington, DE",1013,1013,3,3,Cardinal,CIN,WIL
+"Cleveland, OH","Albany, NY",505,505,31,14,Lake Shore Limited,CLE,SDY
+"Cleveland, OH","Boston, MA",874,874,3,7,Lake Shore Limited,CLE,BBY
+"Cleveland, OH","Buffalo, NY",183,183,17,14,Lake Shore Limited,CLE,BUF
+"Cleveland, OH","Chicago, IL",429,406,2,21,Floridian; Lake Shore Limited,CLE,CHI
+"Cleveland, OH","Columbia, SC",1351,1351,2,7,Floridian,CLE,CLB
+"Cleveland, OH","Jacksonville, FL",1718,1718,10,7,Floridian,CLE,JAX
+"Cleveland, OH","Miami, FL",2392,2392,36,7,Floridian,CLE,HOL
+"Cleveland, OH","New York, NY",772,772,7,7,Lake Shore Limited,CLE,NYP
+"Cleveland, OH","Orlando, FL",1905,1905,10,7,Floridian,CLE,WPK
+"Cleveland, OH","Pittsburgh, PA",191,191,2,7,Floridian,CLE,PGH
+"Cleveland, OH","Raleigh, NC",1067,1067,2,7,Floridian,CLE,RGH
+"Cleveland, OH","Richmond, VA",843,843,13,7,Floridian,CLE,RVR
+"Cleveland, OH","Rochester, NY",250,250,2,14,Lake Shore Limited,CLE,ROC
+"Cleveland, OH","Savannah, GA",1524,1524,8,7,Floridian,CLE,SAV
+"Cleveland, OH","Syracuse, NY",338,338,5,14,Lake Shore Limited,CLE,SYR
+"Cleveland, OH","Tampa, FL",2073,2073,2,7,Floridian,CLE,TPA
+"Cleveland, OH","Washington, DC",627,627,28,7,Floridian,CLE,RKV
+"Columbia, SC","Chicago, IL",1763,1763,2,7,Floridian,CLB,CHI
+"Columbia, SC","Cleveland, OH",1351,1351,2,7,Floridian,CLB,CLE
+"Columbia, SC","Jacksonville, FL",357,357,10,7,Floridian,CLB,JAX
+"Columbia, SC","Miami, FL",1031,1031,36,7,Floridian,CLB,HOL
+"Columbia, SC","Orlando, FL",544,544,10,7,Floridian,CLB,WPK
+"Columbia, SC","Pittsburgh, PA",1158,1158,2,7,Floridian,CLB,PGH
+"Columbia, SC","Raleigh, NC",242,242,17,7,Floridian,CLB,CYN
+"Columbia, SC","Richmond, VA",501,501,13,7,Floridian,CLB,RVR
+"Columbia, SC","Savannah, GA",163,163,8,7,Floridian,CLB,SAV
+"Columbia, SC","Tampa, FL",712,712,2,7,Floridian,CLB,TPA
+"Columbia, SC","Washington, DC",621,621,16,7,Floridian,CLB,ALX
+"Dallas, TX","Austin, TX",389,389,3,10,Texas Eagle,DAL,AUS
+"Dallas, TX","Chicago, IL",1326,1326,2,10,Texas Eagle,DAL,CHI
+"Dallas, TX","El Paso, TX",1547,1547,2,3,Texas Eagle,DAL,ELP
+"Dallas, TX","Little Rock, AR",469,469,1,10,Texas Eagle,DAL,LRK
+"Dallas, TX","Los Angeles, CA",2577,2577,2,3,Texas Eagle,DAL,LAX
+"Dallas, TX","Palm Springs, CA",2364,2364,10,3,Texas Eagle,DAL,PSN
+"Dallas, TX","San Antonio, TX",608,608,2,10,Texas Eagle,DAL,SAS
+"Dallas, TX","Springfield, IL",1100,1100,1,10,Texas Eagle,DAL,SPI
+"Dallas, TX","St. Louis, MO",947,947,2,10,Texas Eagle,DAL,STL
+"Dallas, TX","Tucson, AZ",1942,1942,2,3,Texas Eagle,DAL,TUS
+"Denver, CO","Chicago, IL",1120,1120,3,7,California Zephyr,DEN,CHI
+"Denver, CO","Omaha, NE",535,535,3,7,California Zephyr,DEN,OMA
+"Denver, CO","Reno, NV",1535,1535,2,7,California Zephyr,DEN,RNO
+"Denver, CO","Sacramento, CA",1851,1851,34,7,California Zephyr,DEN,RSV
+"Denver, CO","Salt Lake City, UT",882,882,4,7,California Zephyr,DEN,SLC
+"Denver, CO","San Francisco, CA",1996,1996,26,7,California Zephyr,DEN,RIC
+"Detroit, MI","Chicago, IL",273,272,48,21,Wolverine,DER,HMI
+"El Paso, TX","Austin, TX",991,991,3,3,Texas Eagle,ELP,AUS
+"El Paso, TX","Chicago, IL",2704,2704,2,3,Texas Eagle,ELP,CHI
+"El Paso, TX","Dallas, TX",1358,1358,2,3,Texas Eagle,ELP,DAL
+"El Paso, TX","Houston, TX",1110,1110,2,3,Sunset Limited,ELP,HOS
+"El Paso, TX","Little Rock, AR",1847,1847,1,3,Texas Eagle,ELP,LRK
+"El Paso, TX","Los Angeles, CA",1005,1005,2,6,Texas Eagle; Sunset Limited,ELP,LAX
+"El Paso, TX","New Orleans, LA",1735,1735,2,3,Sunset Limited,ELP,NOL
+"El Paso, TX","Palm Springs, CA",792,792,10,6,Sunset Limited; Texas Eagle,ELP,PSN
+"El Paso, TX","San Antonio, TX",742,735,2,6,Texas Eagle; Sunset Limited,ELP,SAS
+"El Paso, TX","Springfield, IL",2478,2478,1,3,Texas Eagle,ELP,SPI
+"El Paso, TX","St. Louis, MO",2325,2325,2,3,Texas Eagle,ELP,STL
+"El Paso, TX","Tucson, AZ",370,370,2,6,Sunset Limited; Texas Eagle,ELP,TUS
+"Eugene, OR","Los Angeles, CA",1649,1649,25,7,Coast Starlight,EUG,BUR
+"Eugene, OR","Portland, OR",113,113,24,21,Coast Starlight; Amtrak Cascades,EUG,ORC
+"Eugene, OR","Sacramento, CA",793,793,2,7,Coast Starlight,EUG,SAC
+"Eugene, OR","San Francisco, CA",914,914,18,7,Coast Starlight,EUG,EMY
+"Eugene, OR","San Jose, CA",1019,1019,3,7,Coast Starlight,EUG,SJC
+"Eugene, OR","San Luis Obispo, CA",1329,1329,2,7,Coast Starlight,EUG,SLO
+"Eugene, OR","Santa Barbara, CA",1497,1497,2,7,Coast Starlight,EUG,SBA
+"Eugene, OR","Seattle, WA",359,359,23,21,Amtrak Cascades; Coast Starlight,EUG,TUK
+"Fargo, ND","Chicago, IL",763,763,32,14,Empire Builder,FAR,GLN
+"Fargo, ND","Milwaukee, WI",688,688,1,14,Empire Builder,FAR,MKE
+"Fargo, ND","Minneapolis, MN",304,304,19,14,Empire Builder,FAR,MSP
+"Fargo, ND","Portland, OR",1984,1984,1,7,Empire Builder,FAR,PDX
+"Fargo, ND","Seattle, WA",1942,1942,28,7,Empire Builder,FAR,EDM
+"Fargo, ND","Spokane, WA",1471,1471,1,14,Empire Builder,FAR,SPK
+"Fargo, ND","Whitefish, MT",1094,1094,35,14,Empire Builder,FAR,WGL
+"Flagstaff, AZ","Albuquerque, NM",362,362,0,7,Southwest Chief,FLG,ABQ
+"Flagstaff, AZ","Chicago, IL",1985,1985,1,7,Southwest Chief,FLG,CHI
+"Flagstaff, AZ","Kansas City, MO",1479,1479,2,7,Southwest Chief,FLG,KCY
+"Flagstaff, AZ","Los Angeles, CA",692,692,1,7,Southwest Chief,FLG,LAX
+"Flagstaff, AZ","Santa Fe, NM",475,475,30,7,Southwest Chief,FLG,LMY
+"Grand Rapids, MI","Chicago, IL",248,248,2,7,Pere Marquette,GRR,CHI
+"Greenville, SC","Atlanta, GA",192,192,9,7,Crescent,GRV,ATL
+"Greenville, SC","Baltimore, MD",757,734,18,6,Crescent,GRV,BWI
+"Greenville, SC","Birmingham, AL",494,494,3,3,Crescent,GRV,BHM
+"Greenville, SC","Charlotte, NC",101,101,39,6,Crescent,GRV,GAS
+"Greenville, SC","New Orleans, LA",1001,1001,3,3,Crescent,GRV,NOL
+"Greenville, SC","New York, NY",954,900,19,6,Crescent,GRV,NWK
+"Greenville, SC","Philadelphia, PA",859,825,3,6,Crescent,GRV,PHL
+"Greenville, SC","Washington, DC",656,656,17,6,Crescent,GRV,ALX
+"Greenville, SC","Wilmington, DE",829,799,2,6,Crescent,GRV,WIL
+"Harrisburg, PA","New York, NY",187,171,18,82,Keystone Service; Pennsylvanian,HAR,NWK
+"Harrisburg, PA","Philadelphia, PA",101,90,2,86,Pennsylvanian; Keystone Service,HAR,PHL
+"Harrisburg, PA","Pittsburgh, PA",332,329,2,14,Pennsylvanian,HAR,PGH
+"Harrisburg, PA","Wilmington, DE",65,60,41,62,Keystone Service,HAR,DOW
+"Hartford, CT","Baltimore, MD",373,349,3,20,Northeast Regional; Vermonter,HFD,BAL
+"Hartford, CT","Burlington, VT",364,361,11,7,Vermonter,HFD,ESX
+"Hartford, CT","New York, NY",161,141,22,20,Northeast Regional; Vermonter,HFD,NYP
+"Hartford, CT","Philadelphia, PA",294,280,2,20,Vermonter; Northeast Regional,HFD,PHL
+"Hartford, CT","Richmond, VA",576,576,32,5,Northeast Regional,HFD,ASD
+"Hartford, CT","Washington, DC",404,395,12,20,Vermonter; Northeast Regional,HFD,WAS
+"Hartford, CT","Wilmington, DE",319,303,1,20,Northeast Regional; Vermonter,HFD,WIL
+"Houston, TX","El Paso, TX",1160,1160,2,3,Sunset Limited,HOS,ELP
+"Houston, TX","Los Angeles, CA",2190,2190,2,3,Sunset Limited,HOS,LAX
+"Houston, TX","New Orleans, LA",585,585,2,3,Sunset Limited,HOS,NOL
+"Houston, TX","Palm Springs, CA",1977,1977,10,3,Sunset Limited,HOS,PSN
+"Houston, TX","San Antonio, TX",310,310,2,3,Sunset Limited,HOS,SAS
+"Houston, TX","Tucson, AZ",1555,1555,2,3,Sunset Limited,HOS,TUS
+"Indianapolis, IN","Baltimore, MD",1166,1166,3,3,Cardinal,IND,BAL
+"Indianapolis, IN","Charleston, WV",496,496,2,3,Cardinal,IND,CHW
+"Indianapolis, IN","Chicago, IL",300,300,2,3,Cardinal,IND,CHI
+"Indianapolis, IN","Cincinnati, OH",192,192,4,3,Cardinal,IND,CIN
+"Indianapolis, IN","New York, NY",1313,1313,18,3,Cardinal,IND,NWK
+"Indianapolis, IN","Philadelphia, PA",1241,1241,2,3,Cardinal,IND,PHL
+"Indianapolis, IN","Washington, DC",1092,1092,16,3,Cardinal,IND,ALX
+"Indianapolis, IN","Wilmington, DE",1215,1215,1,3,Cardinal,IND,WIL
+"Jackson, MS","Champaign, IL",765,765,2,7,City of New Orleans,JAN,CHM
+"Jackson, MS","Chicago, IL",935,935,2,7,City of New Orleans,JAN,CHI
+"Jackson, MS","Memphis, TN",285,285,4,7,City of New Orleans,JAN,MEM
+"Jackson, MS","New Orleans, LA",238,238,2,7,City of New Orleans,JAN,NOL
+"Jacksonville, FL","Baltimore, MD",939,939,11,7,Silver Meteor,JAX,BAL
+"Jacksonville, FL","Charleston, SC",254,254,24,7,Silver Meteor,JAX,CHS
+"Jacksonville, FL","Chicago, IL",2112,2112,10,7,Floridian,JAX,CHI
+"Jacksonville, FL","Cleveland, OH",1700,1700,10,7,Floridian,JAX,CLE
+"Jacksonville, FL","Columbia, SC",338,338,10,7,Floridian,JAX,CLB
+"Jacksonville, FL","Miami, FL",580,512,44,14,Silver Meteor; Floridian,JAX,HOL
+"Jacksonville, FL","New York, NY",1087,1087,26,7,Silver Meteor,JAX,NWK
+"Jacksonville, FL","Orlando, FL",166,161,18,14,Floridian; Silver Meteor,JAX,WPK
+"Jacksonville, FL","Philadelphia, PA",1017,1017,10,7,Silver Meteor,JAX,PHL
+"Jacksonville, FL","Pittsburgh, PA",1507,1507,10,7,Floridian,JAX,PGH
+"Jacksonville, FL","Raleigh, NC",591,591,25,7,Floridian,JAX,CYN
+"Jacksonville, FL","Richmond, VA",691,691,21,14,Floridian; Silver Meteor,JAX,RVR
+"Jacksonville, FL","Savannah, GA",146,140,16,14,Floridian; Silver Meteor,JAX,SAV
+"Jacksonville, FL","Tampa, FL",329,329,10,7,Floridian,JAX,TPA
+"Jacksonville, FL","Washington, DC",823,823,24,14,Silver Meteor; Floridian,JAX,ALX
+"Jacksonville, FL","Wilmington, DE",992,992,9,7,Silver Meteor,JAX,WIL
+"Kansas City, MO","Albuquerque, NM",1067,1067,2,7,Southwest Chief,KCY,ABQ
+"Kansas City, MO","Chicago, IL",536,461,20,14,Lincoln Service Missouri River Runner; Southwest Chief,KCY,CHI
+"Kansas City, MO","Flagstaff, AZ",1452,1452,2,7,Southwest Chief,KCY,FLG
+"Kansas City, MO","Los Angeles, CA",2150,2150,3,7,Southwest Chief,KCY,LAX
+"Kansas City, MO","Santa Fe, NM",972,972,32,7,Southwest Chief,KCY,LMY
+"Kansas City, MO","Springfield, IL",464,464,16,7,Lincoln Service Missouri River Runner,IDP,SPI
+"Kansas City, MO","St. Louis, MO",288,288,39,14,Lincoln Service Missouri River Runner; Missouri River Runner,IDP,KWD
+"Little Rock, AR","Austin, TX",935,935,2,10,Texas Eagle,LRK,AUS
+"Little Rock, AR","Chicago, IL",845,845,1,10,Texas Eagle,LRK,CHI
+"Little Rock, AR","Dallas, TX",516,516,1,10,Texas Eagle,LRK,DAL
+"Little Rock, AR","El Paso, TX",2093,2093,1,3,Texas Eagle,LRK,ELP
+"Little Rock, AR","Los Angeles, CA",3123,3123,1,3,Texas Eagle,LRK,LAX
+"Little Rock, AR","Palm Springs, CA",2910,2910,9,3,Texas Eagle,LRK,PSN
+"Little Rock, AR","San Antonio, TX",1154,1154,1,10,Texas Eagle,LRK,SAS
+"Little Rock, AR","Springfield, IL",619,619,0,10,Texas Eagle,LRK,SPI
+"Little Rock, AR","St. Louis, MO",466,466,1,10,Texas Eagle,LRK,STL
+"Little Rock, AR","Tucson, AZ",2488,2488,1,3,Texas Eagle,LRK,TUS
+"Los Angeles, CA","Albuquerque, NM",1006,1006,1,7,Southwest Chief,LAX,ABQ
+"Los Angeles, CA","Austin, TX",1996,1996,3,3,Texas Eagle,LAX,AUS
+"Los Angeles, CA","Chicago, IL",3169,2629,2,10,Texas Eagle; Southwest Chief,LAX,CHI
+"Los Angeles, CA","Dallas, TX",2363,2363,2,3,Texas Eagle,LAX,DAL
+"Los Angeles, CA","El Paso, TX",960,960,2,6,Texas Eagle; Sunset Limited,LAX,ELP
+"Los Angeles, CA","Eugene, OR",1598,1598,2,7,Coast Starlight,LAX,EUG
+"Los Angeles, CA","Flagstaff, AZ",636,636,1,7,Southwest Chief,LAX,FLG
+"Los Angeles, CA","Houston, TX",2115,2115,2,3,Sunset Limited,LAX,HOS
+"Los Angeles, CA","Kansas City, MO",2123,2123,3,7,Southwest Chief,LAX,KCY
+"Los Angeles, CA","Little Rock, AR",2852,2852,1,3,Texas Eagle,LAX,LRK
+"Los Angeles, CA","New Orleans, LA",2740,2740,2,3,Sunset Limited,LAX,NOL
+"Los Angeles, CA","Palm Springs, CA",156,156,10,6,Sunset Limited; Texas Eagle,LAX,PSN
+"Los Angeles, CA","Portland, OR",1789,1789,2,7,Coast Starlight,LAX,PDX
+"Los Angeles, CA","Sacramento, CA",800,800,28,7,Coast Starlight,LAX,DAV
+"Los Angeles, CA","San Antonio, TX",1748,1740,2,6,Texas Eagle; Sunset Limited,LAX,SAS
+"Los Angeles, CA","San Diego, CA",162,159,8,91,Pacific Surfliner,LAX,OLT
+"Los Angeles, CA","San Francisco, CA",675,675,18,7,Coast Starlight,LAX,OKJ
+"Los Angeles, CA","San Jose, CA",595,595,3,7,Coast Starlight,LAX,SJC
+"Los Angeles, CA","San Luis Obispo, CA",292,280,32,28,Pacific Surfliner; Coast Starlight,GDL,GVB
+"Los Angeles, CA","Santa Barbara, CA",137,127,11,49,Coast Starlight; Pacific Surfliner,GDL,SBA
+"Los Angeles, CA","Santa Fe, NM",1119,1119,31,7,Southwest Chief,LAX,LMY
+"Los Angeles, CA","Seattle, WA",2040,2040,3,7,Coast Starlight,LAX,SEA
+"Los Angeles, CA","Springfield, IL",3483,3483,1,3,Texas Eagle,LAX,SPI
+"Los Angeles, CA","St. Louis, MO",3330,3330,2,3,Texas Eagle,LAX,STL
+"Los Angeles, CA","Tucson, AZ",578,578,2,6,Sunset Limited; Texas Eagle,LAX,TUS
+"Memphis, TN","Champaign, IL",460,460,4,7,City of New Orleans,MEM,CHM
+"Memphis, TN","Chicago, IL",630,630,4,7,City of New Orleans,MEM,CHI
+"Memphis, TN","Jackson, MS",285,285,4,7,City of New Orleans,MEM,JAN
+"Memphis, TN","New Orleans, LA",532,532,4,7,City of New Orleans,MEM,NOL
+"Miami, FL","Baltimore, MD",1461,1461,37,7,Silver Meteor,HOL,BAL
+"Miami, FL","Charleston, SC",776,776,50,7,Silver Meteor,HOL,CHS
+"Miami, FL","Chicago, IL",2776,2776,36,7,Floridian,HOL,CHI
+"Miami, FL","Cleveland, OH",2364,2364,36,7,Floridian,HOL,CLE
+"Miami, FL","Columbia, SC",1002,1002,36,7,Floridian,HOL,CLB
+"Miami, FL","Jacksonville, FL",502,502,44,14,Silver Meteor; Floridian,HOL,JAX
+"Miami, FL","New York, NY",1609,1609,52,7,Silver Meteor,HOL,NWK
+"Miami, FL","Orlando, FL",293,293,37,14,Silver Meteor; Floridian,HOL,ORL
+"Miami, FL","Philadelphia, PA",1539,1539,36,7,Silver Meteor,HOL,PHL
+"Miami, FL","Pittsburgh, PA",2171,2171,36,7,Floridian,HOL,PGH
+"Miami, FL","Raleigh, NC",1255,1255,51,7,Floridian,HOL,CYN
+"Miami, FL","Richmond, VA",1213,1213,47,14,Silver Meteor; Floridian,HOL,RVR
+"Miami, FL","Savannah, GA",668,668,42,14,Floridian; Silver Meteor,HOL,SAV
+"Miami, FL","Tampa, FL",302,302,36,7,Floridian,HOL,TPA
+"Miami, FL","Washington, DC",1345,1345,50,14,Silver Meteor; Floridian,HOL,ALX
+"Miami, FL","Wilmington, DE",1514,1514,35,7,Silver Meteor,HOL,WIL
+"Milwaukee, WI","Chicago, IL",89,62,2,62,Borealis; Hiawatha Service; Empire Builder,MKE,CHI
+"Milwaukee, WI","Fargo, ND",688,688,1,14,Empire Builder,MKE,FAR
+"Milwaukee, WI","Minneapolis, MN",371,352,20,21,Borealis; Empire Builder,MKE,MSP
+"Milwaukee, WI","Portland, OR",2672,2672,2,7,Empire Builder,MKE,PDX
+"Milwaukee, WI","Seattle, WA",2630,2630,29,7,Empire Builder,MKE,EDM
+"Milwaukee, WI","Spokane, WA",2159,2159,2,14,Empire Builder,MKE,SPK
+"Milwaukee, WI","Whitefish, MT",1782,1782,36,14,Empire Builder,MKE,WGL
+"Minneapolis, MN","Chicago, IL",442,417,51,21,Borealis; Empire Builder,MSP,GLN
+"Minneapolis, MN","Fargo, ND",300,300,19,14,Empire Builder,MSP,FAR
+"Minneapolis, MN","Milwaukee, WI",367,348,20,21,Borealis; Empire Builder,MSP,MKE
+"Minneapolis, MN","Portland, OR",2284,2284,20,7,Empire Builder,MSP,PDX
+"Minneapolis, MN","Seattle, WA",2242,2242,47,7,Empire Builder,MSP,EDM
+"Minneapolis, MN","Spokane, WA",1771,1771,20,14,Empire Builder,MSP,SPK
+"Minneapolis, MN","Whitefish, MT",1394,1394,54,14,Empire Builder,MSP,WGL
+"Mobile, AL","New Orleans, LA",283,283,1,14,Amtrak Mardi Gras Service,MOE,NOL
+"New Orleans, LA","Atlanta, GA",770,770,8,2,Crescent,NOL,ATL
+"New Orleans, LA","Baltimore, MD",1707,1707,17,2,Crescent,NOL,BWI
+"New Orleans, LA","Birmingham, AL",485,485,2,2,Crescent,NOL,BHM
+"New Orleans, LA","Champaign, IL",1000,1000,2,7,City of New Orleans,NOL,CHM
+"New Orleans, LA","Charlotte, NC",1074,1074,38,2,Crescent,NOL,GAS
+"New Orleans, LA","Chicago, IL",1170,1170,2,7,City of New Orleans,NOL,CHI
+"New Orleans, LA","El Paso, TX",1765,1765,2,3,Sunset Limited,NOL,ELP
+"New Orleans, LA","Greenville, SC",968,968,3,2,Crescent,NOL,GRV
+"New Orleans, LA","Houston, TX",568,568,2,3,Sunset Limited,NOL,HOS
+"New Orleans, LA","Jackson, MS",219,219,2,7,City of New Orleans,NOL,JAN
+"New Orleans, LA","Los Angeles, CA",2795,2795,2,3,Sunset Limited,NOL,LAX
+"New Orleans, LA","Memphis, TN",520,520,4,7,City of New Orleans,NOL,MEM
+"New Orleans, LA","Mobile, AL",163,163,1,14,Amtrak Mardi Gras Service,NOL,MOE
+"New Orleans, LA","New York, NY",1873,1873,18,2,Crescent,NOL,NWK
+"New Orleans, LA","Palm Springs, CA",2582,2582,10,3,Sunset Limited,NOL,PSN
+"New Orleans, LA","Philadelphia, PA",1798,1798,2,2,Crescent,NOL,PHL
+"New Orleans, LA","San Antonio, TX",915,915,2,3,Sunset Limited,NOL,SAS
+"New Orleans, LA","Tucson, AZ",2160,2160,2,3,Sunset Limited,NOL,TUS
+"New Orleans, LA","Washington, DC",1629,1629,16,2,Crescent,NOL,ALX
+"New Orleans, LA","Wilmington, DE",1772,1772,1,2,Crescent,NOL,WIL
+"New York, NY","Albany, NY",150,126,8,91,Lake Shore Limited; Adirondack; Ethan Allen Express; Maple Leaf; Empire Service,NYP,ALB
+"New York, NY","Atlanta, GA",1103,1103,24,7,Crescent,NWK,ATL
+"New York, NY","Baltimore, MD",138,115,19,283,Carolinian; Cardinal; Crescent; Acela; Northeast Regional; Silver Meteor; Palmetto; Vermonter,NWK,BAL
+"New York, NY","Birmingham, AL",1405,1405,18,3,Crescent,NWK,BHM
+"New York, NY","Boston, MA",233,218,8,117,Northeast Regional; Acela,NYP,BBY
+"New York, NY","Buffalo, NY",488,468,22,28,Maple Leaf; Empire Service; Lake Shore Limited,NYP,BUF
+"New York, NY","Burlington, VT",480,427,16,21,Adirondack; Ethan Allen Express; Vermonter,NYP,ESX
+"New York, NY","Charleston, SC",860,835,32,14,Silver Meteor; Palmetto,NWK,CHS
+"New York, NY","Charleston, WV",820,820,18,3,Cardinal,NWK,CHW
+"New York, NY","Charlotte, NC",772,730,19,14,Carolinian; Crescent,NWK,CLT
+"New York, NY","Chicago, IL",1424,1172,12,10,Lake Shore Limited; Cardinal,NYP,CHI
+"New York, NY","Cincinnati, OH",1122,1122,20,3,Cardinal,NWK,CIN
+"New York, NY","Cleveland, OH",733,733,7,7,Lake Shore Limited,NYP,CLE
+"New York, NY","Greenville, SC",904,904,19,7,Crescent,NWK,GRV
+"New York, NY","Harrisburg, PA",190,173,18,74,Pennsylvanian; Keystone Service,NWK,HAR
+"New York, NY","Hartford, CT",168,152,7,21,Vermonter; Northeast Regional,NYP,HFD
+"New York, NY","Indianapolis, IN",1346,1346,18,3,Cardinal,NWK,IND
+"New York, NY","Jacksonville, FL",1111,1111,26,7,Silver Meteor,NWK,JAX
+"New York, NY","Miami, FL",1648,1648,52,7,Silver Meteor,NWK,HOL
+"New York, NY","New Orleans, LA",1912,1912,18,3,Crescent,NWK,NOL
+"New York, NY","Norfolk, VA",498,492,19,14,Northeast Regional,NWK,NFK
+"New York, NY","Orlando, FL",1306,1306,26,7,Silver Meteor,NWK,WPK
+"New York, NY","Philadelphia, PA",65,51,18,377,Pennsylvanian; Cardinal; Palmetto; Northeast Regional; Silver Meteor; Acela; Crescent; Keystone Service; Carolinian; Vermonter,NWK,PHL
+"New York, NY","Pittsburgh, PA",550,547,18,14,Pennsylvanian,NWK,PGH
+"New York, NY","Providence, RI",192,173,7,117,Acela; Northeast Regional,NYP,PVD
+"New York, NY","Raleigh, NC",606,596,18,7,Carolinian,NWK,RGH
+"New York, NY","Richmond, VA",360,324,29,49,Palmetto; Northeast Regional; Silver Meteor; Carolinian,NWK,RVR
+"New York, NY","Rochester, NY",422,389,7,28,Lake Shore Limited; Maple Leaf; Empire Service,NYP,ROC
+"New York, NY","Savannah, GA",980,950,24,14,Palmetto; Silver Meteor,NWK,SAV
+"New York, NY","Syracuse, NY",340,313,10,28,Empire Service; Maple Leaf; Lake Shore Limited,NYP,SYR
+"New York, NY","Washington, DC",175,158,21,283,Acela; Palmetto; Cardinal; Northeast Regional; Silver Meteor; Crescent; Vermonter; Carolinian,NWK,WAS
+"New York, NY","Wilmington, DE",89,75,17,323,Keystone Service; Carolinian; Cardinal; Crescent; Acela; Northeast Regional; Silver Meteor; Palmetto; Vermonter,NWK,WIL
+"Norfolk, VA","Baltimore, MD",344,332,18,14,Northeast Regional,NFK,BWI
+"Norfolk, VA","Boston, MA",781,781,4,5,Northeast Regional,NFK,BBY
+"Norfolk, VA","New York, NY",501,474,19,14,Northeast Regional,NFK,NWK
+"Norfolk, VA","Philadelphia, PA",424,411,3,14,Northeast Regional,NFK,PHL
+"Norfolk, VA","Providence, RI",733,733,3,5,Northeast Regional,NFK,PVD
+"Norfolk, VA","Richmond, VA",122,122,14,14,Northeast Regional,NFK,RVR
+"Norfolk, VA","Washington, DC",246,241,17,14,Northeast Regional,NFK,ALX
+"Norfolk, VA","Wilmington, DE",402,388,2,14,Northeast Regional,NFK,WIL
+"Omaha, NE","Chicago, IL",569,569,2,7,California Zephyr,OMA,CHI
+"Omaha, NE","Denver, CO",571,571,3,7,California Zephyr,OMA,DEN
+"Omaha, NE","Reno, NV",2156,2156,1,7,California Zephyr,OMA,RNO
+"Omaha, NE","Sacramento, CA",2472,2472,33,7,California Zephyr,OMA,RSV
+"Omaha, NE","Salt Lake City, UT",1503,1503,3,7,California Zephyr,OMA,SLC
+"Omaha, NE","San Francisco, CA",2617,2617,25,7,California Zephyr,OMA,RIC
+"Orlando, FL","Baltimore, MD",1137,1137,11,7,Silver Meteor,WPK,BAL
+"Orlando, FL","Charleston, SC",452,452,24,7,Silver Meteor,WPK,CHS
+"Orlando, FL","Chicago, IL",2318,2318,10,7,Floridian,WPK,CHI
+"Orlando, FL","Cleveland, OH",1906,1906,10,7,Floridian,WPK,CLE
+"Orlando, FL","Columbia, SC",544,544,10,7,Floridian,WPK,CLB
+"Orlando, FL","Jacksonville, FL",178,178,18,14,Floridian; Silver Meteor,WPK,JAX
+"Orlando, FL","Miami, FL",374,302,37,14,Silver Meteor; Floridian,ORL,HOL
+"Orlando, FL","New York, NY",1285,1285,26,7,Silver Meteor,WPK,NWK
+"Orlando, FL","Philadelphia, PA",1215,1215,10,7,Silver Meteor,WPK,PHL
+"Orlando, FL","Pittsburgh, PA",1713,1713,10,7,Floridian,WPK,PGH
+"Orlando, FL","Raleigh, NC",797,797,25,7,Floridian,WPK,CYN
+"Orlando, FL","Richmond, VA",889,889,21,14,Floridian; Silver Meteor,WPK,RVR
+"Orlando, FL","Savannah, GA",344,344,16,14,Floridian; Silver Meteor,WPK,SAV
+"Orlando, FL","Tampa, FL",128,128,3,7,Floridian,ORL,TPA
+"Orlando, FL","Washington, DC",1021,1019,24,21,Auto Train; Floridian; Silver Meteor,WPK,ALX
+"Orlando, FL","Wilmington, DE",1190,1190,9,7,Silver Meteor,WPK,WIL
+"Palm Springs, CA","Austin, TX",1840,1840,11,3,Texas Eagle,PSN,AUS
+"Palm Springs, CA","Chicago, IL",3553,3553,10,3,Texas Eagle,PSN,CHI
+"Palm Springs, CA","Dallas, TX",2207,2207,10,3,Texas Eagle,PSN,DAL
+"Palm Springs, CA","El Paso, TX",804,804,10,6,Sunset Limited; Texas Eagle,PSN,ELP
+"Palm Springs, CA","Houston, TX",1959,1959,10,3,Sunset Limited,PSN,HOS
+"Palm Springs, CA","Little Rock, AR",2696,2696,9,3,Texas Eagle,PSN,LRK
+"Palm Springs, CA","Los Angeles, CA",213,213,10,6,Sunset Limited; Texas Eagle,PSN,LAX
+"Palm Springs, CA","New Orleans, LA",2584,2584,10,3,Sunset Limited,PSN,NOL
+"Palm Springs, CA","San Antonio, TX",1592,1584,10,6,Texas Eagle; Sunset Limited,PSN,SAS
+"Palm Springs, CA","Springfield, IL",3327,3327,9,3,Texas Eagle,PSN,SPI
+"Palm Springs, CA","St. Louis, MO",3174,3174,10,3,Texas Eagle,PSN,STL
+"Palm Springs, CA","Tucson, AZ",422,422,10,6,Sunset Limited; Texas Eagle,PSN,TUS
+"Philadelphia, PA","Atlanta, GA",1025,1025,8,7,Crescent,PHL,ATL
+"Philadelphia, PA","Baltimore, MD",70,60,3,290,Palmetto; Northeast Regional; Silver Meteor; Cardinal; Vermonter; Acela; Carolinian; Crescent,PHL,BAL
+"Philadelphia, PA","Birmingham, AL",1327,1327,2,3,Crescent,PHL,BHM
+"Philadelphia, PA","Boston, MA",356,303,3,112,Acela; Northeast Regional,PHL,BBY
+"Philadelphia, PA","Burlington, VT",638,617,11,7,Vermonter,PHL,ESX
+"Philadelphia, PA","Charleston, SC",792,753,16,14,Palmetto; Silver Meteor,PHL,CHS
+"Philadelphia, PA","Charleston, WV",740,740,2,3,Cardinal,PHL,CHW
+"Philadelphia, PA","Charlotte, NC",693,652,3,14,Carolinian; Crescent,PHL,CLT
+"Philadelphia, PA","Chicago, IL",1596,1596,2,3,Cardinal,PHL,CHI
+"Philadelphia, PA","Cincinnati, OH",1042,1042,4,3,Cardinal,PHL,CIN
+"Philadelphia, PA","Greenville, SC",826,826,3,7,Crescent,PHL,GRV
+"Philadelphia, PA","Harrisburg, PA",108,102,2,85,Keystone Service; Pennsylvanian,PHL,HAR
+"Philadelphia, PA","Hartford, CT",288,253,2,21,Vermonter; Northeast Regional,PHL,HFD
+"Philadelphia, PA","Indianapolis, IN",1266,1266,2,3,Cardinal,PHL,IND
+"Philadelphia, PA","Jacksonville, FL",1029,1029,10,7,Silver Meteor,PHL,JAX
+"Philadelphia, PA","Miami, FL",1566,1566,36,7,Silver Meteor,PHL,HOL
+"Philadelphia, PA","New Orleans, LA",1834,1834,2,3,Crescent,PHL,NOL
+"Philadelphia, PA","New York, NY",63,43,18,377,Acela; Northeast Regional; Silver Meteor; Cardinal; Keystone Service; Carolinian; Pennsylvanian; Vermonter; Palmetto; Crescent,PHL,NWK
+"Philadelphia, PA","Norfolk, VA",430,422,3,14,Northeast Regional,PHL,NFK
+"Philadelphia, PA","Orlando, FL",1224,1224,10,7,Silver Meteor,PHL,WPK
+"Philadelphia, PA","Pittsburgh, PA",450,447,2,14,Pennsylvanian,PHL,PGH
+"Philadelphia, PA","Providence, RI",311,270,2,112,Acela; Northeast Regional,PHL,PVD
+"Philadelphia, PA","Raleigh, NC",524,516,2,7,Carolinian,PHL,RGH
+"Philadelphia, PA","Richmond, VA",282,254,22,49,Carolinian; Northeast Regional; Silver Meteor; Palmetto,PHL,ASD
+"Philadelphia, PA","Savannah, GA",912,868,8,14,Palmetto; Silver Meteor,PHL,SAV
+"Philadelphia, PA","Washington, DC",108,99,5,290,Carolinian; Cardinal; Crescent; Acela; Northeast Regional; Silver Meteor; Palmetto; Vermonter,PHL,WAS
+"Philadelphia, PA","Wilmington, DE",21,18,1,341,Palmetto; Northeast Regional; Silver Meteor; Cardinal; Vermonter; Acela; Keystone Service; Carolinian; Crescent,PHL,WIL
+"Pittsburgh, PA","Chicago, IL",586,586,2,7,Floridian,PGH,CHI
+"Pittsburgh, PA","Cleveland, OH",174,174,2,7,Floridian,PGH,CLE
+"Pittsburgh, PA","Columbia, SC",1140,1140,2,7,Floridian,PGH,CLB
+"Pittsburgh, PA","Harrisburg, PA",324,323,2,14,Pennsylvanian,PGH,HAR
+"Pittsburgh, PA","Jacksonville, FL",1507,1507,10,7,Floridian,PGH,JAX
+"Pittsburgh, PA","Miami, FL",2181,2181,36,7,Floridian,PGH,HOL
+"Pittsburgh, PA","New York, NY",546,541,18,14,Pennsylvanian,PGH,NWK
+"Pittsburgh, PA","Orlando, FL",1694,1694,10,7,Floridian,PGH,WPK
+"Pittsburgh, PA","Philadelphia, PA",447,447,2,14,Pennsylvanian,PGH,PHL
+"Pittsburgh, PA","Raleigh, NC",856,856,2,7,Floridian,PGH,RGH
+"Pittsburgh, PA","Richmond, VA",632,632,13,7,Floridian,PGH,RVR
+"Pittsburgh, PA","Savannah, GA",1313,1313,8,7,Floridian,PGH,SAV
+"Pittsburgh, PA","Tampa, FL",1862,1862,2,7,Floridian,PGH,TPA
+"Pittsburgh, PA","Washington, DC",416,416,28,7,Floridian,PGH,RKV
+"Portland, ME","Boston, MA",154,152,4,35,Downeaster,POR,BON
+"Portland, OR","Chicago, IL",2727,2727,33,7,Empire Builder,PDX,GLN
+"Portland, OR","Eugene, OR",135,133,24,21,Amtrak Cascades; Coast Starlight,ORC,EUG
+"Portland, OR","Fargo, ND",1956,1956,1,7,Empire Builder,PDX,FAR
+"Portland, OR","Los Angeles, CA",1822,1822,25,7,Coast Starlight,PDX,BUR
+"Portland, OR","Milwaukee, WI",2652,2652,2,7,Empire Builder,PDX,MKE
+"Portland, OR","Minneapolis, MN",2268,2268,20,7,Empire Builder,PDX,MSP
+"Portland, OR","Sacramento, CA",966,966,2,7,Coast Starlight,PDX,SAC
+"Portland, OR","San Francisco, CA",1087,1087,18,7,Coast Starlight,PDX,EMY
+"Portland, OR","San Jose, CA",1192,1192,3,7,Coast Starlight,PDX,SJC
+"Portland, OR","San Luis Obispo, CA",1502,1502,2,7,Coast Starlight,PDX,SLO
+"Portland, OR","Santa Barbara, CA",1670,1670,2,7,Coast Starlight,PDX,SBA
+"Portland, OR","Seattle, WA",184,184,23,49,Coast Starlight; Amtrak Cascades,PDX,TUK
+"Portland, OR","Spokane, WA",452,452,2,7,Empire Builder,PDX,SPK
+"Portland, OR","Whitefish, MT",806,806,2,7,Empire Builder,PDX,WFH
+"Providence, RI","Baltimore, MD",384,343,3,99,Northeast Regional; Acela,PVD,BAL
+"Providence, RI","Boston, MA",42,33,3,117,Northeast Regional; Acela,PVD,BBY
+"Providence, RI","New York, NY",193,171,7,119,Acela; Northeast Regional,PVD,NYP
+"Providence, RI","Norfolk, VA",762,739,3,12,Northeast Regional,PVD,NFK
+"Providence, RI","Philadelphia, PA",314,270,2,112,Acela; Northeast Regional,PVD,PHL
+"Providence, RI","Richmond, VA",599,580,32,21,Northeast Regional,PVD,ASD
+"Providence, RI","Washington, DC",414,379,5,99,Acela; Northeast Regional,PVD,WAS
+"Providence, RI","Wilmington, DE",334,295,1,94,Northeast Regional; Acela,PVD,WIL
+"Raleigh, NC","Baltimore, MD",457,457,3,7,Carolinian,RGH,BAL
+"Raleigh, NC","Charlotte, NC",190,178,3,35,Carolinian; Piedmont,RGH,CLT
+"Raleigh, NC","Chicago, IL",1468,1468,2,7,Floridian,RGH,CHI
+"Raleigh, NC","Cleveland, OH",1056,1056,2,7,Floridian,RGH,CLE
+"Raleigh, NC","Columbia, SC",249,249,17,7,Floridian,CYN,CLB
+"Raleigh, NC","Jacksonville, FL",616,616,25,7,Floridian,CYN,JAX
+"Raleigh, NC","Miami, FL",1290,1290,51,7,Floridian,CYN,HOL
+"Raleigh, NC","New York, NY",601,601,18,7,Carolinian,RGH,NWK
+"Raleigh, NC","Orlando, FL",803,803,25,7,Floridian,CYN,WPK
+"Raleigh, NC","Philadelphia, PA",528,528,2,7,Carolinian,RGH,PHL
+"Raleigh, NC","Pittsburgh, PA",863,863,2,7,Floridian,RGH,PGH
+"Raleigh, NC","Richmond, VA",215,206,13,14,Carolinian; Floridian,RGH,RVR
+"Raleigh, NC","Savannah, GA",422,422,23,7,Floridian,CYN,SAV
+"Raleigh, NC","Tampa, FL",971,971,17,7,Floridian,CYN,TPA
+"Raleigh, NC","Washington, DC",336,326,16,14,Floridian; Carolinian,RGH,ALX
+"Raleigh, NC","Wilmington, DE",505,505,1,7,Carolinian,RGH,WIL
+"Reno, NV","Chicago, IL",2702,2702,1,7,California Zephyr,RNO,CHI
+"Reno, NV","Denver, CO",1550,1550,2,7,California Zephyr,RNO,DEN
+"Reno, NV","Omaha, NE",2117,2117,1,7,California Zephyr,RNO,OMA
+"Reno, NV","Sacramento, CA",305,305,32,7,California Zephyr,RNO,RSV
+"Reno, NV","Salt Lake City, UT",618,618,2,7,California Zephyr,RNO,SLC
+"Reno, NV","San Francisco, CA",450,450,24,7,California Zephyr,RNO,RIC
+"Richmond, VA","Baltimore, MD",218,193,28,49,Palmetto; Northeast Regional; Silver Meteor; Carolinian,RVR,BWI
+"Richmond, VA","Boston, MA",666,654,14,7,Northeast Regional,RVR,BBY
+"Richmond, VA","Charleston, SC",440,419,27,14,Silver Meteor; Palmetto,RVR,CHS
+"Richmond, VA","Charlotte, NC",441,441,14,7,Carolinian,RVR,CLT
+"Richmond, VA","Chicago, IL",1253,1253,13,7,Floridian,RVR,CHI
+"Richmond, VA","Cleveland, OH",841,841,13,7,Floridian,RVR,CLE
+"Richmond, VA","Columbia, SC",498,498,13,7,Floridian,RVR,CLB
+"Richmond, VA","Jacksonville, FL",780,695,21,14,Silver Meteor; Floridian,RVR,JAX
+"Richmond, VA","Miami, FL",1386,1232,47,14,Floridian; Silver Meteor,RVR,HOL
+"Richmond, VA","New York, NY",382,347,29,42,Palmetto; Silver Meteor; Northeast Regional; Carolinian,RVR,NWK
+"Richmond, VA","Norfolk, VA",136,136,14,14,Northeast Regional,RVR,NFK
+"Richmond, VA","Orlando, FL",971,890,21,14,Silver Meteor; Floridian,RVR,WPK
+"Richmond, VA","Philadelphia, PA",297,284,13,49,Northeast Regional; Silver Meteor; Palmetto; Carolinian,RVR,PHL
+"Richmond, VA","Pittsburgh, PA",648,648,13,7,Floridian,RVR,PGH
+"Richmond, VA","Providence, RI",620,606,13,7,Northeast Regional,RVR,PVD
+"Richmond, VA","Raleigh, NC",223,214,13,14,Floridian; Carolinian,RVR,RGH
+"Richmond, VA","Savannah, GA",560,534,19,21,Floridian; Palmetto; Silver Meteor,RVR,SAV
+"Richmond, VA","Tampa, FL",1220,1220,13,7,Floridian,RVR,TPA
+"Richmond, VA","Washington, DC",116,110,27,56,Northeast Regional; Silver Meteor; Floridian; Palmetto; Carolinian,RVR,ALX
+"Richmond, VA","Wilmington, DE",274,261,12,49,Northeast Regional; Silver Meteor; Palmetto; Carolinian,RVR,WIL
+"Rochester, NY","Albany, NY",249,242,3,35,Maple Leaf; Lake Shore Limited; Empire Service,ROC,ALB
+"Rochester, NY","Boston, MA",618,618,3,7,Lake Shore Limited,ROC,BBY
+"Rochester, NY","Buffalo, NY",66,60,17,35,Lake Shore Limited; Maple Leaf; Empire Service,ROC,BUF
+"Rochester, NY","Chicago, IL",703,703,2,14,Lake Shore Limited,ROC,CHI
+"Rochester, NY","Cleveland, OH",264,264,2,14,Lake Shore Limited,ROC,CLE
+"Rochester, NY","New York, NY",424,397,20,28,Lake Shore Limited; Empire Service; Maple Leaf,ROC,YNY
+"Rochester, NY","Syracuse, NY",77,70,5,35,Lake Shore Limited; Maple Leaf; Empire Service,ROC,SYR
+"Sacramento, CA","Chicago, IL",3026,3026,2,7,California Zephyr,SAC,CHI
+"Sacramento, CA","Denver, CO",1874,1874,3,7,California Zephyr,SAC,DEN
+"Sacramento, CA","Eugene, OR",760,760,2,7,Coast Starlight,SAC,EUG
+"Sacramento, CA","Los Angeles, CA",836,836,25,7,Coast Starlight,SAC,BUR
+"Sacramento, CA","Omaha, NE",2441,2441,2,7,California Zephyr,SAC,OMA
+"Sacramento, CA","Portland, OR",951,951,2,7,Coast Starlight,SAC,PDX
+"Sacramento, CA","Reno, NV",314,314,1,7,California Zephyr,SAC,RNO
+"Sacramento, CA","Salt Lake City, UT",942,942,3,7,California Zephyr,SAC,SLC
+"Sacramento, CA","San Francisco, CA",86,84,25,111,California Zephyr; Capitol Corridor; Coast Starlight,SAC,RIC
+"Sacramento, CA","San Jose, CA",166,145,14,56,Coast Starlight; Capitol Corridor,SAC,GAC
+"Sacramento, CA","San Luis Obispo, CA",516,516,2,7,Coast Starlight,SAC,SLO
+"Sacramento, CA","Santa Barbara, CA",684,684,2,7,Coast Starlight,SAC,SBA
+"Sacramento, CA","Seattle, WA",1202,1202,3,7,Coast Starlight,SAC,SEA
+"Salt Lake City, UT","Chicago, IL",2059,2059,3,7,California Zephyr,SLC,CHI
+"Salt Lake City, UT","Denver, CO",907,907,4,7,California Zephyr,SLC,DEN
+"Salt Lake City, UT","Omaha, NE",1474,1474,3,7,California Zephyr,SLC,OMA
+"Salt Lake City, UT","Reno, NV",628,628,2,7,California Zephyr,SLC,RNO
+"Salt Lake City, UT","Sacramento, CA",944,944,34,7,California Zephyr,SLC,RSV
+"Salt Lake City, UT","San Francisco, CA",1089,1089,26,7,California Zephyr,SLC,RIC
+"San Antonio, TX","Austin, TX",148,148,3,10,Texas Eagle,SAS,AUS
+"San Antonio, TX","Chicago, IL",1861,1861,2,10,Texas Eagle,SAS,CHI
+"San Antonio, TX","Dallas, TX",515,515,2,10,Texas Eagle,SAS,DAL
+"San Antonio, TX","El Paso, TX",710,700,2,6,Texas Eagle; Sunset Limited,SAS,ELP
+"San Antonio, TX","Houston, TX",285,285,2,3,Sunset Limited,SAS,HOS
+"San Antonio, TX","Little Rock, AR",1004,1004,1,10,Texas Eagle,SAS,LRK
+"San Antonio, TX","Los Angeles, CA",1740,1730,2,6,Texas Eagle; Sunset Limited,SAS,LAX
+"San Antonio, TX","New Orleans, LA",910,910,2,3,Sunset Limited,SAS,NOL
+"San Antonio, TX","Palm Springs, CA",1527,1517,10,6,Sunset Limited; Texas Eagle,SAS,PSN
+"San Antonio, TX","Springfield, IL",1635,1635,1,10,Texas Eagle,SAS,SPI
+"San Antonio, TX","St. Louis, MO",1482,1482,2,10,Texas Eagle,SAS,STL
+"San Antonio, TX","Tucson, AZ",1105,1095,2,6,Sunset Limited; Texas Eagle,SAS,TUS
+"San Diego, CA","Los Angeles, CA",167,167,8,91,Pacific Surfliner,OLT,LAX
+"San Diego, CA","San Luis Obispo, CA",480,476,29,14,Pacific Surfliner,OLT,GVB
+"San Diego, CA","Santa Barbara, CA",335,323,8,35,Pacific Surfliner,OLT,SBA
+"San Francisco, CA","Chicago, IL",3141,3141,25,7,California Zephyr,RIC,CHI
+"San Francisco, CA","Denver, CO",1989,1989,26,7,California Zephyr,RIC,DEN
+"San Francisco, CA","Eugene, OR",888,888,18,7,Coast Starlight,EMY,EUG
+"San Francisco, CA","Los Angeles, CA",695,695,41,7,Coast Starlight,OKJ,BUR
+"San Francisco, CA","Omaha, NE",2556,2556,25,7,California Zephyr,RIC,OMA
+"San Francisco, CA","Portland, OR",1079,1079,18,7,Coast Starlight,EMY,PDX
+"San Francisco, CA","Reno, NV",429,429,24,7,California Zephyr,RIC,RNO
+"San Francisco, CA","Sacramento, CA",78,73,51,111,Coast Starlight; Capitol Corridor; California Zephyr,RIC,DAV
+"San Francisco, CA","Salt Lake City, UT",1057,1057,26,7,California Zephyr,RIC,SLC
+"San Francisco, CA","San Jose, CA",43,24,37,56,Capitol Corridor; Coast Starlight,OAC,GAC
+"San Francisco, CA","San Luis Obispo, CA",375,375,18,7,Coast Starlight,OKJ,SLO
+"San Francisco, CA","Santa Barbara, CA",543,543,18,7,Coast Starlight,OKJ,SBA
+"San Francisco, CA","Seattle, WA",1330,1330,19,7,Coast Starlight,EMY,SEA
+"San Jose, CA","Eugene, OR",991,991,3,7,Coast Starlight,SJC,EUG
+"San Jose, CA","Los Angeles, CA",618,618,26,7,Coast Starlight,SJC,BUR
+"San Jose, CA","Portland, OR",1182,1182,3,7,Coast Starlight,SJC,PDX
+"San Jose, CA","Sacramento, CA",169,148,14,56,Capitol Corridor; Coast Starlight,SCC,SAC
+"San Jose, CA","San Francisco, CA",50,24,29,56,Capitol Corridor; Coast Starlight,SCC,OAC
+"San Jose, CA","San Luis Obispo, CA",298,298,3,7,Coast Starlight,SJC,SLO
+"San Jose, CA","Santa Barbara, CA",466,466,3,7,Coast Starlight,SJC,SBA
+"San Jose, CA","Seattle, WA",1433,1433,4,7,Coast Starlight,SJC,SEA
+"San Luis Obispo, CA","Eugene, OR",1284,1284,2,7,Coast Starlight,SLO,EUG
+"San Luis Obispo, CA","Los Angeles, CA",312,307,11,28,Pacific Surfliner; Coast Starlight,SLO,GDL
+"San Luis Obispo, CA","Portland, OR",1475,1475,2,7,Coast Starlight,SLO,PDX
+"San Luis Obispo, CA","Sacramento, CA",486,486,28,7,Coast Starlight,SLO,DAV
+"San Luis Obispo, CA","San Diego, CA",517,513,8,21,Pacific Surfliner,SLO,OLT
+"San Luis Obispo, CA","San Francisco, CA",361,361,18,7,Coast Starlight,SLO,OKJ
+"San Luis Obispo, CA","San Jose, CA",281,281,3,7,Coast Starlight,SLO,SJC
+"San Luis Obispo, CA","Santa Barbara, CA",144,138,17,28,Pacific Surfliner; Coast Starlight,SLO,GTA
+"San Luis Obispo, CA","Seattle, WA",1726,1726,3,7,Coast Starlight,SLO,SEA
+"Santa Barbara, CA","Eugene, OR",1454,1454,2,7,Coast Starlight,SBA,EUG
+"Santa Barbara, CA","Los Angeles, CA",147,127,11,49,Coast Starlight; Pacific Surfliner,SBA,GDL
+"Santa Barbara, CA","Portland, OR",1645,1645,2,7,Coast Starlight,SBA,PDX
+"Santa Barbara, CA","Sacramento, CA",656,656,28,7,Coast Starlight,SBA,DAV
+"Santa Barbara, CA","San Diego, CA",354,347,8,42,Pacific Surfliner,SBA,OLT
+"Santa Barbara, CA","San Francisco, CA",531,531,18,7,Coast Starlight,SBA,OKJ
+"Santa Barbara, CA","San Jose, CA",451,451,3,7,Coast Starlight,SBA,SJC
+"Santa Barbara, CA","San Luis Obispo, CA",136,123,30,28,Coast Starlight; Pacific Surfliner,SBA,GVB
+"Santa Barbara, CA","Seattle, WA",1896,1896,3,7,Coast Starlight,SBA,SEA
+"Santa Fe, NM","Albuquerque, NM",91,91,30,7,Southwest Chief,LMY,ABQ
+"Santa Fe, NM","Chicago, IL",1506,1506,31,7,Southwest Chief,LMY,CHI
+"Santa Fe, NM","Flagstaff, AZ",476,476,30,7,Southwest Chief,LMY,FLG
+"Santa Fe, NM","Kansas City, MO",1000,1000,32,7,Southwest Chief,LMY,KCY
+"Santa Fe, NM","Los Angeles, CA",1174,1174,31,7,Southwest Chief,LMY,LAX
+"Savannah, GA","Baltimore, MD",785,767,9,14,Palmetto; Silver Meteor,SAV,BAL
+"Savannah, GA","Charleston, SC",100,93,22,14,Silver Meteor; Palmetto,SAV,CHS
+"Savannah, GA","Chicago, IL",1924,1924,8,7,Floridian,SAV,CHI
+"Savannah, GA","Cleveland, OH",1512,1512,8,7,Floridian,SAV,CLE
+"Savannah, GA","Columbia, SC",150,150,8,7,Floridian,SAV,CLB
+"Savannah, GA","Jacksonville, FL",152,149,16,14,Floridian; Silver Meteor,SAV,JAX
+"Savannah, GA","Miami, FL",758,692,42,14,Floridian; Silver Meteor,SAV,HOL
+"Savannah, GA","New York, NY",933,928,24,14,Palmetto; Silver Meteor,SAV,NWK
+"Savannah, GA","Orlando, FL",343,336,16,14,Silver Meteor; Floridian,SAV,WPK
+"Savannah, GA","Philadelphia, PA",863,856,8,14,Silver Meteor; Palmetto,SAV,PHL
+"Savannah, GA","Pittsburgh, PA",1319,1319,8,7,Floridian,SAV,PGH
+"Savannah, GA","Raleigh, NC",403,403,23,7,Floridian,SAV,CYN
+"Savannah, GA","Richmond, VA",537,536,19,21,Palmetto; Floridian; Silver Meteor,SAV,RVR
+"Savannah, GA","Tampa, FL",504,504,8,7,Floridian,SAV,TPA
+"Savannah, GA","Washington, DC",669,656,22,21,Palmetto; Silver Meteor; Floridian,SAV,ALX
+"Savannah, GA","Wilmington, DE",838,831,7,14,Silver Meteor; Palmetto,SAV,WIL
+"Seattle, WA","Chicago, IL",2685,2685,60,7,Empire Builder,EDM,GLN
+"Seattle, WA","Eugene, OR",398,387,3,21,Coast Starlight; Amtrak Cascades,SEA,EUG
+"Seattle, WA","Fargo, ND",1914,1914,28,7,Empire Builder,EDM,FAR
+"Seattle, WA","Los Angeles, CA",2089,2089,26,7,Coast Starlight,SEA,BUR
+"Seattle, WA","Milwaukee, WI",2610,2610,29,7,Empire Builder,EDM,MKE
+"Seattle, WA","Minneapolis, MN",2226,2226,47,7,Empire Builder,EDM,MSP
+"Seattle, WA","Portland, OR",205,205,3,49,Coast Starlight; Amtrak Cascades,SEA,PDX
+"Seattle, WA","Sacramento, CA",1233,1233,3,7,Coast Starlight,SEA,SAC
+"Seattle, WA","San Francisco, CA",1354,1354,19,7,Coast Starlight,SEA,EMY
+"Seattle, WA","San Jose, CA",1459,1459,4,7,Coast Starlight,SEA,SJC
+"Seattle, WA","San Luis Obispo, CA",1769,1769,3,7,Coast Starlight,SEA,SLO
+"Seattle, WA","Santa Barbara, CA",1937,1937,3,7,Coast Starlight,SEA,SBA
+"Seattle, WA","Spokane, WA",430,430,29,7,Empire Builder,EDM,SPK
+"Seattle, WA","Whitefish, MT",764,764,29,7,Empire Builder,EDM,WFH
+"Spokane, WA","Chicago, IL",2217,2217,33,14,Empire Builder,SPK,GLN
+"Spokane, WA","Fargo, ND",1446,1446,1,14,Empire Builder,SPK,FAR
+"Spokane, WA","Milwaukee, WI",2142,2142,2,14,Empire Builder,SPK,MKE
+"Spokane, WA","Minneapolis, MN",1758,1758,20,14,Empire Builder,SPK,MSP
+"Spokane, WA","Portland, OR",448,448,2,7,Empire Builder,SPK,PDX
+"Spokane, WA","Seattle, WA",436,436,29,7,Empire Builder,SPK,EDM
+"Spokane, WA","Whitefish, MT",296,296,2,14,Empire Builder,SPK,WFH
+"Springfield, IL","Austin, TX",1541,1541,2,10,Texas Eagle,SPI,AUS
+"Springfield, IL","Chicago, IL",160,145,22,38,Texas Eagle; Lincoln Service; Lincoln Service Missouri River Runner,SPI,SMT
+"Springfield, IL","Dallas, TX",1122,1122,1,10,Texas Eagle,SPI,DAL
+"Springfield, IL","El Paso, TX",2699,2699,1,3,Texas Eagle,SPI,ELP
+"Springfield, IL","Kansas City, MO",435,435,16,7,Lincoln Service Missouri River Runner,SPI,IDP
+"Springfield, IL","Little Rock, AR",591,591,0,10,Texas Eagle,SPI,LRK
+"Springfield, IL","Los Angeles, CA",3729,3729,1,3,Texas Eagle,SPI,LAX
+"Springfield, IL","Palm Springs, CA",3516,3516,9,3,Texas Eagle,SPI,PSN
+"Springfield, IL","San Antonio, TX",1760,1760,1,10,Texas Eagle,SPI,SAS
+"Springfield, IL","St. Louis, MO",115,108,1,38,Lincoln Service; Texas Eagle; Lincoln Service Missouri River Runner,SPI,STL
+"Springfield, IL","Tucson, AZ",3094,3094,1,3,Texas Eagle,SPI,TUS
+"St. Louis, MO","Austin, TX",1377,1377,3,10,Texas Eagle,STL,AUS
+"St. Louis, MO","Chicago, IL",264,256,23,38,Lincoln Service Missouri River Runner; Lincoln Service; Texas Eagle,STL,SMT
+"St. Louis, MO","Dallas, TX",958,958,2,10,Texas Eagle,STL,DAL
+"St. Louis, MO","El Paso, TX",2535,2535,2,3,Texas Eagle,STL,ELP
+"St. Louis, MO","Kansas City, MO",276,271,39,14,Lincoln Service Missouri River Runner; Missouri River Runner,KWD,IDP
+"St. Louis, MO","Little Rock, AR",427,427,1,10,Texas Eagle,STL,LRK
+"St. Louis, MO","Los Angeles, CA",3565,3565,2,3,Texas Eagle,STL,LAX
+"St. Louis, MO","Palm Springs, CA",3352,3352,10,3,Texas Eagle,STL,PSN
+"St. Louis, MO","San Antonio, TX",1596,1596,2,10,Texas Eagle,STL,SAS
+"St. Louis, MO","Springfield, IL",106,98,1,38,Lincoln Service; Texas Eagle; Lincoln Service Missouri River Runner,STL,SPI
+"St. Louis, MO","Tucson, AZ",2930,2930,2,3,Texas Eagle,STL,TUS
+"Syracuse, NY","Albany, NY",156,153,6,35,Maple Leaf; Empire Service; Lake Shore Limited,SYR,ALB
+"Syracuse, NY","Boston, MA",522,522,6,7,Lake Shore Limited,SYR,BBY
+"Syracuse, NY","Buffalo, NY",144,142,20,35,Maple Leaf; Empire Service; Lake Shore Limited,SYR,BUF
+"Syracuse, NY","Chicago, IL",787,787,5,14,Lake Shore Limited,SYR,CHI
+"Syracuse, NY","Cleveland, OH",348,348,5,14,Lake Shore Limited,SYR,CLE
+"Syracuse, NY","New York, NY",342,312,24,28,Maple Leaf; Lake Shore Limited; Empire Service,SYR,NYP
+"Syracuse, NY","Rochester, NY",78,76,5,35,Empire Service; Lake Shore Limited; Maple Leaf,SYR,ROC
+"Tampa, FL","Chicago, IL",2456,2456,2,7,Floridian,TPA,CHI
+"Tampa, FL","Cleveland, OH",2044,2044,2,7,Floridian,TPA,CLE
+"Tampa, FL","Columbia, SC",682,682,2,7,Floridian,TPA,CLB
+"Tampa, FL","Jacksonville, FL",324,324,10,7,Floridian,TPA,JAX
+"Tampa, FL","Miami, FL",303,303,36,7,Floridian,TPA,HOL
+"Tampa, FL","Orlando, FL",105,105,3,7,Floridian,TPA,ORL
+"Tampa, FL","Pittsburgh, PA",1851,1851,2,7,Floridian,TPA,PGH
+"Tampa, FL","Raleigh, NC",935,935,17,7,Floridian,TPA,CYN
+"Tampa, FL","Richmond, VA",1194,1194,13,7,Floridian,TPA,RVR
+"Tampa, FL","Savannah, GA",484,484,8,7,Floridian,TPA,SAV
+"Tampa, FL","Washington, DC",1314,1314,16,7,Floridian,TPA,ALX
+"Tucson, AZ","Austin, TX",1403,1403,3,3,Texas Eagle,TUS,AUS
+"Tucson, AZ","Chicago, IL",3116,3116,2,3,Texas Eagle,TUS,CHI
+"Tucson, AZ","Dallas, TX",1770,1770,2,3,Texas Eagle,TUS,DAL
+"Tucson, AZ","El Paso, TX",367,367,2,6,Sunset Limited; Texas Eagle,TUS,ELP
+"Tucson, AZ","Houston, TX",1522,1522,2,3,Sunset Limited,TUS,HOS
+"Tucson, AZ","Little Rock, AR",2259,2259,1,3,Texas Eagle,TUS,LRK
+"Tucson, AZ","Los Angeles, CA",620,620,2,6,Sunset Limited; Texas Eagle,TUS,LAX
+"Tucson, AZ","New Orleans, LA",2147,2147,2,3,Sunset Limited,TUS,NOL
+"Tucson, AZ","Palm Springs, CA",407,407,10,6,Texas Eagle; Sunset Limited,TUS,PSN
+"Tucson, AZ","San Antonio, TX",1154,1147,2,6,Texas Eagle; Sunset Limited,TUS,SAS
+"Tucson, AZ","Springfield, IL",2890,2890,1,3,Texas Eagle,TUS,SPI
+"Tucson, AZ","St. Louis, MO",2737,2737,2,3,Texas Eagle,TUS,STL
+"Washington, DC","Atlanta, GA",834,834,22,7,Crescent,ALX,ATL
+"Washington, DC","Baltimore, MD",32,20,20,447,Cardinal; Vermonter; Acela; Carolinian; Commuter Rail; Northeast Regional; Silver Meteor; Crescent; Palmetto,WAS,BWI
+"Washington, DC","Birmingham, AL",1136,1136,16,3,Crescent,ALX,BHM
+"Washington, DC","Boston, MA",468,405,6,105,Northeast Regional; Acela,WAS,BBY
+"Washington, DC","Burlington, VT",748,728,14,7,Vermonter,WAS,ESX
+"Washington, DC","Charleston, SC",547,543,30,14,Palmetto; Silver Meteor,ALX,CHS
+"Washington, DC","Charleston, WV",550,550,16,3,Cardinal,ALX,CHW
+"Washington, DC","Charlotte, NC",512,461,17,14,Crescent; Carolinian,ALX,CLT
+"Washington, DC","Chicago, IL",1225,1044,22,10,Floridian; Cardinal,RKV,CHI
+"Washington, DC","Cincinnati, OH",852,852,18,3,Cardinal,ALX,CIN
+"Washington, DC","Cleveland, OH",632,632,28,7,Floridian,RKV,CLE
+"Washington, DC","Columbia, SC",616,616,16,7,Floridian,ALX,CLB
+"Washington, DC","Greenville, SC",635,635,17,7,Crescent,ALX,GRV
+"Washington, DC","Hartford, CT",398,364,5,21,Northeast Regional; Vermonter,WAS,HFD
+"Washington, DC","Indianapolis, IN",1076,1076,16,3,Cardinal,ALX,IND
+"Washington, DC","Jacksonville, FL",901,819,24,14,Floridian; Silver Meteor,ALX,JAX
+"Washington, DC","Miami, FL",1506,1356,50,14,Silver Meteor; Floridian,ALX,HOL
+"Washington, DC","New Orleans, LA",1643,1643,16,3,Crescent,ALX,NOL
+"Washington, DC","New York, NY",176,142,21,282,Northeast Regional; Silver Meteor; Crescent; Vermonter; Cardinal; Palmetto; Carolinian; Acela,WAS,NWK
+"Washington, DC","Norfolk, VA",261,253,17,14,Northeast Regional,ALX,NFK
+"Washington, DC","Orlando, FL",1019,1014,24,21,Floridian; Auto Train; Silver Meteor,ALX,WPK
+"Washington, DC","Philadelphia, PA",110,96,5,289,Cardinal; Carolinian; Northeast Regional; Silver Meteor; Palmetto; Crescent; Acela; Vermonter,WAS,PHL
+"Washington, DC","Pittsburgh, PA",439,439,28,7,Floridian,RKV,PGH
+"Washington, DC","Providence, RI",423,372,5,105,Northeast Regional; Acela,WAS,PVD
+"Washington, DC","Raleigh, NC",344,332,16,14,Floridian; Carolinian,ALX,RGH
+"Washington, DC","Richmond, VA",105,89,27,56,Carolinian; Palmetto; Northeast Regional; Silver Meteor; Floridian,ALX,RVR
+"Washington, DC","Savannah, GA",667,658,22,21,Palmetto; Floridian; Silver Meteor,ALX,SAV
+"Washington, DC","Tampa, FL",1338,1338,16,7,Floridian,ALX,TPA
+"Washington, DC","Wilmington, DE",87,74,4,267,Palmetto; Acela; Vermonter; Carolinian; Crescent; Northeast Regional; Silver Meteor; Cardinal,WAS,WIL
+"Whitefish, MT","Chicago, IL",1906,1906,33,14,Empire Builder,WFH,GLN
+"Whitefish, MT","Fargo, ND",1135,1135,1,14,Empire Builder,WFH,FAR
+"Whitefish, MT","Milwaukee, WI",1831,1831,2,14,Empire Builder,WFH,MKE
+"Whitefish, MT","Minneapolis, MN",1447,1447,20,14,Empire Builder,WFH,MSP
+"Whitefish, MT","Portland, OR",836,836,2,7,Empire Builder,WFH,PDX
+"Whitefish, MT","Seattle, WA",794,794,29,7,Empire Builder,WFH,EDM
+"Whitefish, MT","Spokane, WA",323,323,2,14,Empire Builder,WFH,SPK
+"Wilmington, DE","Atlanta, GA",1001,1001,7,7,Crescent,WIL,ATL
+"Wilmington, DE","Baltimore, MD",48,40,2,270,Palmetto; Northeast Regional; Silver Meteor; Cardinal; Vermonter; Acela; Carolinian; Crescent,WIL,BAL
+"Wilmington, DE","Birmingham, AL",1303,1303,1,3,Crescent,WIL,BHM
+"Wilmington, DE","Boston, MA",383,333,2,88,Acela; Northeast Regional,WIL,BBY
+"Wilmington, DE","Burlington, VT",661,642,10,7,Vermonter,WIL,ESX
+"Wilmington, DE","Charleston, SC",772,724,15,14,Palmetto; Silver Meteor,WIL,CHS
+"Wilmington, DE","Charleston, WV",715,715,1,3,Cardinal,WIL,CHW
+"Wilmington, DE","Charlotte, NC",670,628,2,14,Carolinian; Crescent,WIL,CLT
+"Wilmington, DE","Chicago, IL",1571,1571,1,3,Cardinal,WIL,CHI
+"Wilmington, DE","Cincinnati, OH",1017,1017,3,3,Cardinal,WIL,CIN
+"Wilmington, DE","Greenville, SC",802,802,2,7,Crescent,WIL,GRV
+"Wilmington, DE","Harrisburg, PA",71,69,41,71,Keystone Service,DOW,HAR
+"Wilmington, DE","Hartford, CT",310,278,1,21,Northeast Regional; Vermonter,WIL,HFD
+"Wilmington, DE","Indianapolis, IN",1241,1241,1,3,Cardinal,WIL,IND
+"Wilmington, DE","Jacksonville, FL",1000,1000,9,7,Silver Meteor,WIL,JAX
+"Wilmington, DE","Miami, FL",1537,1537,35,7,Silver Meteor,WIL,HOL
+"Wilmington, DE","New Orleans, LA",1810,1810,1,3,Crescent,WIL,NOL
+"Wilmington, DE","New York, NY",90,65,17,318,Palmetto; Acela; Vermonter; Keystone Service; Carolinian; Crescent; Northeast Regional; Silver Meteor; Cardinal,WIL,NWK
+"Wilmington, DE","Norfolk, VA",406,398,2,14,Northeast Regional,WIL,NFK
+"Wilmington, DE","Orlando, FL",1195,1195,9,7,Silver Meteor,WIL,WPK
+"Wilmington, DE","Philadelphia, PA",22,19,1,329,Keystone Service; Carolinian; Cardinal; Crescent; Acela; Northeast Regional; Silver Meteor; Palmetto; Vermonter,WIL,PHL
+"Wilmington, DE","Providence, RI",338,296,1,88,Northeast Regional; Acela,WIL,PVD
+"Wilmington, DE","Raleigh, NC",500,493,1,7,Carolinian,WIL,RGH
+"Wilmington, DE","Richmond, VA",256,233,22,49,Palmetto; Carolinian; Northeast Regional; Silver Meteor,WIL,RVR
+"Wilmington, DE","Savannah, GA",892,839,7,14,Palmetto; Silver Meteor,WIL,SAV
+"Wilmington, DE","Washington, DC",84,74,4,270,Acela; Palmetto; Cardinal; Northeast Regional; Silver Meteor; Crescent; Vermonter; Carolinian,WIL,WAS

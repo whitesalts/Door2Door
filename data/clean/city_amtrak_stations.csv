@@ -1,0 +1,168 @@
+city,state,station_code,station_name,station_lat,station_lon,miles_from_city,trains_per_week,train_routes
+Albany,NY,ALB,Albany-Rensselaer Amtrak Station,42.641029,-73.741147,0.8,196,Maple Leaf; Adirondack; Lake Shore Limited; Empire Service; Ethan Allen Express
+Albany,NY,SDY,Schenectady,42.814724,-73.942892,15.0,98,Empire Service; Adirondack; Lake Shore Limited; Maple Leaf; Ethan Allen Express
+Albuquerque,NM,ABQ,Albuquerque Alvarado Transportation Center,35.082061,-106.647975,0.2,14,Southwest Chief
+Atlanta,GA,ATL,Atlanta,33.799445,-84.392477,3.4,13,Crescent
+Austin,TX,AUS,Austin,30.269449,-97.75694,1.0,20,Texas Eagle
+Baltimore,MD,BAL,Baltimore Penn Station,39.307302,-76.615688,1.2,898,Palmetto; Acela; Northeast Regional; Silver Meteor; Commuter Rail; Crescent; Carolinian; Cardinal; Vermonter
+Baltimore,MD,WBL,West Baltimore,39.293448,-76.6533103,2.3,245,Commuter Rail
+Baltimore,MD,HAE,Halethorpe,39.2371851,-76.69148125,5.7,235,Commuter Rail
+Baltimore,MD,BWI,Bwi Thurgood Marshall Airport Station,39.192362,-76.6943,8.1,673,Carolinian; Palmetto; Crescent; Northeast Regional; Vermonter; Acela; Commuter Rail
+Baltimore,MD,MSA,Martin Airport,39.33012395,-76.42143326,10.5,126,Commuter Rail
+Baltimore,MD,OTN,Odenton,39.0871363,-76.7064122,14.9,280,Commuter Rail
+Baltimore,MD,EDG,Edgewood,39.41624514,-76.29281265,19.1,70,Commuter Rail
+Birmingham,AL,BHM,Birmingham,33.512937,-86.807023,0.6,5,Crescent
+Boston,MA,BON,Boston,42.366235,-71.061122,0.4,69,Downeaster
+Boston,MA,BOS,Boston,42.352311,-71.055304,0.6,250,Northeast Regional; Acela; Lake Shore Limited
+Boston,MA,BBY,Boston,42.347317,-71.075828,1.2,250,Acela; Lake Shore Limited; Northeast Regional
+Boston,MA,RTE,Route 128 Amtrak Station,42.210242,-71.147894,11.3,236,Acela; Northeast Regional
+Boston,MA,WOB,Woburn Amtrak Station,42.517358,-71.143823,11.7,69,Downeaster
+Boston,MA,FRA,Framingham Amtrak,42.275993,-71.420033,19.3,14,Lake Shore Limited
+Buffalo,NY,BFX,Buffalo,42.878449,-78.873748,0.9,42,Empire Service; Maple Leaf
+Buffalo,NY,BUF,Buffalo Depew Station,42.907017,-78.726584,7.9,70,Empire Service; Lake Shore Limited; Maple Leaf
+Buffalo,NY,CBN,Canadian Border,43.109235,-79.058357,17.6,28,Maple Leaf
+Buffalo,NY,NFL,Niagara Falls Amtrak Station,43.109908,-79.055276,17.6,42,Maple Leaf; Empire Service
+Buffalo,NY,NFS,Niagara Falls,43.108736,-79.063291,17.7,14,Maple Leaf
+Burlington,VT,BTN,Burlington,44.4757,-73.21927,0.5,14,Ethan Allen Express
+Burlington,VT,ESX,Essex Junction-Burlington Amtrak Station,44.492466,-73.110277,5.0,14,Vermonter
+Burlington,VT,PLB,Plattsburgh Amtrak Station,44.696728,-73.446284,19.0,14,Adirondack
+Champaign,IL,CHM,Champaign-Urbana,40.115843,-88.241366,0.3,42,Saluki; City of New Orleans; Illini
+Champaign,IL,RTL,Rantoul Amtrak,40.310905,-88.159126,13.9,28,Illini; Saluki
+Charleston,SC,CHS,Charleston Amtrak Station,32.875473,-79.998048,7.7,28,Palmetto; Silver Meteor
+Charleston,WV,CHW,Charleston,38.346368,-81.638494,0.5,6,Cardinal
+Charlotte,NC,CLT,Charlotte Amtrak Station,35.241403,-80.822812,1.2,83,Carolinian; Crescent; Piedmont
+Charlotte,NC,GAS,Gastonia Amtrak Station,35.269186,-81.162366,18.4,13,Crescent
+Chicago,IL,CHI,Chicago Union Station,41.878684,-87.639443,0.5,416,Hiawatha Service; Saluki; City of New Orleans; Blue Water; Illinois Zephyr; Carl Sandburg; Cardinal; Empire Builder; Texas Eagle; Lake Shore Limited; Floridian; Lincoln Service Missouri River Runner; California Zephyr; Southwest Chief; Lincoln Service; Wolverine; Illini; Borealis; Pere Marquette
+Chicago,IL,SMT,Summit Amtrak,41.794912,-87.809742,11.0,49,Lincoln Service; Lincoln Service Missouri River Runner
+Chicago,IL,LAG,La Grange Amtrak,41.815634,-87.871545,13.2,28,Illinois Zephyr; Carl Sandburg
+Chicago,IL,HMI,Hammond-Whiting Amtrak Station,41.691155,-87.506511,14.5,21,Wolverine
+Chicago,IL,GLN,Glenview Amtrak Station,42.075038,-87.805562,16.2,124,Hiawatha Service; Empire Builder; Borealis
+Cincinnati,OH,CIN,Cincinnati Union Terminal,39.109927,-84.537061,1.6,6,Cardinal
+Cleveland,OH,CLE,Cleveland,41.505787,-81.696172,0.5,42,Lake Shore Limited; Floridian
+Columbia,SC,CLB,Columbia Amtrak Station,33.994297,-81.04049,0.7,14,Floridian
+Dallas,TX,DAL,Dallas,32.776094,-96.807235,0.5,20,Texas Eagle
+Denver,CO,DEN,Denver,39.752959,-104.999929,1.0,22,California Zephyr; Winter Park Express
+Detroit,MI,DET,Detroit,42.368097,-83.072397,2.9,42,Wolverine
+Detroit,MI,DER,Dearborn,42.307167,-83.235311,9.6,42,Wolverine
+Detroit,MI,ROY,Royal Oak Amtrak,42.488439,-83.14701,12.0,42,Wolverine
+Detroit,MI,TRM,Troy Amtrak Station,42.542555,-83.191026,16.4,42,Wolverine
+El Paso,TX,ELP,El Paso,31.757346,-106.495644,0.4,12,Sunset Limited; Texas Eagle
+Eugene,OR,EUG,Eugene,44.055043,-123.092361,0.4,42,Coast Starlight; Amtrak Cascades
+Fargo,ND,FAR,Fargo Amtrak Station,46.880982,-96.785372,0.2,28,Empire Builder
+Flagstaff,AZ,FLG,Flagstaff,35.197374,-111.648871,0.2,14,Southwest Chief
+Grand Rapids,MI,GRR,Grand Rapids Vernon J. Ehlers Station,42.955788,-85.672447,0.3,14,Pere Marquette
+Greenville,SC,GRV,Greenville Amtrak Station,34.858256,-82.413486,1.0,13,Crescent
+Harrisburg,PA,HAR,Harrisburg,40.26205,-76.878256,0.6,171,Pennsylvanian; Keystone Service
+Harrisburg,PA,MID,Middletown,40.195658,-76.736482,9.1,128,Keystone Service
+Harrisburg,PA,ELT,Elizabethtown Amtrak Station,40.147028,-76.612234,16.5,171,Keystone Service; Pennsylvanian
+Hartford,CT,HFD,Hartford Amtrak Station,41.768761,-72.681314,0.6,115,Northeast Regional; Vermonter; Valley Flyer; Amtrak Hartford Line
+Hartford,CT,WND,Windsor,41.852013,-72.642253,6.6,101,Northeast Regional; Valley Flyer; Amtrak Hartford Line
+Hartford,CT,BER,Berlin Amtrak,41.635595,-72.765274,9.7,101,Valley Flyer; Northeast Regional; Amtrak Hartford Line
+Hartford,CT,WNL,Windsor Locks,41.93336,-72.62767,12.3,115,Vermonter; Valley Flyer; Amtrak Hartford Line; Northeast Regional
+Hartford,CT,MDN,Meriden,41.539385,-72.800678,16.5,115,Northeast Regional; Valley Flyer; Vermonter; Amtrak Hartford Line
+Houston,TX,HOS,Houston,29.767245,-95.367526,0.5,6,Sunset Limited
+Indianapolis,IN,IND,Indianapolis,39.761984,-86.160423,0.6,6,Cardinal
+Jackson,MS,JAN,Jackson,32.300808,-90.190936,0.6,14,City of New Orleans
+Jacksonville,FL,JAX,Jacksonville,30.365601,-81.723893,4.5,28,Silver Meteor; Floridian
+Kansas City,MO,KCY,Kansas City,39.084576,-94.585129,1.1,42,Missouri River Runner; Southwest Chief; Lincoln Service Missouri River Runner
+Kansas City,MO,IDP,Independence Amtrak Station,39.086917,-94.429711,8.1,28,Missouri River Runner; Lincoln Service Missouri River Runner
+Kansas City,MO,LEE,Lee'S Summit Amtrak,38.912623,-94.377972,16.9,28,Missouri River Runner; Lincoln Service Missouri River Runner
+Little Rock,AR,LRK,Little Rock Union Station,34.750298,-92.286785,0.2,20,Texas Eagle
+Los Angeles,CA,LAX,Los Angeles,34.056177,-118.236778,0.5,229,Coast Starlight; Texas Eagle; Southwest Chief; Sunset Limited; Pacific Surfliner
+Los Angeles,CA,GDL,Glendale Amtrak,34.123706,-118.258868,5.2,84,Pacific Surfliner
+Los Angeles,CA,BBK,Burbank,34.178925,-118.311829,9.8,35,Pacific Surfliner
+Los Angeles,CA,BUR,Burbank Amtrak,34.193072,-118.353767,11.8,91,Coast Starlight; Pacific Surfliner
+Los Angeles,CA,VNC,Van Nuys,34.211294,-118.448206,16.3,98,Coast Starlight; Pacific Surfliner
+Memphis,TN,MEM,Memphis,35.132458,-90.059109,1.3,14,City of New Orleans
+Miami,FL,MIA,Miami Amtrak Station,25.849554,-80.257759,7.5,28,Silver Meteor; Floridian
+Miami,FL,HOL,Hollywood Amtrak Station,26.011641,-80.167884,17.4,28,Silver Meteor; Floridian
+Milwaukee,WI,MKE,Milwaukee,43.034518,-87.917104,0.5,124,Borealis; Hiawatha Service; Empire Builder
+Milwaukee,WI,MKA,General Mitchell Intl. Airport Amtrak Station,42.940583,-87.924359,6.9,96,Hiawatha Service; Borealis
+Minneapolis,MN,MSP,St. Paul-Minneapolis,44.947661,-93.085355,9.3,42,Empire Builder; Borealis
+Mobile,AL,MOE,Mobile Amtrak Sta,30.690853,-88.03829,0.1,28,Amtrak Mardi Gras Service
+New Orleans,LA,NOL,New Orleans Union Passenger Terminal,29.946085,-90.078291,0.6,53,Sunset Limited; Amtrak Mardi Gras Service; Crescent; City of New Orleans
+New York,NY,NYP,Ny Moynihan Train Hall At Penn Station,40.750327,-73.994459,2.9,948,Vermonter; Empire Service; Acela; Ethan Allen Express; Keystone Service; Carolinian; Palmetto; Cardinal; Maple Leaf; Adirondack; Pennsylvanian; Lake Shore Limited; Northeast Regional; Silver Meteor; Crescent
+New York,NY,NWK,Newark,40.734706,-74.16475,8.3,724,Acela; Crescent; Palmetto; Northeast Regional; Silver Meteor; Pennsylvanian; Keystone Service; Carolinian; Vermonter; Cardinal
+New York,NY,EWR,Newark Liberty International Airport,40.696618,-74.18229,9.1,127,Keystone Service; Northeast Regional
+New York,NY,YNY,Yonkers Amtrak Station,40.935586,-73.902263,16.6,112,Adirondack; Maple Leaf; Ethan Allen Express; Empire Service
+New York,NY,NRO,New Rochelle Amtrak Station,40.911451,-73.784329,18.2,135,Northeast Regional
+New York,NY,MET,Metropark Amtrak Station,40.568056,-74.329583,19.4,285,Carolinian; Keystone Service; Vermonter; Crescent; Northeast Regional; Pennsylvanian; Palmetto; Acela
+Norfolk,VA,NFK,Norfolk,36.843509,-76.276195,0.9,28,Northeast Regional
+Oklahoma City,OK,OKC,Oklahoma City,35.46549,-97.512749,0.5,14,Heartland Flyer
+Oklahoma City,OK,NOR,Norman Amtrak Station,35.219963,-97.443013,17.8,14,Heartland Flyer
+Omaha,NE,OMA,Omaha Amtrak Station,41.249697,-95.927201,0.7,14,California Zephyr
+Orlando,FL,ORL,Orlando,28.525926,-81.381516,1.0,28,Silver Meteor; Floridian
+Orlando,FL,WPK,Winter Park Amtrak Station,28.597099,-81.351993,4.3,28,Silver Meteor; Floridian
+Orlando,FL,KIS,Kissimmee Amtrak Station,28.293835,-81.404234,17.1,28,Floridian; Silver Meteor
+Orlando,FL,SFA,Sanford Amtrak Auto Train Station,28.808544,-81.291274,19.3,14,Auto Train
+Palm Springs,CA,PSN,Palm Springs Amtrak,33.897491,-116.547913,4.7,12,Sunset Limited; Texas Eagle
+Philadelphia,PA,PHL,Philadelphia,39.955615,-75.181041,0.7,783,Northeast Regional; Silver Meteor; Crescent; Acela; Vermonter; Pennsylvanian; Cardinal; Palmetto; Keystone Service; Carolinian
+Philadelphia,PA,PHN,North Philadelphia Amtrak Station,39.99678,-75.155114,3.3,15,Keystone Service
+Philadelphia,PA,ARD,Ardmore Amtrak Station,40.008278,-75.290399,7.5,86,Keystone Service
+Philadelphia,PA,CWH,Cornwells Heights Amtrak,40.071663,-74.952187,14.3,15,Keystone Service
+Philadelphia,PA,PAO,Paoli Amtrak Station,40.042754,-75.48376,17.8,171,Pennsylvanian; Keystone Service
+Pittsburgh,PA,PGH,Pittsburgh Amtrak Station,40.444738,-79.992307,0.5,42,Pennsylvanian; Floridian
+Portland,ME,POR,Portland,43.654097,-70.291258,1.6,69,Downeaster
+Portland,ME,SAO,Saco Amtrak Station,43.496191,-70.449139,14.8,69,Downeaster
+Portland,ME,FRE,Freeport Amtrak Station,43.855035,-70.102358,15.6,69,Downeaster
+Portland,OR,PDX,Portland,45.528724,-122.676806,0.6,112,Empire Builder; Coast Starlight; Amtrak Cascades
+Portland,OR,VAN,Vancouver,45.628901,-122.686544,7.5,112,Empire Builder; Amtrak Cascades; Coast Starlight
+Portland,OR,ORC,Oregon City Amtrak,45.366146,-122.595925,11.4,28,Amtrak Cascades
+Providence,RI,PVD,Providence,41.82949,-71.413478,0.7,236,Acela; Northeast Regional
+Raleigh,NC,RGH,Raleigh Union Station,35.777209,-78.647784,0.5,84,Carolinian; Piedmont; Floridian
+Raleigh,NC,CYN,Cary,35.788294,-78.782246,8.0,84,Floridian; Piedmont; Carolinian
+Reno,NV,RNO,Reno,39.528521,-119.812123,0.2,14,California Zephyr
+Richmond,VA,RVM,Richmond Main Street Amtrak Station,37.534209,-77.429512,0.7,28,Northeast Regional
+Richmond,VA,RVR,Richmond Staples Mill Road Amtrak Station,37.617693,-77.496943,6.2,112,Floridian; Palmetto; Carolinian; Northeast Regional; Silver Meteor
+Richmond,VA,ASD,Ashland Amtrak,37.759596,-77.481304,15.3,51,Northeast Regional
+Rochester,NY,ROC,Rochester,43.163411,-77.608057,0.3,70,Maple Leaf; Empire Service; Lake Shore Limited
+Sacramento,CA,SAC,Sacramento,38.584004,-121.500704,0.6,222,Capitol Corridor; California Zephyr; Coast Starlight
+Sacramento,CA,DAV,Davis,38.543562,-121.737707,13.6,222,Coast Starlight; California Zephyr; Capitol Corridor
+Sacramento,CA,RSV,Roseville Amtrak,38.750016,-121.286286,16.1,28,California Zephyr; Capitol Corridor
+Sacramento,CA,RLN,Rocklin Amtrak Station,38.791006,-121.237299,20.0,14,Capitol Corridor
+Salt Lake City,UT,SLC,Salt Lake City,40.761661,-111.908349,1.0,14,California Zephyr
+San Antonio,TX,SAS,San Antonio Amtrak Station,29.41935,-98.478143,0.7,26,Sunset Limited; Texas Eagle
+San Diego,CA,SAN,San Diego,32.716169,-117.169576,0.6,182,Pacific Surfliner
+San Diego,CA,OLT,San Diego Old Town Transportation Center,32.755266,-117.200073,3.4,182,Pacific Surfliner
+San Diego,CA,SOL,Solana Beach Amtrak Station,32.992937,-117.271135,19.9,182,Pacific Surfliner
+San Francisco,CA,OKJ,Oakland,37.793866,-122.271667,8.3,208,Capitol Corridor; Coast Starlight
+San Francisco,CA,EMY,Emeryville,37.840474,-122.291615,8.5,222,Coast Starlight; Capitol Corridor; California Zephyr
+San Francisco,CA,BKY,Berkeley Amtrak,37.867254,-122.300707,9.4,194,Capitol Corridor
+San Francisco,CA,RIC,Richmond,37.936752,-122.35413,12.1,208,Capitol Corridor; California Zephyr
+San Francisco,CA,OAC,Oakland Coliseum/Airport Amtrak,37.752499,-122.198147,12.2,98,Capitol Corridor
+San Francisco,CA,HAY,Hayward Amtrak,37.665997,-122.099277,18.9,98,Capitol Corridor
+San Jose,CA,SJC,San Jose,37.329933,-121.902388,1.0,112,Capitol Corridor; Coast Starlight
+San Jose,CA,SCC,Santa Clara Amtrak,37.353219,-121.936576,2.7,98,Capitol Corridor
+San Jose,CA,GAC,Santa Clara Great America Amtrak,37.406778,-121.967003,6.3,98,Capitol Corridor
+San Jose,CA,FMT,Fremont,37.559093,-122.007496,16.5,98,Capitol Corridor
+San Luis Obispo,CA,SLO,San Luis Obispo,35.276434,-120.654701,0.4,56,Pacific Surfliner; Coast Starlight
+San Luis Obispo,CA,GVB,Grover Beach Amtrak,35.12126,-120.629266,11.1,42,Pacific Surfliner
+Santa Barbara,CA,SBA,Santa Barbara,34.413718,-119.692785,0.6,98,Coast Starlight; Pacific Surfliner
+Santa Barbara,CA,GTA,Goleta Amtrak,34.437729,-119.843092,8.2,84,Pacific Surfliner
+Santa Barbara,CA,CPN,Carpinteria Amtrak,34.39678,-119.522975,10.2,84,Pacific Surfliner
+Santa Fe,NM,LMY,Lamy,35.480973,-105.879968,14.8,14,Southwest Chief
+Savannah,GA,SAV,Savannah,32.083412,-81.148264,3.4,42,Silver Meteor; Palmetto; Floridian
+Seattle,WA,SEA,Seattle,47.598445,-122.330161,0.8,126,Amtrak Cascades; Coast Starlight; Empire Builder
+Seattle,WA,TUK,Tukwila Amtrak,47.461081,-122.240254,11.1,84,Amtrak Cascades
+Seattle,WA,EDM,Edmonds,47.811081,-122.384141,14.1,42,Amtrak Cascades; Empire Builder
+Spokane,WA,SPK,Spokane,47.65672,-117.415455,0.7,28,Empire Builder
+Springfield,IL,SPI,Springfield,39.802323,-89.651384,0.2,76,Lincoln Service Missouri River Runner; Texas Eagle; Lincoln Service
+St. Louis,MO,STL,St. Louis,38.624195,-90.203973,0.5,90,Lincoln Service Missouri River Runner; Missouri River Runner; Lincoln Service; Texas Eagle
+St. Louis,MO,KWD,Kirkwood Amtrak Station,38.581067,-90.406761,11.7,28,Missouri River Runner; Lincoln Service Missouri River Runner
+Syracuse,NY,SYR,Syracuse Regional Transportation Center,43.076548,-76.169244,2.1,70,Lake Shore Limited; Empire Service; Maple Leaf
+Tampa,FL,TPA,Tampa,27.952492,-82.450777,0.6,14,Floridian
+Tucson,AZ,TUS,Tucson Amtrak Station,32.222977,-110.96677,0.3,12,Sunset Limited; Texas Eagle
+Washington,DC,WAS,Washington Union Station,38.896993,-77.006422,2.0,909,Floridian; Cardinal; Palmetto; Commuter Rail; Carolinian; Acela; Vermonter; Northeast Regional; Silver Meteor; Crescent
+Washington,DC,ALX,Alexandria,38.806503,-77.06233,7.3,158,Carolinian; Cardinal; Crescent; Northeast Regional; Silver Meteor; Floridian; Palmetto
+Washington,DC,NCR,New Carrollton Amtrak Station,38.948098,-76.871494,9.4,441,Palmetto; Northeast Regional; Commuter Rail; Vermonter
+Washington,DC,SEB,Seabrook,38.9727318,-76.8435658,11.4,162,Commuter Rail
+Washington,DC,RKV,Rockville Amtrak,39.084547,-77.145995,13.3,14,Floridian
+Washington,DC,BCV,Burke Centre Amtrak,38.797271,-77.29879,16.0,13,Northeast Regional
+Washington,DC,BWE,Bowie State,39.01783443,-76.76498908,16.5,250,Commuter Rail
+Washington,DC,LOR,Lorton Amtrak Auto Train Station,38.708143,-77.220942,17.0,14,Auto Train
+Whitefish,MT,WFH,Whitefish Amtrak Station,48.413474,-114.335575,0.3,28,Empire Builder
+Whitefish,MT,WGL,West Glacier Amtrak,48.496218,-113.979164,17.6,28,Empire Builder
+Wilmington,DE,WIL,Wilmington,39.737263,-75.551095,0.2,537,Palmetto; Acela; Northeast Regional; Silver Meteor; Crescent; Carolinian; Cardinal; Vermonter
+Wilmington,DE,NRK,Newark Amtrak,39.669686,-75.753513,11.9,40,Northeast Regional
+Wilmington,DE,EXT,Exton Amtrak,40.019291,-75.621713,19.7,133,Keystone Service
+Wilmington,DE,DOW,Downingtown Amtrak,40.002193,-75.710775,20.0,123,Keystone Service

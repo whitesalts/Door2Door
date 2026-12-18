@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Door to Door insights</title>
+<meta name="description" content="What 15,000 door-to-door trips between US cities reveal about hubs, flights, trains and driving.">
+<meta property="og:title" content="Door to Door insights">
+<meta property="og:description" content="Denver is the best-connected city in America's travel network, and its biggest single point of failure.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#0e1822);--ink:light-dark(#13202c,#e6edf3);--soft:light-dark(#5b6b79,#9fb0bf);
+ --band:light-dark(#1b4f9c,#133b75);--band-ink:#ffffff;--accent:#e4322b;
+ --line:light-dark(#d5dee7,#2a3b4b);--card:light-dark(#f4f7fa,#15222e);--grid:light-dark(#e3e9ef,#223241);
+ --fly:#2f80ed;--train:#c2185b;--drive:#e39a00;--bar:light-dark(#1b4f9c,#5b8fd9)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding-block:clamp(20px,3vw,40px);padding-inline:max(4vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+header{background:var(--band);color:var(--band-ink)}
+header nav{font-weight:600;margin-bottom:14px;opacity:.9}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.08;margin:0;font-weight:800;max-width:24ch}
+.lede{font-size:18px;margin:14px 0 0;max-width:62ch;opacity:.95}
+main .wrap{display:grid;gap:24px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.kpi b{display:block;font-size:34px;line-height:1.1;font-weight:800;font-variant-numeric:tabular-nums}
+.kpi > span{display:block;color:var(--soft);font-size:14px;margin-top:4px}
+h2{font-size:21px;line-height:1.25;margin:0 0 4px;font-weight:800}
+.muted{color:var(--soft);font-size:14px;margin:0}
+.card p{max-width:72ch}
+.card > p:last-child{margin-bottom:0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+.bars{position:relative;margin-top:8px;min-height:200px}
+.row{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3.4em;gap:8px;align-items:center;padding:3px 0;font-size:14px}
+.row .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .tr{height:14px}
+.row .br{display:block;height:100%;border-radius:0 4px 4px 0;background:var(--bar)}
+.row .vl{text-align:right;font-variant-numeric:tabular-nums}
+.row .sub{grid-column:2/-1;color:var(--soft);font-size:13px;margin-top:-2px}
+.chart{position:relative;margin-top:8px;min-height:300px}
+.chart svg{display:block;width:100%;overflow:visible}
+.chart text{fill:var(--soft);font-size:12px;font-family:inherit}
+.chart .grid line{stroke:var(--grid)}
+.chart .axis path,.chart .axis line{stroke:var(--line)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--soft);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.15);border-radius:8px;padding:6px 10px;font-size:13px;max-width:250px;z-index:2}
+.tip small{display:block;color:var(--soft)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--soft)}
+.n{text-align:right}
+details{border-top:1px solid var(--line);padding-top:16px}
+summary{cursor:pointer;font-weight:700}
+details ul{max-width:75ch;padding-left:20px}
+details li{margin:4px 0}
+footer{color:var(--soft);font-size:14px}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <nav><a href="../">← Play Door to Door</a></nav>
+  <h1>Denver is the best-connected city in America's travel network, and its biggest single point of failure</h1>
+  <p class="lede">Across <b data-f="pairs">—</b> door-to-door trips between <b data-f="cities">—</b> Lower-48 cities, the fastest way there runs through a handful of hubs. Driving wins short trips, flying wins long ones, and trains win only a few corridors. Every trip leaves at 8:00 AM on a weekday, using the same model as the game.</p>
+ </div>
+</header>
+
+<main class="band">
+ <div class="wrap">
+  <section class="kpis">
+   <div class="card kpi"><b><span data-f="best_hours">—</span> h</b><span>Average trip from <span data-f="best_city">—</span>, the best-connected city</span></div>
+   <div class="card kpi"><b>+<span data-f="top_hub_added_min">—</span> min</b><span>Added to the average trip if <span data-f="top_hub">—</span> lost its flights</span></div>
+   <div class="card kpi"><b><span data-f="crossover_miles">—</span> mi</b><span>Distance where flying overtakes driving for most trips</span></div>
+   <div class="card kpi"><b><span data-f="train_wins">—</span> trips</b><span>Where a train is part of the fastest route</span></div>
+  </section>
+
+  <section class="card" id="connectivity">
+   <h2>Hub cities are about 5½ hours from anywhere; remote towns take nearly twice as long</h2>
+   <p class="muted">Average fastest door-to-door time from each city to every other Lower-48 city in the game. The 10 best and 10 worst connected.</p>
+   <div class="two">
+    <div><p class="muted" style="margin-top:12px">Easiest to get anywhere from</p><div class="bars" id="conn-top"></div></div>
+    <div><p class="muted" style="margin-top:12px">Hardest to get anywhere from</p><div class="bars" id="conn-bottom"></div></div>
+   </div>
+  </section>
+
+  <section class="card" id="hubs">
+   <h2>Losing Denver would hurt the network twice as much as losing any other hub</h2>
+   <p class="muted">If one hub's airports lost every flight: average minutes added to every other trip, and the city hit hardest. Driving and trains still work.</p>
+   <div class="bars" id="hub-bars"></div>
+   <p>Without Denver, <b data-f="top_hub_pairs_slower_1h">—</b> trips get at least an hour slower, and <b data-f="top_hub_most_hurt">—</b> loses <b data-f="top_hub_most_hurt_min">—</b> minutes on its average trip, because its travelers drive to Denver's airport. Atlanta, the busiest airport, matters less here: so many other hubs cover the East that trips simply reroute.</p>
+  </section>
+
+  <section class="card" id="modes">
+   <h2>Driving wins almost every trip under 250 miles; past that, flying takes over</h2>
+   <p class="muted">Share of city pairs whose fastest route is all driving, uses a train, or uses a flight, by straight-line distance.</p>
+   <div class="chart" id="mode-chart"></div>
+   <div class="legend"><span><i style="background:var(--drive)"></i>Drive only</span><span><i style="background:var(--train)"></i>Uses a train</span><span><i style="background:var(--fly)"></i>Uses a flight</span></div>
+   <p>Rush hour matters too: leaving at 8:00 AM instead of 11:00 AM changes the fastest way to go for <b data-f="rush_changed">—</b> trips (<b data-f="rush_changed_pct">—</b>%), mostly short hops out of big metros where a train or flight beats the morning traffic.</p>
+  </section>
+
+  <section class="card" id="flight-times">
+   <h2>Flight time is almost perfectly predictable from distance</h2>
+   <p class="muted">Every US nonstop route flown at least weekly: average gate-to-gate minutes against route miles, with a fitted straight line.</p>
+   <div class="chart" id="scatter"></div>
+   <p>Gate-to-gate minutes ≈ <b data-f="reg_intercept">—</b> + <b data-f="reg_per_mile">—</b> × miles, across <b data-f="reg_n">—</b> routes (R² = <b data-f="reg_r2">—</b>). That is about 40 minutes of taxiing, climbing and landing, plus cruising at roughly <b data-f="reg_mph">—</b> mph. The model uses this line to estimate routes that don't exist yet.</p>
+  </section>
+
+  <section class="card" id="new-routes">
+   <h2>Recommendation: one new nonstop to a hub would save the least-connected cities up to half an hour a trip</h2>
+   <p class="muted">For the 10 least-connected cities: the single new twice-daily nonstop to one of 10 major hubs that cuts their average trip time most. Flight times come from the regression above.</p>
+   <div class="scroll">
+    <table>
+     <thead><tr><th>City</th><th>Best new nonstop to</th><th class="n">Est. flight (min)</th><th class="n">Avg trip now (h)</th><th class="n">After (h)</th><th class="n">Saved (h)</th></tr></thead>
+     <tbody id="routes"></tbody>
+    </table>
+   </div>
+   <p>The biggest win is <b data-f="rec_city">—</b> to <b data-f="rec_to">—</b>, about <b data-f="rec_saved_min">—</b> minutes off the average trip. The gains are modest because these cities' travelers already drive to a nearby hub; a new route is a connectivity case, not proof of demand. An airline would still need passenger, fare and aircraft data before committing.</p>
+  </section>
+
+  <details id="method">
+   <summary>How this was calculated</summary>
+   <ul>
+    <li>Flights: BTS T-100 Domestic Segment data, Oct 2025 to Sep 2026, scheduled passenger service averaging at least one flight a week. Times are average gate-to-gate minutes.</li>
+    <li>Trains: Amtrak's published schedule (GTFS) for the week of Jan 13, 2027. Gold Runner, Brightline and the Alaska Railroad are not in Amtrak's file and are not included.</li>
+    <li>Driving: OSRM road times on OpenStreetMap, multiplied by 0.85 to match typical real-world times, with a 30-minute break every 4 hours and an 8-hour overnight stop after 10 hours of driving.</li>
+    <li>Every trip: 30 minutes to the airport and 90 minutes before departure, 45 minutes from landing to downtown, at least 60 minutes per connection plus a wait based on how often the next flight runs, and rush-hour penalties of 15 to 30 minutes in the 20 biggest metros.</li>
+    <li>Fastest routes come from Dijkstra's shortest-path algorithm. Alaska and Hawaii are left out of these averages so their long flights don't skew the comparison.</li>
+    <li>Hub test: all flights at one hub's airports removed, every route recomputed, and only trips between the other cities compared.</li>
+   </ul>
+  </details>
+ </div>
+</main>
+
+<footer class="band"><div class="wrap">Data: U.S. Bureau of Transportation Statistics, Amtrak, OpenStreetMap contributors via OSRM. <a href="../">Play the daily puzzle →</a></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+(async () => {
+  const names = ["facts", "connectivity", "hubs", "modes", "flight_times", "new_routes"];
+  const loaded = await Promise.all(names.map((n) => fetch(`data/${n}.json`).then((r) => r.json()).then((j) => j.rows)));
+  const D = Object.fromEntries(names.map((n, i) => [n, loaded[i]]));
+  const F = D.facts[0];
+  const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+
+  document.querySelectorAll("[data-f]").forEach((el) => {
+    const v = F[el.dataset.f];
+    el.textContent = typeof v === "number" && Number.isInteger(v) ? d3.format(",")(v) : String(v);
+  });
+
+  function tip(box) {
+    const t = document.createElement("div"); t.className = "tip"; t.hidden = true; box.append(t);
+    return {
+      show(x, y, title, sub) {
+        t.replaceChildren(); const b = document.createElement("b"); b.textContent = title; t.append(b);
+        if (sub) { const s = document.createElement("small"); s.textContent = sub; t.append(s); }
+        t.hidden = false;
+        t.style.left = Math.max(0, Math.min(box.clientWidth - t.offsetWidth, x + 12)) + "px"; t.style.top = (y + 12) + "px";
+      },
+      hide() { t.hidden = true; }
+    };
+  }
+
+  function bars(box, rows, o) {
+    const tt = tip(box);
+    for (const r of rows) {
+      const row = document.createElement("div"); row.className = "row";
+      const nm = document.createElement("span"); nm.className = "nm"; nm.textContent = r[o.label];
+      const tr = document.createElement("span"); tr.className = "tr";
+      const br = document.createElement("span"); br.className = "br"; br.style.width = (100 * r[o.value] / o.max) + "%"; tr.append(br);
+      const vl = document.createElement("span"); vl.className = "vl"; vl.textContent = r[o.value];
+      row.append(nm, tr, vl);
+      if (o.sub) { const s = document.createElement("span"); s.className = "sub"; s.textContent = o.sub(r); row.append(s); }
+      row.addEventListener("pointermove", (e) => { const b = box.getBoundingClientRect(); tt.show(e.clientX - b.left, e.clientY - b.top, r[o.label], o.tip(r)); });
+      row.addEventListener("pointerleave", () => tt.hide());
+      box.append(row);
+    }
+  }
+
+  const all = D.connectivity, maxH = d3.max(all, (r) => r.avg_hours);
+  const connTip = (r) => `Average trip ${r.avg_hours} h · rank ${r.rank} of ${all.length}`;
+  bars(document.getElementById("conn-top"), all.slice(0, 10), {label: "city", value: "avg_hours", max: maxH, tip: connTip});
+  bars(document.getElementById("conn-bottom"), all.slice(-10).reverse(), {label: "city", value: "avg_hours", max: maxH, tip: connTip});
+
+  const hubs = [...D.hubs].sort((a, b) => b.avg_added_min - a.avg_added_min);
+  bars(document.getElementById("hub-bars"), hubs, {label: "hub", value: "avg_added_min", max: d3.max(hubs, (r) => r.avg_added_min),
+    sub: (r) => `Hardest hit: ${r.most_hurt_city}, +${r.most_hurt_added_min} min`,
+    tip: (r) => `${d3.format(",")(r.pairs_slower_1h)} of ${d3.format(",")(r.pairs_total)} trips at least 1 hour slower`});
+
+  const tb = document.getElementById("routes");
+  for (const r of D.new_routes) {
+    const tr = tb.insertRow();
+    [["city"], ["new_route_to"], ["est_flight_min", 1], ["now_hours", 1], ["after_hours", 1], ["saved_hours", 1]].forEach(([k, n]) => {
+      const td = tr.insertCell(); td.textContent = r[k]; if (n) td.className = "n";
+    });
+  }
+
+  const modeBox = document.getElementById("mode-chart"), modeTip = tip(modeBox);
+  const scatBox = document.getElementById("scatter"), scatTip = tip(scatBox);
+
+  function drawModes() {
+    const keys = ["drive", "train", "fly"], label = {drive: "Drive only", train: "Uses a train", fly: "Uses a flight"};
+    const rows = D.modes, w = modeBox.clientWidth || 600, h = 300, m = {t: 8, r: 8, b: 44, l: 40};
+    modeBox.querySelector("svg")?.remove();
+    const svg = d3.select(modeBox).insert("svg", ":first-child").attr("viewBox", `0 0 ${w} ${h}`).attr("role", "img")
+      .attr("aria-label", "Stacked columns: share of trips fastest by driving, train or flight, by distance");
+    const x = d3.scaleBand().domain(rows.map((r) => r.band)).range([m.l, w - m.r]).padding(0.12);
+    const y = d3.scaleLinear().domain([0, 1]).range([h - m.b, m.t]);
+    svg.append("g").attr("class", "grid").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickSize(-(w - m.l - m.r)).tickFormat("")).call((g) => g.select(".domain").remove());
+    svg.append("g").attr("class", "axis").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(d3.format(".0%"))).call((g) => g.select(".domain").remove());
+    const every = Math.ceil(rows.length / Math.max(2, Math.floor((w - 60) / 70)));
+    svg.append("g").attr("class", "axis").attr("transform", `translate(0,${h - m.b})`).call(d3.axisBottom(x).tickValues(x.domain().filter((_, i) => i % every === 0)).tickSizeOuter(0));
+    svg.append("text").attr("x", (w + m.l) / 2).attr("y", h - 6).attr("text-anchor", "middle").text("Straight-line distance between cities (miles)");
+    d3.stack().keys(keys)(rows).forEach((s) => {
+      svg.append("g").selectAll("rect").data(s).join("rect")
+        .attr("x", (p) => x(p.data.band)).attr("width", x.bandwidth())
+        .attr("y", (p) => y(p[1])).attr("height", (p) => Math.max(0, y(p[0]) - y(p[1]) - (p[1] > p[0] ? 1 : 0)))
+        .style("fill", `var(--${s.key})`);
+    });
+    svg.append("g").selectAll("rect").data(rows).join("rect")
+      .attr("x", (r) => x(r.band)).attr("width", x.bandwidth()).attr("y", m.t).attr("height", h - m.b - m.t).attr("fill", "transparent")
+      .on("pointermove", (e, r) => { const b = modeBox.getBoundingClientRect(); modeTip.show(e.clientX - b.left, e.clientY - b.top, `${r.band} miles · ${r.pairs} trips`, keys.map((k) => `${label[k]} ${d3.format(".0%")(r[k])}`).join(" · ")); })
+      .on("pointerleave", () => modeTip.hide());
+  }
+
+  function drawScatter() {
+    const pts = D.flight_times, a = F.reg_intercept, b = F.reg_per_mile;
+    const w = scatBox.clientWidth || 600, h = 320, m = {t: 8, r: 12, b: 44, l: 48};
+    scatBox.querySelector("svg")?.remove();
+    const svg = d3.select(scatBox).insert("svg", ":first-child").attr("viewBox", `0 0 ${w} ${h}`).attr("role", "img")
+      .attr("aria-label", "Scatter plot of gate-to-gate flight minutes against route miles, rising in a nearly straight line");
+    const x = d3.scaleLinear().domain([0, d3.max(pts, (p) => p.miles)]).nice().range([m.l, w - m.r]);
+    const y = d3.scaleLinear().domain([0, d3.max(pts, (p) => p.gate_to_gate_min)]).nice().range([h - m.b, m.t]);
+    svg.append("g").attr("class", "grid").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(w - m.l - m.r)).tickFormat("")).call((g) => g.select(".domain").remove());
+    svg.append("g").attr("class", "axis").attr("transform", `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5)).call((g) => g.select(".domain").remove());
+    svg.append("g").attr("class", "axis").attr("transform", `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(Math.max(3, Math.floor(w / 110))).tickFormat(d3.format(",")));
+    svg.append("text").attr("x", (w + m.l) / 2).attr("y", h - 6).attr("text-anchor", "middle").text("Route distance (miles)");
+    svg.append("text").attr("x", m.l + 6).attr("y", m.t + 2).attr("dy", "0.7em").text("Gate-to-gate minutes");
+    svg.append("g").selectAll("circle").data(pts).join("circle")
+      .attr("cx", (p) => x(p.miles)).attr("cy", (p) => y(p.gate_to_gate_min)).attr("r", 2)
+      .style("fill", "var(--fly)").style("opacity", 0.25);
+    const x1 = x.domain()[1];
+    svg.append("line").attr("x1", x(0)).attr("y1", y(a)).attr("x2", x(x1)).attr("y2", y(a + b * x1)).style("stroke", "var(--ink)").style("stroke-width", 2);
+    const dl = d3.Delaunay.from(pts, (p) => x(p.miles), (p) => y(p.gate_to_gate_min));
+    const ring = svg.append("circle").attr("r", 5).style("fill", "none").style("stroke", "var(--ink)").style("stroke-width", 2).attr("visibility", "hidden");
+    svg.append("rect").attr("x", m.l).attr("y", m.t).attr("width", w - m.l - m.r).attr("height", h - m.t - m.b).attr("fill", "transparent")
+      .on("pointermove", (e) => {
+        const [px, py] = d3.pointer(e), p = pts[dl.find(px, py)];
+        ring.attr("cx", x(p.miles)).attr("cy", y(p.gate_to_gate_min)).attr("visibility", "visible");
+        scatTip.show(x(p.miles), y(p.gate_to_gate_min), `${p.origin} → ${p.dest}`, `${d3.format(",")(Math.round(p.miles))} miles · ${p.gate_to_gate_min} min (line predicts ${Math.round(a + b * p.miles)})`);
+      })
+      .on("pointerleave", () => { ring.attr("visibility", "hidden"); scatTip.hide(); });
+  }
+
+  const redraw = () => { drawModes(); drawScatter(); };
+  redraw();
+  let lastW = 0;
+  new ResizeObserver(() => { const w = modeBox.clientWidth; if (w !== lastW) { lastW = w; redraw(); } }).observe(modeBox);
+})();
+</script>
+</body>
+</html>

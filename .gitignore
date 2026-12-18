@@ -1,0 +1,14 @@
+# Python environment (rebuild with: python3 -m venv .venv && .venv/bin/pip install -r requirements.txt)
+.venv/
+__pycache__/
+
+# Large raw downloads: see README for where to get them
+data/raw/bts/
+data/raw/amtrak_gtfs/
+data/raw/amtrak_gtfs.zip
+data/project.duckdb
+data/clean/best_routes.json
+
+# Local tools and system files
+.claude/
+.DS_Store

@@ -1,0 +1,130 @@
+city,state,category,station_code,station_name,miles_from_city,trains_per_week
+New York,NY,major_metro,NYP,Ny Moynihan Train Hall At Penn Station,2.9,948.0
+Washington,DC,major_metro,WAS,Washington Union Station,2.0,909.0
+Baltimore,MD,major_metro,BAL,Baltimore Penn Station,1.2,898.0
+Philadelphia,PA,major_metro,PHL,Philadelphia,0.7,783.0
+Wilmington,DE,state_coverage,WIL,Wilmington,0.2,537.0
+Chicago,IL,major_metro,CHI,Chicago Union Station,0.5,416.0
+Boston,MA,major_metro,BOS,Boston,0.6,250.0
+Providence,RI,major_metro,PVD,Providence,0.7,236.0
+Los Angeles,CA,major_metro,LAX,Los Angeles,0.5,229.0
+Sacramento,CA,major_metro,SAC,Sacramento,0.6,222.0
+San Francisco,CA,major_metro,EMY,Emeryville,8.5,222.0
+Albany,NY,major_metro,ALB,Albany-Rensselaer Amtrak Station,0.8,196.0
+San Diego,CA,major_metro,SAN,San Diego,0.6,182.0
+Harrisburg,PA,major_metro,HAR,Harrisburg,0.6,171.0
+Seattle,WA,major_metro,SEA,Seattle,0.8,126.0
+Milwaukee,WI,major_metro,MKE,Milwaukee,0.5,124.0
+Hartford,CT,major_metro,HFD,Hartford Amtrak Station,0.6,115.0
+Portland,OR,major_metro,PDX,Portland,0.6,112.0
+Richmond,VA,major_metro,RVR,Richmond Staples Mill Road Amtrak Station,6.2,112.0
+San Jose,CA,major_metro,SJC,San Jose,1.0,112.0
+Santa Barbara,CA,puzzle_interest,SBA,Santa Barbara,0.6,98.0
+St. Louis,MO,major_metro,STL,St. Louis,0.5,90.0
+Raleigh,NC,major_metro,RGH,Raleigh Union Station,0.5,84.0
+Charlotte,NC,major_metro,CLT,Charlotte Amtrak Station,1.2,83.0
+Springfield,IL,puzzle_interest,SPI,Springfield,0.2,76.0
+Syracuse,NY,major_metro,SYR,Syracuse Regional Transportation Center,2.1,70.0
+Rochester,NY,major_metro,ROC,Rochester,0.3,70.0
+Buffalo,NY,major_metro,BUF,Buffalo Depew Station,7.9,70.0
+Portland,ME,state_coverage,POR,Portland,1.6,69.0
+San Luis Obispo,CA,puzzle_interest,SLO,San Luis Obispo,0.4,56.0
+New Orleans,LA,major_metro,NOL,New Orleans Union Passenger Terminal,0.6,53.0
+Eugene,OR,puzzle_interest,EUG,Eugene,0.4,42.0
+Champaign,IL,puzzle_interest,CHM,Champaign-Urbana,0.3,42.0
+Kansas City,MO,major_metro,KCY,Kansas City,1.1,42.0
+Cleveland,OH,major_metro,CLE,Cleveland,0.5,42.0
+Pittsburgh,PA,major_metro,PGH,Pittsburgh Amtrak Station,0.5,42.0
+Detroit,MI,major_metro,DET,Detroit,2.9,42.0
+Savannah,GA,major_metro,SAV,Savannah,3.4,42.0
+Minneapolis,MN,major_metro,MSP,St. Paul-Minneapolis,9.3,42.0
+Charleston,SC,major_metro,CHS,Charleston Amtrak Station,7.7,28.0
+Mobile,AL,puzzle_interest,MOE,Mobile Amtrak Sta,0.1,28.0
+Norfolk,VA,major_metro,NFK,Norfolk,0.9,28.0
+Jacksonville,FL,major_metro,JAX,Jacksonville,4.5,28.0
+Whitefish,MT,puzzle_interest,WFH,Whitefish Amtrak Station,0.3,28.0
+Fargo,ND,state_coverage,FAR,Fargo Amtrak Station,0.2,28.0
+Miami,FL,major_metro,MIA,Miami Amtrak Station,7.5,28.0
+Orlando,FL,major_metro,ORL,Orlando,1.0,28.0
+Spokane,WA,major_metro,SPK,Spokane,0.7,28.0
+San Antonio,TX,major_metro,SAS,San Antonio Amtrak Station,0.7,26.0
+Denver,CO,major_metro,DEN,Denver,1.0,22.0
+Austin,TX,major_metro,AUS,Austin,1.0,20.0
+Little Rock,AR,major_metro,LRK,Little Rock Union Station,0.2,20.0
+Dallas,TX,major_metro,DAL,Dallas,0.5,20.0
+Tampa,FL,major_metro,TPA,Tampa,0.6,14.0
+Columbia,SC,major_metro,CLB,Columbia Amtrak Station,0.7,14.0
+Albuquerque,NM,major_metro,ABQ,Albuquerque Alvarado Transportation Center,0.2,14.0
+Omaha,NE,major_metro,OMA,Omaha Amtrak Station,0.7,14.0
+Reno,NV,major_metro,RNO,Reno,0.2,14.0
+Grand Rapids,MI,major_metro,GRR,Grand Rapids Vernon J. Ehlers Station,0.3,14.0
+Burlington,VT,state_coverage,BTN,Burlington,0.5,14.0
+Jackson,MS,state_coverage,JAN,Jackson,0.6,14.0
+Salt Lake City,UT,major_metro,SLC,Salt Lake City,1.0,14.0
+Flagstaff,AZ,puzzle_interest,FLG,Flagstaff,0.2,14.0
+Santa Fe,NM,puzzle_interest,LMY,Lamy,14.8,14.0
+Memphis,TN,major_metro,MEM,Memphis,1.3,14.0
+Oklahoma City,OK,major_metro,OKC,Oklahoma City,0.5,14.0
+Greenville,SC,major_metro,GRV,Greenville Amtrak Station,1.0,13.0
+Atlanta,GA,major_metro,ATL,Atlanta,3.4,13.0
+Tucson,AZ,major_metro,TUS,Tucson Amtrak Station,0.3,12.0
+El Paso,TX,major_metro,ELP,El Paso,0.4,12.0
+Palm Springs,CA,puzzle_interest,PSN,Palm Springs Amtrak,4.7,12.0
+Indianapolis,IN,major_metro,IND,Indianapolis,0.6,6.0
+Charleston,WV,state_coverage,CHW,Charleston,0.5,6.0
+Houston,TX,major_metro,HOS,Houston,0.5,6.0
+Cincinnati,OH,major_metro,CIN,Cincinnati Union Terminal,1.6,6.0
+Birmingham,AL,major_metro,BHM,Birmingham,0.6,5.0
+Phoenix,AZ,major_metro,,,,
+Las Vegas,NV,major_metro,,,,
+Columbus,OH,major_metro,,,,
+Nashville,TN,major_metro,,,,
+Louisville,KY,major_metro,,,,
+Honolulu,HI,major_metro,,,,
+Tulsa,OK,major_metro,,,,
+Fresno,CA,major_metro,,,,
+Knoxville,TN,major_metro,,,,
+Boise,ID,major_metro,,,,
+Des Moines,IA,major_metro,,,,
+Madison,WI,major_metro,,,,
+Wichita,KS,major_metro,,,,
+Bakersfield,CA,major_metro,,,,
+Anchorage,AK,state_coverage,,,,
+Fairbanks,AK,puzzle_interest,,,,
+Juneau,AK,puzzle_interest,,,,
+Bangor,ME,puzzle_interest,,,,
+Manchester,NH,state_coverage,,,,
+Atlantic City,NJ,state_coverage,,,,
+Bismarck,ND,puzzle_interest,,,,
+Sioux Falls,SD,state_coverage,,,,
+Rapid City,SD,puzzle_interest,,,,
+Billings,MT,state_coverage,,,,
+Missoula,MT,puzzle_interest,,,,
+Jackson,WY,puzzle_interest,,,,
+Cheyenne,WY,state_coverage,,,,
+Casper,WY,puzzle_interest,,,,
+Colorado Springs,CO,puzzle_interest,,,,
+Aspen,CO,puzzle_interest,,,,
+Key West,FL,puzzle_interest,,,,
+Pensacola,FL,puzzle_interest,,,,
+Fort Myers,FL,puzzle_interest,,,,
+Asheville,NC,puzzle_interest,,,,
+Lexington,KY,puzzle_interest,,,,
+Chattanooga,TN,puzzle_interest,,,,
+Huntsville,AL,puzzle_interest,,,,
+Shreveport,LA,puzzle_interest,,,,
+Corpus Christi,TX,puzzle_interest,,,,
+Lubbock,TX,puzzle_interest,,,,
+Amarillo,TX,puzzle_interest,,,,
+Springfield,MO,puzzle_interest,,,,
+Duluth,MN,puzzle_interest,,,,
+Green Bay,WI,puzzle_interest,,,,
+Traverse City,MI,puzzle_interest,,,,
+State College,PA,puzzle_interest,,,,
+Ithaca,NY,puzzle_interest,,,,
+Bend,OR,puzzle_interest,,,,
+Arcata,CA,puzzle_interest,,,,
+St. George,UT,puzzle_interest,,,,
+Idaho Falls,ID,puzzle_interest,,,,
+Hilo,HI,puzzle_interest,,,,
+Kahului,HI,puzzle_interest,,,,

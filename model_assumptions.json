@@ -1,0 +1,103 @@
+{
+  "_note": "Every modeling assumption the game uses, in one place. Change a number here, not in the code.",
+  "driving": {
+    "speed_calibration_factor": 0.85,
+    "_calibration_source": "Median ratio of typical real-world drive times to raw OSRM times across 10 benchmark routes (range 0.79-0.90).",
+    "break_minutes": 30,
+    "break_every_hours": 4,
+    "driver_mode": "solo",
+    "max_driving_hours_per_day": 10,
+    "overnight_stop_hours": 8,
+    "_rest_rule": "Solo driver. A 30-min break after every 4 hours of driving within a day; after 10 hours of driving, an 8-hour overnight stop. No break or stop after the final segment.",
+    "exclude_ferry_routes": true
+  },
+  "flying": {
+    "_status": "Confirmed",
+    "city_to_airport_min": 30,
+    "_city_to_airport_note": "Flat estimate; most game cities' main airport is 10-20 miles from downtown.",
+    "pre_departure_buffer_min": 90,
+    "_pre_departure_note": "Arrive 90 minutes before departure for check-in and security (domestic).",
+    "arrival_to_city_min": 45,
+    "_arrival_note": "Deplane, walk out and get to the city center. Taxiing is already inside BTS gate-to-gate time.",
+    "min_connection_min": 60,
+    "flight_time_source": "BTS T-100 average gate-to-gate (ramp-to-ramp) minutes, weighted by flights flown.",
+    "_future": "Make airport buffer a player setting (e.g. PreCheck vs cautious traveler). Replace average connection waits with real scheduled departure times (BTS On-Time Performance data has scheduled times for major airlines)."
+  },
+  "rail": {
+    "_status": "Confirmed (defaults)",
+    "pre_departure_buffer_min": 20,
+    "arrival_exit_min": 10,
+    "station_access": "2 minutes per mile between city center and station (computed per station).",
+    "min_connection_min": 30,
+    "ride_time_source": "Median scheduled ride time across all trains on the pair, Amtrak GTFS, typical week of Jan 13, 2027."
+  },
+  "connections": {
+    "_status": "Confirmed",
+    "first_leg_waits": false,
+    "_first_leg_note": "Travelers plan their departure around the first scheduled leg, so the trip starts with no waiting.",
+    "service_hours_per_day": 16,
+    "_wait_rule": "When connecting, the expected wait = minimum connection time + half the average gap between departures (16 service hours / departures per day). Routes with fewer than one departure a day use the gap across the week.",
+    "max_extra_wait_hours": 12,
+    "same_city_airports_treated_as_one": true,
+    "_airport_note": "Known simplification: a connection in New York is treated as staying at one airport (no JFK-to-LGA transfer)."
+  },
+  "traffic": {
+    "_status": "Confirmed",
+    "_rule": "Weekday rush hour. A drive pays the penalty once for each end (start city, end city) that is a big metro, based on the clock time when the drive leaves that city or arrives in it.",
+    "prime_rush_penalty_min": 30,
+    "prime_rush_windows": [
+      [
+        "07:00",
+        "09:00"
+      ],
+      [
+        "16:00",
+        "18:00"
+      ]
+    ],
+    "shoulder_rush_penalty_min": 15,
+    "shoulder_rush_windows": [
+      [
+        "06:00",
+        "07:00"
+      ],
+      [
+        "09:00",
+        "10:00"
+      ],
+      [
+        "15:00",
+        "16:00"
+      ],
+      [
+        "18:00",
+        "19:00"
+      ]
+    ],
+    "big_metros": [
+      "New York, NY",
+      "Los Angeles, CA",
+      "Chicago, IL",
+      "Dallas, TX",
+      "Houston, TX",
+      "Washington, DC",
+      "Philadelphia, PA",
+      "Miami, FL",
+      "Atlanta, GA",
+      "Boston, MA",
+      "Phoenix, AZ",
+      "San Francisco, CA",
+      "Detroit, MI",
+      "Seattle, WA",
+      "Minneapolis, MN",
+      "San Diego, CA",
+      "Tampa, FL",
+      "Denver, CO",
+      "Baltimore, MD",
+      "St. Louis, MO"
+    ],
+    "_big_metros_note": "Top 20 metros in the city list, by approximate population. Applies to drive legs only; the flat 30-minute city-to-airport time is not rush-adjusted (known simplification).",
+    "default_departure_time": "08:00",
+    "clock_note": "Times are local clock time at the city; the model ignores time zone changes along the trip (known simplification)."
+  }
+}

@@ -1,0 +1,130 @@
+city,state,region,lat,lon,airports,category,why_included
+New York,NY,Northeast,40.71,-74.01,JFK;LGA;EWR,major_metro,Largest metro; three major airports
+Los Angeles,CA,West,34.05,-118.24,LAX;BUR;LGB;SNA;ONT,major_metro,Second-largest metro; multi-airport region
+Chicago,IL,Midwest,41.88,-87.63,ORD;MDW,major_metro,Amtrak's national hub and a major air hub
+Dallas,TX,South,32.78,-96.80,DFW;DAL,major_metro,American Airlines hub
+Houston,TX,South,29.76,-95.37,IAH;HOU,major_metro,United hub
+Washington,DC,South,38.91,-77.04,DCA;IAD,major_metro,Northeast Corridor anchor
+Philadelphia,PA,Northeast,39.95,-75.17,PHL,major_metro,Northeast Corridor; American hub
+Miami,FL,South,25.76,-80.19,MIA;FLL,major_metro,Gateway to Latin America; Brightline rail
+Atlanta,GA,South,33.75,-84.39,ATL,major_metro,World's busiest airport; Delta hub
+Boston,MA,Northeast,42.36,-71.06,BOS,major_metro,Northeast Corridor endpoint
+Phoenix,AZ,West,33.45,-112.07,PHX,major_metro,Large metro with no direct Amtrak station
+San Francisco,CA,West,37.77,-122.42,SFO;OAK,major_metro,Bay Area; United hub
+Detroit,MI,Midwest,42.33,-83.05,DTW,major_metro,Delta hub
+Seattle,WA,West,47.61,-122.33,SEA,major_metro,Alaska Airlines hub; Cascades rail
+Minneapolis,MN,Midwest,44.98,-93.27,MSP,major_metro,Delta hub
+San Diego,CA,West,32.72,-117.16,SAN,major_metro,Pacific Surfliner rail endpoint
+Tampa,FL,South,27.95,-82.46,TPA,major_metro,Large Florida metro
+Denver,CO,West,39.74,-104.99,DEN,major_metro,United hub; California Zephyr
+Baltimore,MD,South,39.29,-76.61,BWI,major_metro,Southwest focus city; Northeast Corridor
+St. Louis,MO,Midwest,38.63,-90.20,STL,major_metro,Amtrak Lincoln and Missouri River routes
+Orlando,FL,South,28.54,-81.38,MCO,major_metro,Tourism hub; Brightline to Miami
+Charlotte,NC,South,35.23,-80.84,CLT,major_metro,American hub
+San Antonio,TX,South,29.42,-98.49,SAT,major_metro,Large Texas metro
+Portland,OR,West,45.52,-122.68,PDX,major_metro,Cascades and Coast Starlight rail
+Sacramento,CA,West,38.58,-121.49,SMF,major_metro,Capitol Corridor rail
+Pittsburgh,PA,Northeast,40.44,-80.00,PIT,major_metro,Former hub; Pennsylvanian rail
+Austin,TX,South,30.27,-97.74,AUS,major_metro,Fast-growing metro
+Las Vegas,NV,West,36.17,-115.14,LAS,major_metro,Tourism hub with no passenger rail
+Cincinnati,OH,Midwest,39.10,-84.51,CVG,major_metro,Airport sits across the river in Kentucky
+Kansas City,MO,Midwest,39.10,-94.58,MCI,major_metro,Southwest Chief stop
+Columbus,OH,Midwest,39.96,-83.00,CMH,major_metro,Large metro with no passenger rail
+Indianapolis,IN,Midwest,39.77,-86.16,IND,major_metro,Midwest crossroads
+Cleveland,OH,Midwest,41.50,-81.69,CLE,major_metro,Lake Shore Limited stop
+San Jose,CA,West,37.34,-121.89,SJC,major_metro,Silicon Valley
+Nashville,TN,South,36.16,-86.78,BNA,major_metro,Fast-growing metro with no intercity rail
+Norfolk,VA,South,36.85,-76.29,ORF,major_metro,Hampton Roads metro
+Providence,RI,Northeast,41.82,-71.41,PVD,major_metro,Northeast Corridor
+Jacksonville,FL,South,30.33,-81.66,JAX,major_metro,Large Florida metro
+Milwaukee,WI,Midwest,43.04,-87.91,MKE,major_metro,Hiawatha rail to Chicago
+Raleigh,NC,South,35.78,-78.64,RDU,major_metro,Research Triangle
+Oklahoma City,OK,South,35.47,-97.52,OKC,major_metro,Heartland Flyer rail
+Memphis,TN,South,35.15,-90.05,MEM,major_metro,City of New Orleans rail
+Richmond,VA,South,37.54,-77.44,RIC,major_metro,Northeast Regional extension
+Louisville,KY,South,38.25,-85.76,SDF,major_metro,Large metro with no passenger rail
+New Orleans,LA,South,29.95,-90.07,MSY,major_metro,Three long-distance Amtrak routes meet here
+Salt Lake City,UT,West,40.76,-111.89,SLC,major_metro,Delta hub; California Zephyr
+Hartford,CT,Northeast,41.76,-72.68,BDL,major_metro,Hartford Line rail
+Buffalo,NY,Northeast,42.89,-78.88,BUF,major_metro,Empire Service rail
+Birmingham,AL,South,33.52,-86.80,BHM,major_metro,Crescent rail stop
+Rochester,NY,Northeast,43.16,-77.61,ROC,major_metro,Empire Service rail
+Grand Rapids,MI,Midwest,42.96,-85.67,GRR,major_metro,Pere Marquette rail to Chicago
+Tucson,AZ,West,32.22,-110.97,TUS,major_metro,Sunset Limited stop
+Honolulu,HI,Non-contiguous,21.31,-157.86,HNL,major_metro,Flight-only puzzles
+Tulsa,OK,South,36.15,-95.99,TUL,major_metro,Large metro with no passenger rail
+Fresno,CA,West,36.74,-119.79,FAT,major_metro,San Joaquins rail
+Omaha,NE,Midwest,41.26,-95.93,OMA,major_metro,California Zephyr stop
+Albuquerque,NM,West,35.08,-106.65,ABQ,major_metro,Southwest Chief stop
+Albany,NY,Northeast,42.65,-73.75,ALB,major_metro,Rail junction to New York and Montreal
+Knoxville,TN,South,35.96,-83.92,TYS,major_metro,Mid-size metro with no passenger rail
+El Paso,TX,South,31.76,-106.49,ELP,major_metro,Remote large metro
+Charleston,SC,South,32.78,-79.93,CHS,major_metro,Growing coastal metro
+Boise,ID,West,43.62,-116.20,BOI,major_metro,Fast-growing metro with no passenger rail
+Greenville,SC,South,34.85,-82.40,GSP,major_metro,Crescent rail stop
+Columbia,SC,South,34.00,-81.03,CAE,major_metro,State capital
+Des Moines,IA,Midwest,41.59,-93.62,DSM,major_metro,State capital with no passenger rail
+Spokane,WA,West,47.66,-117.43,GEG,major_metro,Empire Builder splits here for Seattle and Portland
+Little Rock,AR,South,34.75,-92.29,LIT,major_metro,Texas Eagle stop
+Madison,WI,Midwest,43.07,-89.40,MSN,major_metro,Large university city with no passenger rail
+Syracuse,NY,Northeast,43.05,-76.15,SYR,major_metro,Empire Service rail
+Savannah,GA,South,32.08,-81.09,SAV,major_metro,Silver Service rail stop
+Reno,NV,West,39.53,-119.81,RNO,major_metro,California Zephyr across the Sierra
+Wichita,KS,Midwest,37.69,-97.34,ICT,major_metro,Largest Kansas city; no passenger rail
+Harrisburg,PA,Northeast,40.27,-76.88,MDT,major_metro,Keystone rail to Philadelphia
+Bakersfield,CA,West,35.37,-119.02,BFL,major_metro,Rail ends here; bus connection to Los Angeles
+Anchorage,AK,Non-contiguous,61.22,-149.90,ANC,state_coverage,Alaska's largest city
+Fairbanks,AK,Non-contiguous,64.84,-147.72,FAI,puzzle_interest,Alaska Railroad competes with flights from Anchorage
+Juneau,AK,Non-contiguous,58.30,-134.42,JNU,puzzle_interest,State capital with no road connection
+Portland,ME,Northeast,43.66,-70.26,PWM,state_coverage,Downeaster rail to Boston
+Bangor,ME,Northeast,44.80,-68.77,BGR,puzzle_interest,Remote Northeast; drive versus fly tradeoff
+Manchester,NH,Northeast,42.99,-71.46,MHT,state_coverage,Small airport near Boston: a classic alternative
+Burlington,VT,Northeast,44.48,-73.21,BTV,state_coverage,Ethan Allen rail to New York
+Wilmington,DE,Northeast,39.74,-75.55,ILG,state_coverage,Busy rail station but little air service
+Atlantic City,NJ,Northeast,39.36,-74.42,ACY,state_coverage,New Jersey city outside the New York metro
+Charleston,WV,South,38.35,-81.63,CRW,state_coverage,Cardinal rail runs only three days a week
+Jackson,MS,South,32.30,-90.18,JAN,state_coverage,City of New Orleans rail stop
+Fargo,ND,Midwest,46.88,-96.79,FAR,state_coverage,Empire Builder stops in the middle of the night
+Bismarck,ND,Midwest,46.81,-100.78,BIS,puzzle_interest,State capital with no passenger rail
+Sioux Falls,SD,Midwest,43.55,-96.73,FSD,state_coverage,Largest South Dakota city; no rail
+Rapid City,SD,Midwest,44.08,-103.23,RAP,puzzle_interest,Gateway to Mount Rushmore; remote
+Billings,MT,West,45.78,-108.50,BIL,state_coverage,Largest Montana city; no passenger rail
+Missoula,MT,West,46.87,-113.99,MSO,puzzle_interest,Remote mountain city
+Whitefish,MT,West,48.41,-114.34,FCA,puzzle_interest,Glacier National Park; Empire Builder versus flights
+Jackson,WY,West,43.48,-110.76,JAC,puzzle_interest,Resort town reached mostly by air
+Cheyenne,WY,West,41.14,-104.82,CYS,state_coverage,State capital; usually easier to drive from Denver
+Casper,WY,West,42.87,-106.31,CPR,puzzle_interest,Small-city air service case
+Flagstaff,AZ,West,35.20,-111.65,FLG,puzzle_interest,Southwest Chief; Grand Canyon gateway
+Santa Fe,NM,West,35.69,-105.94,SAF,puzzle_interest,State capital; Rail Runner train to Albuquerque
+Colorado Springs,CO,West,38.83,-104.82,COS,puzzle_interest,Fly here or drive from Denver?
+Aspen,CO,West,39.19,-106.82,ASE,puzzle_interest,Mountain airport versus a long drive
+Key West,FL,South,24.56,-81.78,EYW,puzzle_interest,Island at the end of the Overseas Highway
+Pensacola,FL,South,30.42,-87.22,PNS,puzzle_interest,Far western Florida
+Fort Myers,FL,South,26.64,-81.87,RSW,puzzle_interest,Large leisure airport
+Asheville,NC,South,35.60,-82.55,AVL,puzzle_interest,Mountain city with no passenger rail
+Lexington,KY,South,38.04,-84.50,LEX,puzzle_interest,Mid-size city near Louisville and Cincinnati
+Chattanooga,TN,South,35.05,-85.31,CHA,puzzle_interest,Between Atlanta and Nashville; no passenger rail
+Mobile,AL,South,30.69,-88.04,MOB,puzzle_interest,Gulf Coast; check the Mardi Gras Service rail data
+Huntsville,AL,South,34.73,-86.59,HSV,puzzle_interest,Aerospace city
+Shreveport,LA,South,32.53,-93.75,SHV,puzzle_interest,Small-city air service
+Corpus Christi,TX,South,27.80,-97.40,CRP,puzzle_interest,Texas Gulf Coast
+Lubbock,TX,South,33.58,-101.85,LBB,puzzle_interest,Remote West Texas
+Amarillo,TX,South,35.22,-101.83,AMA,puzzle_interest,Panhandle; drive versus fly tradeoff
+Springfield,MO,Midwest,37.21,-93.29,SGF,puzzle_interest,Ozarks
+Springfield,IL,Midwest,39.80,-89.65,SPI,puzzle_interest,Lincoln Service rail versus a short flight
+Champaign,IL,Midwest,40.12,-88.24,CMI,puzzle_interest,College town; rail beats flying
+Duluth,MN,Midwest,46.79,-92.10,DLH,puzzle_interest,Lake Superior port
+Green Bay,WI,Midwest,44.51,-88.01,GRB,puzzle_interest,Fly or drive to Milwaukee or Chicago?
+Traverse City,MI,Midwest,44.76,-85.62,TVC,puzzle_interest,Seasonal resort air service
+State College,PA,Northeast,40.79,-77.86,SCE,puzzle_interest,Penn State; notoriously hard to reach
+Ithaca,NY,Northeast,42.44,-76.50,ITH,puzzle_interest,Cornell; small airport with no rail
+Eugene,OR,West,44.05,-123.09,EUG,puzzle_interest,Cascades rail ends here
+Bend,OR,West,44.06,-121.31,RDM,puzzle_interest,Mountain resort city
+Santa Barbara,CA,West,34.42,-119.70,SBA,puzzle_interest,Pacific Surfliner versus a short flight
+San Luis Obispo,CA,West,35.28,-120.66,SBP,puzzle_interest,End of the Surfliner line
+Palm Springs,CA,West,33.83,-116.55,PSP,puzzle_interest,Desert resort; drive from Los Angeles versus fly
+Arcata,CA,West,40.80,-124.16,ACV,puzzle_interest,One of the most remote parts of California
+St. George,UT,West,37.10,-113.58,SGU,puzzle_interest,Small airport near Las Vegas
+Idaho Falls,ID,West,43.49,-112.04,IDA,puzzle_interest,Gateway to Yellowstone
+Hilo,HI,Non-contiguous,19.72,-155.08,ITO,puzzle_interest,Island hopping
+Kahului,HI,Non-contiguous,20.89,-156.47,OGG,puzzle_interest,Maui; island hopping and nonstop mainland flights
